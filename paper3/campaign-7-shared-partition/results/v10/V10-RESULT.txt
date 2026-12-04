@@ -1,0 +1,50 @@
+====================================================================================================
+trial A1  arm A  filler /cache-part/v10filler.img
+read: attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1263.374  errnos=none
+read_s(driver)=1263.503 deploy_to_ready_s=1.776 pod_phase_at_end=Running restarts=0
+registry egress: NIC tx_delta=160.97 GB  access-log response bytes=154.097 GB
+rescans started=0 completed=0  reconciliations(log)=1  emergency evictions=637  index-commit failures fm=0 journal=0  no-space lines fm=8
+   reconcile @+   -10s non_cache=5.16 GB index_total=0.00 GB partition_used=5.16 GB
+
+step | lands@s | fill_s | achieved_GB | lossy | dropped_pre | du_pre_GB | du_post_GB | du+15 | du+30 | du_min_GB(@s) | du_end_GB | evict_n | evict_GB | rescans | wskip | idxENOSPC | emerg | df_avail_end_GB
+s50 | 122 | 0.4 | 48.91 | no | 0 | 37.96 | 38.77 | 43.43 | 46.95 | 41.11(@132) | 46.86 | 335872 | 33.02 | 0 | 1576 | 0 | 90 | 0.00
+s70 | 303 | 0.1 | 49.12 | no | 0 | 46.85 | 46.54 | 46.52 | 46.43 | 46.34(@434) | 46.54 | 397312 | 39.42 | 0 | 3559 | 0 | 103 | 0.00
+s85 | 482 | 0.1 | 49.30 | no | 0 | 46.43 | 46.24 | 46.24 | 46.25 | 46.16(@558) | 46.51 | 397312 | 39.20 | 0 | 1002 | 0 | 104 | 0.00
+s95 | 662 | 0.2 | 49.83 | no | 0 | 46.48 | 45.95 | 45.82 | 45.92 | 45.71(@825) | 46.05 | 1396736 | 138.00 | 0 | 6181 | 0 | 340 | 0.00
+
+totals over sampling: evictions=2609152 evicted=257.74 GB writes_skipped=12330 dropped=0 fetch_errors=2 rescans(col)=0 du_max=47.01 GB du_end=46.05 GB
+longest run of samples with du_total < 1 GB after first step: 0 samples (0 s)
+====================================================================================================
+trial A2  arm A  filler /cache-part/v10filler.img
+read: attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1282.676  errnos=none
+read_s(driver)=1282.797 deploy_to_ready_s=1.785 pod_phase_at_end=Running restarts=0
+registry egress: NIC tx_delta=160.09 GB  access-log response bytes=152.962 GB
+rescans started=0 completed=0  reconciliations(log)=1  emergency evictions=639  index-commit failures fm=0 journal=0  no-space lines fm=8
+   reconcile @+   -10s non_cache=5.16 GB index_total=0.00 GB partition_used=5.16 GB
+
+step | lands@s | fill_s | achieved_GB | lossy | dropped_pre | du_pre_GB | du_post_GB | du+15 | du+30 | du_min_GB(@s) | du_end_GB | evict_n | evict_GB | rescans | wskip | idxENOSPC | emerg | df_avail_end_GB
+s50 | 123 | 0.4 | 48.91 | no | 0 | 36.55 | 37.26 | 42.10 | 45.99 | 39.07(@132) | 46.84 | 299008 | 29.51 | 0 | 135 | 0 | 80 | 0.00
+s70 | 303 | 0.1 | 48.91 | no | 0 | 46.81 | 46.80 | 46.80 | 46.56 | 46.69(@363) | 46.89 | 389120 | 38.47 | 0 | 48 | 0 | 103 | 0.00
+s85 | 483 | 0.1 | 49.12 | no | 0 | 46.64 | 46.37 | 46.51 | 46.64 | 46.51(@647) | 46.51 | 389120 | 38.44 | 0 | 2842 | 0 | 103 | 0.00
+s95 | 663 | 0.2 | 49.55 | no | 0 | 46.58 | 46.21 | 46.22 | 46.18 | 45.92(@719) | 45.95 | 1449984 | 143.31 | 0 | 7599 | 0 | 353 | 0.00
+
+totals over sampling: evictions=2617344 evicted=258.63 GB writes_skipped=10631 dropped=0 fetch_errors=2 rescans(col)=0 du_max=46.97 GB du_end=45.95 GB
+longest run of samples with du_total < 1 GB after first step: 0 samples (0 s)
+====================================================================================================
+trial B1  arm B  filler /data/v10filler.img
+read: attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1111.227  errnos=none
+read_s(driver)=1111.417 deploy_to_ready_s=1.759 pod_phase_at_end=Running restarts=0
+registry egress: NIC tx_delta=182.79 GB  access-log response bytes=174.750 GB
+rescans started=2 completed=2  reconciliations(log)=3  emergency evictions=0  index-commit failures fm=0 journal=0  no-space lines fm=0
+   reconcile @+   -10s non_cache=5.16 GB index_total=0.00 GB partition_used=5.16 GB
+   reconcile @+   458s non_cache=8.55 GB index_total=77.12 GB partition_used=85.67 GB
+   reconcile @+   679s non_cache=9.34 GB index_total=79.01 GB partition_used=88.35 GB
+
+step | lands@s | fill_s | achieved_GB | lossy | dropped_pre | du_pre_GB | du_post_GB | du+15 | du+30 | du_min_GB(@s) | du_end_GB | evict_n | evict_GB | rescans | wskip | idxENOSPC | emerg | df_avail_end_GB
+s50 | 123 | 0.4 | 48.91 | no | 0 | 38.02 | 38.82 | 43.76 | 48.74 | 40.77(@131) | 75.76 | 110592 | 10.65 | 0 | 0 | 0 | 0 | 13.88
+s70 | 304 | 0.2 | 68.48 | no | 0 | 76.11 | 75.99 | 75.90 | 76.13 | 71.11(@474) | 71.11 | 419915 | 51.00 | 1 | 0 | 0 | 0 | 17.58
+s85 | 485 | 0.1 | 83.15 | yes | 64343 | 73.89 | 75.30 | 72.36 | 69.62 | 67.62(@555) | 77.30 | 298752 | 43.46 | 0 | 0 | 0 | 0 | 13.16
+s95 | 666 | 0.1 | 92.94 | yes | 120235 | 75.89 | 76.42 | 69.52 | 75.24 | 67.70(@743) | 75.16 | 1468685 | 124.39 | 1 | 0 | 0 | 0 | 14.62
+
+totals over sampling: evictions=2490456 evicted=246.51 GB writes_skipped=0 dropped=190895 fetch_errors=2 rescans(col)=2 du_max=79.21 GB du_end=75.06 GB
+longest run of samples with du_total < 1 GB after first step: 0 samples (0 s)

@@ -1,0 +1,2 @@
+NAME     READY   STATUS    RESTARTS   AGE   IP           NODE                     NOMINATED NODE   READINESS GATES
+v10-a1   1/1     Running   0          21m   10.244.0.8   ocibench-control-plane   <none>           <none>

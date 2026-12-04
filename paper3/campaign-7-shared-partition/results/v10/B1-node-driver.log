@@ -1,0 +1,2 @@
+[20:56:36] === v10 trial B1: arm B, filler /data/v10filler.img, partition 97828376576 B ===
+[21:15:27] read finished: READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1111.227

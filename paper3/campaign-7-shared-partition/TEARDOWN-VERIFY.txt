@@ -1,0 +1,13 @@
+[14:02:45] terminating: i-0dfbfba6926de1bd7	i-0a39176e3c672a88b
+i-0dfbfba6926de1bd7	shutting-down
+i-0a39176e3c672a88b	shutting-down
+[14:03:32] disabling Fast Snapshot Restore (it bills per hour while enabled)
+=== ALL instances in this account/region, any non-terminated state ===
+non-terminated instance count = 0
+=== ALL EBS volumes, any state (v10 requires zero) ===
+volume count = 0
+=== snapshots owned by this account (v10: the v7 artifact snapshot no longer exists; zero expected) ===
+snapshot count = 0
+=== fast snapshot restores (v10 requires none left enabled) ===
+=== AMIs owned by this account (v10 requires zero) ===
+image count = 0

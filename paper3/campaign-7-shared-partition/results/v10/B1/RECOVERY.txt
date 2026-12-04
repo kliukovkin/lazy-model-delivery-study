@@ -1,0 +1,12 @@
+The node script of this trial died after the read, in the du-after block
+(`sudo du -x -B1 -d1 <cache mount> | sort -n` returned non-zero under
+set -o pipefail; set -e then ended the script). Captured BEFORE the failure, by
+the trial itself, at trial end: metrics-after.txt, journal-stargz.txt (ISO
+timestamps), journal-kubelet.txt, fuse-manager.log, kubelet-after.txt,
+pod-events.txt, k8s-events-all.txt, pod-at-end.txt, df-after.txt and the cache
+tree + filler lines of du-after.txt. NOT captured: the partition top-level du
+listing, kubelet-view-after.txt. log-counts.txt and SUMMARY.txt were derived
+afterwards from the saved files by 64-v10-finish-bundle.sh at 2026-12-04T21:18:22Z;
+nothing live was read. The trial's pod and filler were not torn down by the
+trial; they were left in place until a later trial's script or the rig
+teardown removed them (see RUN-REPORT-v10, live fixes).

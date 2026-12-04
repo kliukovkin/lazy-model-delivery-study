@@ -1,0 +1,139 @@
+[2026-12-04T20:56:15Z] campaign: re-pushing the harness as it stands now
+pushed harness -> reg (REDACTED-PUBLIC-IP):~/bench
+pushed harness -> node1 (REDACTED-PUBLIC-IP):~/bench
+[2026-12-04T20:56:23Z] campaign: smoke (18-smoke.sh) at +5650s
+SMOKE_READY_OK ttfp_s=2.334
+--- file count + a real read through the FUSE mount ---
+ballast_files=280
+first_file=ballast-1.bin read_bytes=67108864 size=536870912
+--- snapshotter/cache state after the smoke read ---
+75457604 71303168 146826308 150456373551 150603390360
+/dev/nvme1n1p2 97828376576 298229760 92513394688   1% /var/lib/containerd-stargz-grpc
+   2077    5227 /usr/local/bin/containerd-stargz-grpc --log-level=debug --config=/etc/containerd-stargz-grpc/config.toml
+   2100    5227 /usr/local/bin/stargz-fuse-manager -address /run/containerd-stargz-grpc/fuse-manager.sock -fusestore-path /var/lib/containerd-stargz-grpc/fusestore.db -log-level debug
+SMOKE_OK
+[2026-12-04T20:56:34Z] campaign: arm B (B1) at +5661s
+[2026-12-04T20:56:34Z] trial B1 arm B: registry baseline
+[2026-12-04T20:56:35Z] trial B1: launching node side (detached)
+[2026-12-04T21:16:30Z] trial B1: node script is gone and no done marker
+[2026-12-04T21:16:30Z] trial B1: node side finished (ok=0); cutting registry window
+cat: /data/v9-v10-B1.tar.gz: No such file or directory
+[2026-12-04T21:16:41Z] WARN: fetch failed for B1
+[2026-12-04T21:16:41Z] trial B1: collected
+iface=ens5
+tx_before=1671758882
+window_begin_epoch=1796417795.839366549
+window_begin_utc=2026-12-04T20:56:35.840Z
+tx_after=184460201664
+window_end_epoch=1796418992.033391314
+window_end_utc=2026-12-04T21:16:32.034Z
+tx_delta_bytes=182788442782
+total_response_bytes=174750075031
+total_response_GB=174.750
+
+[2026-12-04T21:16:41Z] B1 returned non-zero
+[2026-12-04T21:16:41Z] campaign: arm A (A1) at +6868s
+[2026-12-04T21:16:41Z] trial A1 arm A: registry baseline
+[2026-12-04T21:16:42Z] trial A1: launching node side (detached)
+[2026-12-04T21:39:23Z] trial A1: node side finished (ok=1); cutting registry window
+FETCHED v10/A1 from node1: 24 entries -> $PROJECT/scripts-as-run/../results/v10/A1/
+[2026-12-04T21:39:33Z] trial A1: collected
+iface=ens5
+tx_before=188415100406
+window_begin_epoch=1796419002.853625304
+window_begin_utc=2026-12-04T21:16:42.854Z
+tx_after=349387160291
+window_end_epoch=1796420364.905768208
+window_end_utc=2026-12-04T21:39:24.906Z
+tx_delta_bytes=160972059885
+total_response_bytes=154096775136
+total_response_GB=154.097
+
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1263.374
+ERRNOS none
+--- read_s --- 1263.503
+--- steps ---
+step,pct,target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,first_error
+s50,50,48914188288,1796419159,1796419161.576337063,1796419161.996079950,48914188288,0,none
+s70,70,68479863603,1796419339,1796419342.671643033,1796419342.755286207,49115514880,1,fallocate: fallocate failed: No space left on device 
+s85,85,83154120089,1796419519,1796419521.804029368,1796419521.880073751,49304862720,1,fallocate: fallocate failed: No space left on device 
+s95,95,92936957747,1796419699,1796419701.938019892,1796419702.151737955,49830686720,1,fallocate: fallocate failed: No space left on device 
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=8
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+rescan_failed_fm=0
+emergency_eviction_fm=637
+--- evictions --- 2609152
+--- evicted_bytes --- 257744661574
+--- writes_skipped --- 12330
+--- fetch_errors --- 2
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-04T21:39:33Z] campaign: A1 took 1372s; projected session end with A2 = +10212s (limit 14400)
+[2026-12-04T21:39:33Z] campaign: second A (A2) at +8240s
+[2026-12-04T21:39:33Z] trial A2 arm A: registry baseline
+[2026-12-04T21:39:36Z] trial A2: launching node side (detached)
+[2026-12-04T22:02:33Z] trial A2: node side finished (ok=1); cutting registry window
+FETCHED v10/A2 from node1: 26 entries -> $PROJECT/scripts-as-run/../results/v10/A2/
+[2026-12-04T22:02:44Z] trial A2: collected
+iface=ens5
+tx_before=349390645787
+window_begin_epoch=1796420376.102029629
+window_begin_utc=2026-12-04T21:39:36.102Z
+tx_after=509484961501
+window_end_epoch=1796421754.519952858
+window_end_utc=2026-12-04T22:02:34.520Z
+tx_delta_bytes=160094315714
+total_response_bytes=152962156606
+total_response_GB=152.962
+
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1282.676
+ERRNOS none
+--- read_s --- 1282.797
+--- steps ---
+step,pct,target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,first_error
+s50,50,48914188288,1796420533,1796420536.065075071,1796420536.500022240,48914188288,0,none
+s70,70,68479863603,1796420713,1796420716.200259832,1796420716.252829563,48914188288,1,fallocate: fallocate failed: No space left on device 
+s85,85,83154120089,1796420893,1796420896.354591108,1796420896.431932931,49116721152,1,fallocate: fallocate failed: No space left on device 
+s95,95,92936957747,1796421073,1796421076.494450283,1796421076.711565092,49545752576,1,fallocate: fallocate failed: No space left on device 
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=8
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+rescan_failed_fm=0
+emergency_eviction_fm=639
+--- evictions --- 2617344
+--- evicted_bytes --- 258630756536
+--- writes_skipped --- 10631
+--- fetch_errors --- 2
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-04T22:02:44Z] campaign: trials done at +9631s; tearing down
+[14:02:45] terminating: i-0dfbfba6926de1bd7	i-0a39176e3c672a88b
+i-0dfbfba6926de1bd7	shutting-down
+i-0a39176e3c672a88b	shutting-down
+[14:03:32] disabling Fast Snapshot Restore (it bills per hour while enabled)
+=== ALL instances in this account/region, any non-terminated state ===
+non-terminated instance count = 0
+=== ALL EBS volumes, any state (v10 requires zero) ===
+volume count = 0
+=== snapshots owned by this account (v10: the v7 artifact snapshot no longer exists; zero expected) ===
+snapshot count = 0
+=== fast snapshot restores (v10 requires none left enabled) ===
+=== AMIs owned by this account (v10 requires zero) ===
+image count = 0
+[2026-12-04T22:03:39Z] campaign: teardown done at +9686s
+CAMPAIGN_EXIT

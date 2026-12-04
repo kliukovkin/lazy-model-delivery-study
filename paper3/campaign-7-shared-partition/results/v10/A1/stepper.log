@@ -1,0 +1,4 @@
+[21:19:24] step s50: target 48914188288 -> 48914188288 0 none
+[21:22:25] step s70: target 68479863603 -> 49115514880 1 fallocate: fallocate failed: No space left on device 
+[21:25:24] step s85: target 83154120089 -> 49304862720 1 fallocate: fallocate failed: No space left on device 
+[21:28:25] step s95: target 92936957747 -> 49830686720 1 fallocate: fallocate failed: No space left on device 

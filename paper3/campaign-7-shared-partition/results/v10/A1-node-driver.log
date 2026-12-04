@@ -1,0 +1,32 @@
+[21:16:43] === v10 trial A1: arm A, filler /cache-part/v10filler.img, partition 97828376576 B ===
+[21:38:23] read finished: READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1263.374
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1263.374
+ERRNOS none
+--- read_s --- 1263.503
+--- steps ---
+step,pct,target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,first_error
+s50,50,48914188288,1796419159,1796419161.576337063,1796419161.996079950,48914188288,0,none
+s70,70,68479863603,1796419339,1796419342.671643033,1796419342.755286207,49115514880,1,fallocate: fallocate failed: No space left on device 
+s85,85,83154120089,1796419519,1796419521.804029368,1796419521.880073751,49304862720,1,fallocate: fallocate failed: No space left on device 
+s95,95,92936957747,1796419699,1796419701.938019892,1796419702.151737955,49830686720,1,fallocate: fallocate failed: No space left on device 
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=8
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+rescan_failed_fm=0
+emergency_eviction_fm=637
+--- evictions --- 2609152
+--- evicted_bytes --- 257744661574
+--- writes_skipped --- 12330
+--- fetch_errors --- 2
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+-rw-rw-r-- 1 ubuntu docker 50K Dec  4 21:39 /data/v9-v10-A1.tar.gz
+COLLECTED v10/A1 -> /data/v9-v10-A1.tar.gz
+[21:39:19] === v10 trial A1: done ===

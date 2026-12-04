@@ -1,0 +1,10 @@
+SMOKE_READY_OK ttfp_s=2.334
+--- file count + a real read through the FUSE mount ---
+ballast_files=280
+first_file=ballast-1.bin read_bytes=67108864 size=536870912
+--- snapshotter/cache state after the smoke read ---
+75457604 71303168 146826308 150456373551 150603390360
+/dev/nvme1n1p2 97828376576 298229760 92513394688   1% /var/lib/containerd-stargz-grpc
+   2077    5227 /usr/local/bin/containerd-stargz-grpc --log-level=debug --config=/etc/containerd-stargz-grpc/config.toml
+   2100    5227 /usr/local/bin/stargz-fuse-manager -address /run/containerd-stargz-grpc/fuse-manager.sock -fusestore-path /var/lib/containerd-stargz-grpc/fusestore.db -log-level debug
+SMOKE_OK

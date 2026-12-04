@@ -1,0 +1,45 @@
+[2026-12-04T19:22:13Z] bring-up: 99-aws-lifecycle.sh up
+[11:22:15] AMI=ami-09b36b21bdba133c7 SG=REDACTED-SG-ID AZ=us-east-1b SUBNET=REDACTED-SUBNET-ID
+i-0a39176e3c672a88b
+i-0dfbfba6926de1bd7
+[11:22:19] waiting for running state
+NODE1_PUB=REDACTED-PUBLIC-IP
+NODE1_PRIV=172.31.91.167
+NODE1_ID=i-0dfbfba6926de1bd7
+REG_PUB=REDACTED-PUBLIC-IP
+REG_PRIV=172.31.92.59
+REG_ID=i-0a39176e3c672a88b
+NODE_PUB=REDACTED-PUBLIC-IP
+NODE_PRIV=172.31.91.167
+[11:22:37] hosts.env written -> $PROJECT/hosts.env
+[2026-12-04T19:22:37Z] instances running
+[2026-12-04T19:26:05Z] bring-up: SKIP_UP=1, instances already launched (hosts.env kept)
+7.0.0-1018-aws
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+pushed harness -> reg (REDACTED-PUBLIC-IP):~/bench
+7.0.0-1018-aws
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+pushed harness -> node1 (REDACTED-PUBLIC-IP):~/bench
+[2026-12-04T19:26:16Z] ssh up on both hosts, harness pushed
+[2026-12-04T19:26:16Z] registry: 00-registry-host-setup.sh; node1: 00-node-host-setup.sh
+[2026-12-04T19:27:45Z] reg: reg-setup OK
+[2026-12-04T19:27:45Z] registry: SIZES_GB=140 02-build-artifacts.sh
+[2026-12-04T19:27:46Z] node1: node-setup OK
+[2026-12-04T19:27:46Z] node1: 06-node-bootstrap.sh (cluster, SUT @ 6e87e34e, idxdump, stargz)
+[2026-12-04T19:29:37Z] node1: node-boot OK
+[2026-12-04T20:10:49Z] reg: reg-build OK
+[2026-12-04T20:10:49Z] registry: waiting for the background eStargz conversion
+[2026-12-04T20:55:58Z] registry: estargz-140g pushed
+{"name":"model-ballast","tags":["B-140g","estargz-140g"]}
+
+custom-predictor:v5 HTTP 404
+[2026-12-04T20:56:00Z] bring-up complete
+BRINGUP_EXIT=0

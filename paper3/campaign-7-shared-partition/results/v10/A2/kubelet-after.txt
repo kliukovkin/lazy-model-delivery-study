@@ -1,0 +1,2 @@
+kubelet_eviction={"evictionHard": {"imagefs.available": "0%", "nodefs.available": "0%", "nodefs.inodesFree": "0%"}, "imageGCHighThresholdPercent": 100}
+asserted_utc=2026-12-04T22:02:21Z

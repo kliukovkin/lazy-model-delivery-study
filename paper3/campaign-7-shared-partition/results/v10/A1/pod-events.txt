@@ -1,0 +1,23 @@
+LAST SEEN   TYPE      REASON      OBJECT            MESSAGE
+42m         Normal    Scheduled   pod/smoke-probe   Successfully assigned bench/smoke-probe to ocibench-control-plane
+42m         Normal    Pulling     pod/smoke-probe   Pulling image "172.31.92.59:5000/model-ballast:estargz-140g"
+42m         Normal    Pulled      pod/smoke-probe   Successfully pulled image "172.31.92.59:5000/model-ballast:estargz-140g" in 139ms (139ms including waiting). Image size: 150374663892 bytes.
+42m         Normal    Pulling     pod/smoke-probe   Pulling image "172.31.92.59:5000/custom-predictor:v5"
+42m         Normal    Started     pod/smoke-probe   Container started
+42m         Normal    Created     pod/smoke-probe   Container created
+42m         Warning   Unhealthy   pod/smoke-probe   Readiness probe failed: Get "http://10.244.0.6:8080/healthz": dial tcp 10.244.0.6:8080: connect: connection refused
+42m         Normal    Pulled      pod/smoke-probe   Successfully pulled image "172.31.92.59:5000/custom-predictor:v5" in 968ms (968ms including waiting). Image size: 45614034 bytes.
+42m         Normal    Pulled      pod/smoke-probe   Container image "172.31.92.59:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
+42m         Normal    Killing     pod/smoke-probe   Stopping container predictor
+42m         Normal    Scheduled   pod/v10-b1        Successfully assigned bench/v10-b1 to ocibench-control-plane
+42m         Warning   Unhealthy   pod/v10-b1        Readiness probe failed: Get "http://10.244.0.7:8080/healthz": dial tcp 10.244.0.7:8080: connect: connection refused
+42m         Normal    Started     pod/v10-b1        Container started
+42m         Normal    Created     pod/v10-b1        Container created
+42m         Normal    Pulled      pod/v10-b1        Container image "172.31.92.59:5000/custom-predictor:v5" already present on machine and can be accessed by the pod
+21m         Normal    Scheduled   pod/v10-a1        Successfully assigned bench/v10-a1 to ocibench-control-plane
+21m         Warning   Unhealthy   pod/v10-a1        Readiness probe failed: Get "http://10.244.0.8:8080/healthz": dial tcp 10.244.0.8:8080: connect: connection refused
+21m         Normal    Started     pod/v10-a1        Container started
+21m         Normal    Created     pod/v10-a1        Container created
+21m         Normal    Pulled      pod/v10-a1        Container image "172.31.92.59:5000/custom-predictor:v5" already present on machine and can be accessed by the pod
+72s         Normal    Pulled      pod/v10-b1        Container image "172.31.92.59:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
+62s         Normal    Pulled      pod/v10-a1        Container image "172.31.92.59:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod

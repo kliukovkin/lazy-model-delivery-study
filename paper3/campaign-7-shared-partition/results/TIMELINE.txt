@@ -1,0 +1,40 @@
+[2026-12-04T19:22:13Z] bring-up: 99-aws-lifecycle.sh up
+[2026-12-04T19:22:37Z] instances running
+[2026-12-04T19:26:05Z] bring-up: SKIP_UP=1, instances already launched (hosts.env kept)
+[2026-12-04T19:26:16Z] ssh up on both hosts, harness pushed
+[2026-12-04T19:26:16Z] registry: 00-registry-host-setup.sh; node1: 00-node-host-setup.sh
+[2026-12-04T19:27:45Z] reg: reg-setup OK
+[2026-12-04T19:27:45Z] registry: SIZES_GB=140 02-build-artifacts.sh
+[2026-12-04T19:27:46Z] node1: node-setup OK
+[2026-12-04T19:27:46Z] node1: 06-node-bootstrap.sh (cluster, SUT @ 6e87e34e, idxdump, stargz)
+[2026-12-04T19:29:37Z] node1: node-boot OK
+[2026-12-04T20:10:49Z] reg: reg-build OK
+[2026-12-04T20:10:49Z] registry: waiting for the background eStargz conversion
+[2026-12-04T20:55:58Z] registry: estargz-140g pushed
+{"name":"model-ballast","tags":["B-140g","estargz-140g"]}
+
+custom-predictor:v5 HTTP 404
+[2026-12-04T20:56:00Z] bring-up complete
+[2026-12-04T20:56:15Z] campaign: re-pushing the harness as it stands now
+[2026-12-04T20:56:23Z] campaign: smoke (18-smoke.sh) at +5650s
+[2026-12-04T20:56:34Z] campaign: arm B (B1) at +5661s
+[2026-12-04T20:56:34Z] trial B1 arm B: registry baseline
+[2026-12-04T20:56:35Z] trial B1: launching node side (detached)
+[2026-12-04T21:16:30Z] trial B1: node script is gone and no done marker
+[2026-12-04T21:16:30Z] trial B1: node side finished (ok=0); cutting registry window
+[2026-12-04T21:16:41Z] WARN: fetch failed for B1
+[2026-12-04T21:16:41Z] trial B1: collected
+[2026-12-04T21:16:41Z] B1 returned non-zero
+[2026-12-04T21:16:41Z] campaign: arm A (A1) at +6868s
+[2026-12-04T21:16:41Z] trial A1 arm A: registry baseline
+[2026-12-04T21:16:42Z] trial A1: launching node side (detached)
+[2026-12-04T21:39:23Z] trial A1: node side finished (ok=1); cutting registry window
+[2026-12-04T21:39:33Z] trial A1: collected
+[2026-12-04T21:39:33Z] campaign: A1 took 1372s; projected session end with A2 = +10212s (limit 14400)
+[2026-12-04T21:39:33Z] campaign: second A (A2) at +8240s
+[2026-12-04T21:39:33Z] trial A2 arm A: registry baseline
+[2026-12-04T21:39:36Z] trial A2: launching node side (detached)
+[2026-12-04T22:02:33Z] trial A2: node side finished (ok=1); cutting registry window
+[2026-12-04T22:02:44Z] trial A2: collected
+[2026-12-04T22:02:44Z] campaign: trials done at +9631s; tearing down
+[2026-12-04T22:03:39Z] campaign: teardown done at +9686s
