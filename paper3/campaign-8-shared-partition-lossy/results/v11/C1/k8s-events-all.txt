@@ -1,0 +1,24 @@
+NAMESPACE   LAST SEEN   TYPE      REASON      OBJECT            MESSAGE
+bench       37m         Normal    Scheduled   pod/smoke-probe   Successfully assigned bench/smoke-probe to ocibench-control-plane
+bench       37m         Normal    Pulling     pod/smoke-probe   Pulling image "172.31.82.114:5000/model-ballast:estargz-140g"
+bench       37m         Normal    Pulled      pod/smoke-probe   Successfully pulled image "172.31.82.114:5000/model-ballast:estargz-140g" in 122ms (122ms including waiting). Image size: 150374661861 bytes.
+bench       37m         Normal    Pulling     pod/smoke-probe   Pulling image "172.31.82.114:5000/custom-predictor:v5"
+bench       37m         Normal    Pulled      pod/smoke-probe   Successfully pulled image "172.31.82.114:5000/custom-predictor:v5" in 949ms (949ms including waiting). Image size: 45614034 bytes.
+bench       37m         Normal    Created     pod/smoke-probe   Container created
+bench       37m         Normal    Started     pod/smoke-probe   Container started
+bench       37m         Warning   Unhealthy   pod/smoke-probe   Readiness probe failed: Get "http://10.244.0.6:8080/healthz": dial tcp 10.244.0.6:8080: connect: connection refused
+bench       37m         Normal    Pulled      pod/smoke-probe   Container image "172.31.82.114:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
+bench       37m         Normal    Killing     pod/smoke-probe   Stopping container predictor
+bench       37m         Normal    Started     pod/v11-p1        Container started
+bench       37m         Normal    Created     pod/v11-p1        Container created
+bench       37m         Normal    Pulled      pod/v11-p1        Container image "172.31.82.114:5000/custom-predictor:v5" already present on machine and can be accessed by the pod
+bench       37m         Normal    Scheduled   pod/v11-p1        Successfully assigned bench/v11-p1 to ocibench-control-plane
+bench       20m         Normal    Pulled      pod/v11-p1        Container image "172.31.82.114:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
+bench       19m         Normal    Killing     pod/v11-p1        Stopping container predictor
+bench       19m         Warning   Unhealthy   pod/v11-p1        Readiness probe failed: Get "http://10.244.0.7:8080/healthz": dial tcp 10.244.0.7:8080: connect: connection refused
+bench       18m         Normal    Scheduled   pod/v11-c1        Successfully assigned bench/v11-c1 to ocibench-control-plane
+bench       18m         Warning   Unhealthy   pod/v11-c1        Readiness probe failed: Get "http://10.244.0.8:8080/healthz": dial tcp 10.244.0.8:8080: connect: connection refused
+bench       18m         Normal    Started     pod/v11-c1        Container started
+bench       18m         Normal    Created     pod/v11-c1        Container created
+bench       18m         Normal    Pulled      pod/v11-c1        Container image "172.31.82.114:5000/custom-predictor:v5" already present on machine and can be accessed by the pod
+bench       46s         Normal    Pulled      pod/v11-c1        Container image "172.31.82.114:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod

@@ -1,0 +1,1164 @@
+{"level":"info","msg":"serving the fuse manager's metrics on \"/run/containerd-stargz-grpc/fuse-manager-metrics.sock\"","time":"2026-12-05T03:40:54.060659805Z"}
+{"duration":131691,"files":0,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-05T03:40:54.074477067Z"}
+{"index_total":0,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":5159432192,"partition_used":5159432192,"time":"2026-12-05T03:40:54.074611410Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/10/fs","msg":"resolving","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.075054176Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/10/fs","msg":"resolving","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","time":"2026-12-05T03:40:54.075071873Z"}
+{"digest":"sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","error":null,"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/10/fs","msg":"using default handler","ref":"172.31.82.114:5000/model-ballast:estargz-140g","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.075161020Z"}
+{"digest":"sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","error":null,"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/10/fs","msg":"using default handler","ref":"172.31.82.114:5000/model-ballast:estargz-140g","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","time":"2026-12-05T03:40:54.075186404Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/10/fs","msg":"resolving","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.075076460Z"}
+{"digest":"sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","error":null,"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/10/fs","msg":"using default handler","ref":"172.31.82.114:5000/model-ballast:estargz-140g","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.075346811Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/10/fs","msg":"resolved","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","time":"2026-12-05T03:40:54.108386544Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/10/fs","msg":"verified","time":"2026-12-05T03:40:54.108449699Z"}
+{"layer_sha":"sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","level":"info","metrics":"latency","msg":"value=0.018775 milliseconds; prefetch_size=0 bytes","operation":"prefetch_total","time":"2026-12-05T03:40:54.108459599Z"}
+{"level":"debug","msg":"completed to prefetch","time":"2026-12-05T03:40:54.108570005Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/10/fs","msg":"resolved","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.109146147Z"}
+{"layer_sha":"sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","level":"info","metrics":"latency","msg":"value=0.021862 milliseconds; prefetch_size=0 bytes","operation":"prefetch_total","time":"2026-12-05T03:40:54.109302332Z"}
+{"level":"debug","msg":"completed to prefetch","time":"2026-12-05T03:40:54.109337512Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs","msg":"resolving","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884","time":"2026-12-05T03:40:54.111064881Z"}
+{"digest":"sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884","error":null,"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs","msg":"using default handler","ref":"172.31.82.114:5000/model-ballast:estargz-140g","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884","time":"2026-12-05T03:40:54.111173074Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs","msg":"resolving","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","time":"2026-12-05T03:40:54.111237987Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.111354853Z"}
+{"digest":"sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","error":null,"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs","msg":"using default handler","ref":"172.31.82.114:5000/model-ballast:estargz-140g","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","time":"2026-12-05T03:40:54.111361169Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","time":"2026-12-05T03:40:54.111576118Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/10/fs","msg":"resolved","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.112677702Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.112732249Z"}
+{"layer_sha":"sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","level":"info","metrics":"latency","msg":"value=0.009724 milliseconds; prefetch_size=0 bytes","operation":"prefetch_total","time":"2026-12-05T03:40:54.112737804Z"}
+{"level":"debug","msg":"completed to prefetch","time":"2026-12-05T03:40:54.112777683Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs","msg":"resolved","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884","time":"2026-12-05T03:40:54.137405554Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs","msg":"verified","time":"2026-12-05T03:40:54.137456458Z"}
+{"layer_sha":"sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884","level":"info","metrics":"latency","msg":"value=0.008673 milliseconds; prefetch_size=0 bytes","operation":"prefetch_total","time":"2026-12-05T03:40:54.137457382Z"}
+{"level":"debug","msg":"completed to prefetch","time":"2026-12-05T03:40:54.137582860Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884","time":"2026-12-05T03:40:54.138846889Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.138848127Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"resolving","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4","time":"2026-12-05T03:40:54.138887171Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.138888368Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"resolving","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5","time":"2026-12-05T03:40:54.138892236Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"resolving","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:6a19767af7a0a5545beaf02e76591cb8cbc54bfcf1e03bd0bc987197df988a00","time":"2026-12-05T03:40:54.138890115Z"}
+{"digest":"sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4","error":null,"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"using default handler","ref":"172.31.82.114:5000/model-ballast:estargz-140g","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4","time":"2026-12-05T03:40:54.139039282Z"}
+{"digest":"sha256:6a19767af7a0a5545beaf02e76591cb8cbc54bfcf1e03bd0bc987197df988a00","error":null,"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"using default handler","ref":"172.31.82.114:5000/model-ballast:estargz-140g","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:6a19767af7a0a5545beaf02e76591cb8cbc54bfcf1e03bd0bc987197df988a00","time":"2026-12-05T03:40:54.139121301Z"}
+{"digest":"sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5","error":null,"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"using default handler","ref":"172.31.82.114:5000/model-ballast:estargz-140g","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5","time":"2026-12-05T03:40:54.139105619Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","time":"2026-12-05T03:40:54.138864378Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs","msg":"resolved","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","time":"2026-12-05T03:40:54.139963005Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","time":"2026-12-05T03:40:54.140033285Z"}
+{"layer_sha":"sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","level":"info","metrics":"latency","msg":"value=0.011649 milliseconds; prefetch_size=0 bytes","operation":"prefetch_total","time":"2026-12-05T03:40:54.140068664Z"}
+{"level":"debug","msg":"completed to prefetch","time":"2026-12-05T03:40:54.140084635Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"resolved","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4","time":"2026-12-05T03:40:54.166030386Z"}
+{"layer_sha":"sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4","level":"info","metrics":"latency","msg":"value=0.008541 milliseconds; prefetch_size=0 bytes","operation":"prefetch_total","time":"2026-12-05T03:40:54.166082630Z"}
+{"level":"debug","msg":"completed to prefetch","time":"2026-12-05T03:40:54.166096890Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"resolved","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:6a19767af7a0a5545beaf02e76591cb8cbc54bfcf1e03bd0bc987197df988a00","time":"2026-12-05T03:40:54.175663480Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"verified","time":"2026-12-05T03:40:54.175732666Z"}
+{"layer_sha":"sha256:6a19767af7a0a5545beaf02e76591cb8cbc54bfcf1e03bd0bc987197df988a00","level":"info","metrics":"latency","msg":"value=0.021059 milliseconds; prefetch_size=0 bytes","operation":"prefetch_total","time":"2026-12-05T03:40:54.175737000Z"}
+{"level":"debug","msg":"completed to prefetch","time":"2026-12-05T03:40:54.175814976Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/7/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.177029308Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/7/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","time":"2026-12-05T03:40:54.177058519Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/7/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884","time":"2026-12-05T03:40:54.177065863Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/7/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4","time":"2026-12-05T03:40:54.177059229Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/7/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.177074532Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/7/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","time":"2026-12-05T03:40:54.177046066Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/7/fs","msg":"verified","time":"2026-12-05T03:40:54.177128724Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs","msg":"resolved","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5","time":"2026-12-05T03:40:54.177223689Z"}
+{"layer_sha":"sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5","level":"info","metrics":"latency","msg":"value=0.011921 milliseconds; prefetch_size=0 bytes","operation":"prefetch_total","time":"2026-12-05T03:40:54.177270252Z"}
+{"level":"debug","msg":"completed to prefetch","time":"2026-12-05T03:40:54.177288772Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/11/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.186750132Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/11/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.186778936Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/11/fs","msg":"verified","time":"2026-12-05T03:40:54.186788351Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5","time":"2026-12-05T03:40:54.187846784Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.187854354Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs","msg":"verified","time":"2026-12-05T03:40:54.187891707Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","time":"2026-12-05T03:40:54.187876111Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4","time":"2026-12-05T03:40:54.187861602Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884","time":"2026-12-05T03:40:54.187867288Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.187886147Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","time":"2026-12-05T03:40:54.187919921Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/12/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.188837634Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/12/fs","msg":"verified","time":"2026-12-05T03:40:54.188861124Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/9/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.189586935Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/9/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.189608738Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/9/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","time":"2026-12-05T03:40:54.189629958Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/9/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","time":"2026-12-05T03:40:54.189594883Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/9/fs","msg":"verified","time":"2026-12-05T03:40:54.189695017Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.190599687Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:6a19767af7a0a5545beaf02e76591cb8cbc54bfcf1e03bd0bc987197df988a00\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:6a19767af7a0a5545beaf02e76591cb8cbc54bfcf1e03bd0bc987197df988a00","time":"2026-12-05T03:40:54.190618913Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","time":"2026-12-05T03:40:54.190641513Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4","time":"2026-12-05T03:40:54.190602684Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","time":"2026-12-05T03:40:54.190662205Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.190655955Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"resolving","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:0b999f9a90b51b49aed38cdbf39c72e3d85aaf38f9e4ea67da173b9f7889c7f1","time":"2026-12-05T03:40:54.190612194Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5","time":"2026-12-05T03:40:54.190643410Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884","time":"2026-12-05T03:40:54.190647951Z"}
+{"digest":"sha256:0b999f9a90b51b49aed38cdbf39c72e3d85aaf38f9e4ea67da173b9f7889c7f1","error":null,"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"using default handler","ref":"172.31.82.114:5000/model-ballast:estargz-140g","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:0b999f9a90b51b49aed38cdbf39c72e3d85aaf38f9e4ea67da173b9f7889c7f1","time":"2026-12-05T03:40:54.190753973Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"resolved","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:0b999f9a90b51b49aed38cdbf39c72e3d85aaf38f9e4ea67da173b9f7889c7f1","time":"2026-12-05T03:40:54.196230891Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs","msg":"verified","time":"2026-12-05T03:40:54.196255652Z"}
+{"layer_sha":"sha256:0b999f9a90b51b49aed38cdbf39c72e3d85aaf38f9e4ea67da173b9f7889c7f1","level":"info","metrics":"latency","msg":"value=0.026029 milliseconds; prefetch_size=0 bytes","operation":"prefetch_total","time":"2026-12-05T03:40:54.196289580Z"}
+{"level":"debug","msg":"completed to prefetch","time":"2026-12-05T03:40:54.196308486Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:9777bef9efcee8af6fa6de4845226a969ac37b4c259149eb743aa8aaead0762f","time":"2026-12-05T03:40:54.196978143Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"resolving","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c","time":"2026-12-05T03:40:54.197011904Z"}
+{"digest":"sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c","error":null,"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"using default handler","ref":"172.31.82.114:5000/model-ballast:estargz-140g","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c","time":"2026-12-05T03:40:54.197070693Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:0b999f9a90b51b49aed38cdbf39c72e3d85aaf38f9e4ea67da173b9f7889c7f1\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:0b999f9a90b51b49aed38cdbf39c72e3d85aaf38f9e4ea67da173b9f7889c7f1","time":"2026-12-05T03:40:54.197196872Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:6a19767af7a0a5545beaf02e76591cb8cbc54bfcf1e03bd0bc987197df988a00\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:6a19767af7a0a5545beaf02e76591cb8cbc54bfcf1e03bd0bc987197df988a00","time":"2026-12-05T03:40:54.197215859Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:c26c5a0177de359388f04233cb0f2c469982662288e2a7b0e9d0658efa9d6ca5","time":"2026-12-05T03:40:54.197232311Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:187927983cc11142eeaa63f223fbb0d197c9eb2e5516a9de756c7f71d15ea2c4","time":"2026-12-05T03:40:54.197249575Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:b0c52c05ab271b5ff89bf0ebc651f7f7ee433a19df61834245be5fa8a9cb2884","time":"2026-12-05T03:40:54.197262577Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:59fa450ddcdd6a98cfc81fa554878a6bbb050c1da8f11426e63ad21ea45be22f","time":"2026-12-05T03:40:54.197273492Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:e6950271a597cd6c7ada07fd25d73b90a574d61b97e3ca30f4b36aaea6c01418","time":"2026-12-05T03:40:54.197293244Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"hit layer cache \"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532\"","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:4dbcc0b25789d9fe38b68e8409d9f663d633e0104d085562ee085fc7983e0532","time":"2026-12-05T03:40:54.197304363Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"resolved","src":"172.31.82.114:5000/model-ballast:estargz-140g/sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c","time":"2026-12-05T03:40:54.204107958Z"}
+{"layer_sha":"sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c","level":"info","metrics":"latency","msg":"value=0.007493 milliseconds; prefetch_size=0 bytes","operation":"prefetch_total","time":"2026-12-05T03:40:54.204151233Z"}
+{"level":"debug","msg":"completed to prefetch","time":"2026-12-05T03:40:54.204175505Z"}
+{"level":"debug","mountpoint":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"verified","time":"2026-12-05T03:40:54.204151942Z"}
+{"layer_sha":"sha256:0b999f9a90b51b49aed38cdbf39c72e3d85aaf38f9e4ea67da173b9f7889c7f1","level":"info","metrics":"latency","msg":"value=5027.405587 milliseconds","operation":"background_fetch_decompress","time":"2026-12-05T03:40:59.223655529Z"}
+{"layer_sha":"sha256:0b999f9a90b51b49aed38cdbf39c72e3d85aaf38f9e4ea67da173b9f7889c7f1","level":"info","metrics":"latency","msg":"value=5027.454972 milliseconds","operation":"background_fetch_total","time":"2026-12-05T03:40:59.223700905Z"}
+{"level":"debug","msg":"completed to fetch all layer data in background","time":"2026-12-05T03:40:59.223718585Z"}
+{"layer_sha":"sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c","level":"info","metrics":"latency","msg":"value=5456.854152 milliseconds","operation":"background_fetch_decompress","time":"2026-12-05T03:40:59.660993830Z"}
+{"layer_sha":"sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c","level":"info","metrics":"latency","msg":"value=5456.918 milliseconds","operation":"background_fetch_total","time":"2026-12-05T03:40:59.661053830Z"}
+{"level":"debug","msg":"completed to fetch all layer data in background","time":"2026-12-05T03:40:59.661063025Z"}
+{"bytes":410893997,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:25.139334332Z"}
+{"bytes":465891152,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:25.259500438Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:25.371679489Z"}
+{"bytes":573643056,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:25.539647945Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:25.683544113Z"}
+{"bytes":528055712,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:25.842344320Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:27.663407136Z"}
+{"bytes":416159504,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:28.496643160Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:30.070873645Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:30.998736329Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:32.127285796Z"}
+{"bytes":519767104,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:33.425403245Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:35.294309684Z"}
+{"bytes":378860768,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:36.618885799Z"}
+{"bytes":391293680,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:37.920088136Z"}
+{"bytes":370572160,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:38.571799924Z"}
+{"bytes":523911408,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:38.931891344Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:39.074346076Z"}
+{"bytes":366427856,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:39.210714231Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:39.358616752Z"}
+{"bytes":540488624,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:39.510193647Z"}
+{"bytes":391293680,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:39.650301432Z"}
+{"bytes":387149376,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:39.855767173Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:41.095493935Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:42.512150112Z"}
+{"bytes":532200016,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:43.633397515Z"}
+{"bytes":391293680,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:45.459782351Z"}
+{"bytes":383005072,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:46.679966790Z"}
+{"bytes":370572160,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:47.853042411Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:49.106802335Z"}
+{"bytes":461746848,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:50.422524162Z"}
+{"bytes":324984816,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:52.165138967Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:53.445099111Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:54.951989236Z"}
+{"bytes":378860768,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:56.279840706Z"}
+{"bytes":565354448,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:57.665146507Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:43:59.646767250Z"}
+{"bytes":383005072,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:00.963203874Z"}
+{"bytes":383005072,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:02.350503104Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:03.683069181Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:05.142326468Z"}
+{"bytes":507334192,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:06.215246985Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:08.023402707Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:09.338019019Z"}
+{"bytes":532200016,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:10.579443938Z"}
+{"bytes":383005072,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:12.408392405Z"}
+{"bytes":383005072,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:13.797609184Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:15.152194857Z"}
+{"bytes":511478496,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:16.508320128Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:17.825539145Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:19.066814333Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:20.344579167Z"}
+{"bytes":523911408,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:21.634087171Z"}
+{"bytes":378860768,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:23.434436887Z"}
+{"bytes":387149376,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:24.776276580Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:26.185321665Z"}
+{"bytes":511478496,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:27.609529020Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:28.995004623Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:30.118198843Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:31.303380062Z"}
+{"bytes":511478496,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:32.447080335Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:33.992549238Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:35.131948216Z"}
+{"bytes":536344320,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:36.294939908Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:38.255345944Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:39.393257814Z"}
+{"bytes":374716464,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:40.746152099Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:42.039545985Z"}
+{"bytes":374716464,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:43.744506342Z"}
+{"bytes":378860768,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:45.091876036Z"}
+{"bytes":383005072,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:46.475831253Z"}
+{"bytes":515622800,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:47.840787664Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:49.602690526Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:50.722361881Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:52.048640650Z"}
+{"bytes":499045584,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:53.301191514Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:55.007872181Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:56.344062393Z"}
+{"bytes":511478496,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:57.581297073Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:44:59.361436006Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:00.753821154Z"}
+{"bytes":515622800,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:01.926924871Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:03.734170279Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:04.837490922Z"}
+{"bytes":660673440,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:06.017157310Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:08.190940098Z"}
+{"bytes":378860768,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:09.489725513Z"}
+{"bytes":378860768,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:10.754161759Z"}
+{"bytes":532200016,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:12.232796051Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:13.836578231Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:15.021008806Z"}
+{"bytes":511478496,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:16.183437981Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:17.837781950Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:19.075328948Z"}
+{"bytes":374716464,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:20.457019019Z"}
+{"bytes":532200016,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:21.712946504Z"}
+{"bytes":387149376,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:23.521241506Z"}
+{"bytes":370572160,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:24.579031182Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:25.940008894Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:27.245279671Z"}
+{"bytes":511478496,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:28.514606179Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:30.344296123Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:31.668288271Z"}
+{"bytes":511478496,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:32.924393229Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:34.878694092Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:36.015458902Z"}
+{"bytes":507334192,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:37.294856851Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:39.069368472Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:40.309477703Z"}
+{"bytes":515622800,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:41.582281976Z"}
+{"bytes":370572160,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:43.296490213Z"}
+{"bytes":378860768,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:44.517994966Z"}
+{"bytes":366427856,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:46.053503402Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:47.138803935Z"}
+{"bytes":499045584,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:48.385173205Z"}
+{"bytes":370572160,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:50.029875017Z"}
+{"bytes":378860768,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:51.298795390Z"}
+{"bytes":428592416,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:52.565399632Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:54.080092495Z"}
+{"bytes":461746848,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:55.368844252Z"}
+{"bytes":333273424,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:57.125793508Z"}
+{"bytes":523911408,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:58.170420897Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:45:59.787278038Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:00.863049153Z"}
+{"bytes":333273424,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:02.299829792Z"}
+{"bytes":370572160,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:03.317125985Z"}
+{"bytes":412015200,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:04.430998486Z"}
+{"bytes":449313936,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:05.801654350Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:07.426192082Z"}
+{"bytes":461746848,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:08.433082662Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:09.925000248Z"}
+{"bytes":519767104,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:11.206482458Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:13.004316447Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:14.246568593Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:15.474196355Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:17.146417997Z"}
+{"bytes":457602544,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:18.505846703Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:19.963392025Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:21.184368470Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:22.904027295Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:24.112353446Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:25.819760894Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:27.076539895Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:28.380361608Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:30.216672472Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:31.339750286Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:32.923937158Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:34.192974529Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:35.717101604Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:36.884185280Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:38.380109716Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:39.043938611Z"}
+{"dropped":9287,"filesystem_bytes":56965517312,"index_bytes":41455351933,"level":"warning","msg":"cache accounting: the filesystem holds materially more than the index accounts for; rescanning the cache tree to regain an accurate index","time":"2026-12-05T03:46:39.043987305Z"}
+{"duration":2378265951,"files":432004,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-05T03:46:41.422272137Z"}
+{"index_total":42910201341,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":20024031747,"partition_used":62934233088,"time":"2026-12-05T03:46:41.422484306Z"}
+{"duration":2378493820,"index_bytes":42910201341,"level":"info","msg":"cache accounting: reconciliation rescan complete","time":"2026-12-05T03:46:41.422499512Z"}
+{"bytes":5012548976,"chunks":1285,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:46:53.974783831Z"}
+{"bytes":5003804672,"chunks":1193,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:11.376062201Z"}
+{"bytes":5012193280,"chunks":1195,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:28.534263263Z"}
+{"bytes":5016387584,"chunks":1196,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:45.815337813Z"}
+{"bytes":54525952,"chunks":13,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:45.972692033Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:46.136528828Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:46.308886596Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:46.475324298Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:46.656750582Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:46.824983906Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:46.979595989Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:47.141599964Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:47.300586982Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:47.481532212Z"}
+{"bytes":54525952,"chunks":13,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:47.642619270Z"}
+{"bytes":58720256,"chunks":14,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:47.828758684Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:48.018416611Z"}
+{"bytes":54525952,"chunks":13,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:48.172298112Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:48.339927320Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:48.503145268Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:48.651574097Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:48.811446755Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:48.975645196Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:49.133050446Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:49.305061128Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:49.460043288Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:49.622777667Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:49.773018255Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:49.933572631Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:50.103787407Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:50.286042126Z"}
+{"bytes":58720256,"chunks":14,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:50.450389195Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:50.614994362Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:50.772443783Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:50.929876416Z"}
+{"bytes":49260128,"chunks":405,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:51.094493465Z"}
+{"bytes":42050000,"chunks":841,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:51.286681120Z"}
+{"bytes":50750000,"chunks":1015,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:51.499326504Z"}
+{"bytes":14100000,"chunks":282,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:47:51.678286526Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:07.960719953Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:08.239373170Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:08.887821011Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:09.668406510Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:10.466267827Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:11.275294539Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:12.078554919Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:12.897768874Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:13.700556370Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:14.446578611Z"}
+{"bytes":161346962,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:14.727432548Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:15.322249183Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:16.112736425Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:16.920665861Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:17.723584768Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:18.597017523Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:19.406283700Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:20.217888415Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:20.971061955Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:21.296013473Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:21.878619945Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:22.666748842Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:23.374707427Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:24.177410189Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:24.943974668Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:25.767427364Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:26.543637843Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:27.253799810Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:27.542623622Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:28.162128911Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:28.978970642Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:29.786124844Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:30.522727184Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:31.364223418Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:32.169849705Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:32.963166372Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:33.724292049Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:34.027427807Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:34.578620380Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:35.392534770Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:36.142394367Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:36.928591847Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:37.740835002Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:38.614019252Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:39.359888597Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:40.071844774Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:40.349898241Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:40.906541737Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:41.666212214Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:42.429252722Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:43.226822328Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:44.068174293Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:44.817825310Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:45.574386350Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:46.293377018Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:46.563240234Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:47.166857608Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:47.930385077Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:48.772510150Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:49.509718724Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:50.287166611Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:51.098664943Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:51.845751168Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:52.545136508Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:52.820375262Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:53.379405856Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:54.165236648Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:54.905303657Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:55.623389302Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:56.396403208Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:57.173156813Z"}
+{"bytes":204796924,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:57.948040640Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:58.678048833Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:58.940683294Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:48:59.534494120Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:00.250440589Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:00.983793831Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:01.714986808Z"}
+{"bytes":204796287,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:02.434666573Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:03.132106976Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:03.890038657Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:04.563272309Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:04.822422929Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:05.366401568Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:06.106192059Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:06.824589416Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:07.534215186Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:08.238030254Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:09.013876800Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:09.719728859Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:10.451950958Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:14.510300816Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:14.589756533Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:14.664238748Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:14.741857289Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:14.826107953Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:14.909743976Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:15.068151645Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:15.782353353Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:16.476509010Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:16.759488036Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:17.243126570Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:17.921413302Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:18.661997739Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:19.368189206Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:20.294623463Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:21.085825971Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:21.881602141Z"}
+{"bytes":43450000,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:22.608718002Z"}
+{"bytes":161350000,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:26.257127375Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:26.353610944Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:26.438000917Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:26.518774880Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:26.603684181Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:26.690780549Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:26.952167587Z"}
+{"bytes":300115610,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:27.668817037Z"}
+{"bytes":200933552,"chunks":869,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:28.671391158Z"}
+{"bytes":331266464,"chunks":3227,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:28.927162616Z"}
+{"bytes":370572160,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:30.675169118Z"}
+{"bytes":353992165,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:31.996364289Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:33.208147157Z"}
+{"bytes":503187210,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:34.501709749Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:36.370649952Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:37.649168446Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:38.582683545Z"}
+{"dropped":63134,"filesystem_bytes":54165886461,"index_bytes":41596816215,"level":"warning","msg":"cache accounting: the filesystem holds materially more than the index accounts for; rescanning the cache tree to regain an accurate index","time":"2026-12-05T03:49:38.582732958Z"}
+{"duration":2553261203,"files":476050,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-05T03:49:41.136009879Z"}
+{"index_total":46836535959,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":28074192233,"partition_used":74910728192,"time":"2026-12-05T03:49:41.136174948Z"}
+{"duration":2553438409,"index_bytes":46836535959,"level":"info","msg":"cache accounting: reconciliation rescan complete","time":"2026-12-05T03:49:41.136185958Z"}
+{"bytes":5037359104,"chunks":1201,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:41.563774903Z"}
+{"bytes":9403629568,"chunks":2242,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:49.317118271Z"}
+{"bytes":62914560,"chunks":15,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:49.450734537Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:49.615848719Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:49.762993038Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:49.906427555Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:50.082394786Z"}
+{"bytes":54525952,"chunks":13,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:50.269185853Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:50.428809526Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:50.605269506Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:50.769031826Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:50.932999176Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:51.149862777Z"}
+{"bytes":54525952,"chunks":13,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:51.290618415Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:51.441143938Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:51.600192822Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:51.747363757Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:51.894542838Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:52.045425979Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:52.171286529Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:52.296799309Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:52.436840737Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:52.595414305Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:52.744773585Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:52.894424527Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:53.033828160Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:53.169513090Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:53.315277261Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:53.445143120Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:53.578750445Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:53.708362762Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:53.846105038Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:53.976613177Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:54.119491919Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:54.266555722Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:54.417776883Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:54.546111822Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:54.681422965Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:54.827861943Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:54.978044328Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:55.120882631Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:55.255349150Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:55.390780877Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:55.523416319Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:55.666692966Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:55.811999486Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:55.945009999Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:56.078240608Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:56.208472783Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:56.333235056Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:56.453996629Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:56.591076818Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:56.713701552Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:56.834471930Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:56.984005586Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:57.124942198Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:57.257554529Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:57.395553145Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:57.526101854Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:57.674107372Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:57.808237727Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:57.951118524Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:58.107702855Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:58.264217482Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:58.401845573Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:58.541523027Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:58.680273001Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:58.803834798Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:58.946524208Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:59.073229974Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:59.193310650Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:59.314839835Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:59.433555711Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:59.564992518Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:59.683737842Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:59.807032828Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:49:59.983037632Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:00.128244815Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:00.258304607Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:00.388754699Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:00.510506284Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:00.651254432Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:00.773866583Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:00.903594290Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:01.059423571Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:01.188853794Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:01.320540240Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:01.456211360Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:01.578072644Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:01.717525611Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:01.848527533Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:01.979783349Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:02.116142115Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:02.252391316Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:02.370453525Z"}
+{"bytes":25165824,"chunks":6,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:02.502257636Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:02.633897406Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:02.761662542Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:02.897985364Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:03.046295587Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:03.164980123Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:03.280871395Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:03.429656261Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:03.573158536Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:03.694588360Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:03.822412802Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:03.943392484Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:04.073779252Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:04.212573520Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:04.362342225Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:04.504771941Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:04.630995128Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:04.751856456Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:04.890655338Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:05.034158577Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:05.166348818Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:05.289865761Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:05.422296084Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:05.554686096Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:05.689109285Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:05.824161705Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:05.958301908Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:06.073576964Z"}
+{"bytes":25165824,"chunks":6,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:06.222424910Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:06.342565685Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:06.479607045Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:06.620411722Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:06.753994194Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:06.865198392Z"}
+{"bytes":29360128,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:06.993619928Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:07.143764833Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:07.258998491Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:07.405473180Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:07.546082610Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:07.685258726Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:07.822000502Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:07.957588552Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:08.118001544Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:08.270552784Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:08.411405854Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:08.558348814Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:08.724385948Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:08.882981330Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:09.028777771Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:09.197679627Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:09.321171041Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:09.446927400Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:09.609409848Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:09.757557042Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:09.896554858Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:10.058630886Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:10.189152292Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:10.356147578Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:10.490642249Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:10.625994156Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:10.763138770Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:10.903777115Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:11.047041924Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:11.204216947Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:11.334412778Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:11.484216442Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:11.620260848Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:11.737574810Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:11.862634774Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:11.986592319Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:12.103686946Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:12.220321837Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:12.352577214Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:12.486094324Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:12.609453324Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:12.756460339Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:12.876610498Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:12.990235396Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:13.124991483Z"}
+{"bytes":29360128,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:13.252549004Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:13.361675937Z"}
+{"bytes":29360128,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:13.522802840Z"}
+{"bytes":50331648,"chunks":12,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:13.641501043Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:13.776347245Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:13.942070019Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:14.064493373Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:14.204363661Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:14.340953309Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:14.466140667Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:14.609152607Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:14.744127406Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:14.885366415Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:15.018000068Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:15.137227001Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:15.271889615Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:15.403989895Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:15.557310475Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:15.683577142Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:15.834133840Z"}
+{"bytes":46137344,"chunks":11,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:15.978511591Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:16.118238832Z"}
+{"bytes":41943040,"chunks":10,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:16.254811258Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:16.385863196Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:16.519542390Z"}
+{"bytes":37748736,"chunks":9,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:16.641776971Z"}
+{"bytes":33554432,"chunks":8,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:16.796981657Z"}
+{"bytes":12582912,"chunks":3,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:16.947590517Z"}
+{"bytes":29360128,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:33.322053461Z"}
+{"bytes":1257103216,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:33.663992961Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:37.728033227Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:38.490708328Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:39.311581951Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:40.095835064Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:40.848928971Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:41.596115610Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:42.337421331Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:43.018755161Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:43.248696843Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:43.924529050Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:44.669747570Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:45.485269225Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:46.232110436Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:47.008190845Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:47.790093261Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:48.597128726Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:49.292084298Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:49.522184651Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:50.154329650Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:50.938595186Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:51.683192994Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:52.453672437Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:53.250547208Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:54.010328263Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:54.788866953Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:55.431787448Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:55.669452691Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:56.307374032Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:57.115241360Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:57.893572862Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:58.609947819Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:50:59.451750358Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:00.160405011Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:00.923686057Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:01.592889777Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:01.836159733Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:02.459832139Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:03.210677427Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:04.011354114Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:04.775120973Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:05.580891043Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:06.346987211Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:07.096992632Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:07.816547045Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:08.059467239Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:08.628412173Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:09.443410476Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:10.163269853Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:10.950282990Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:11.666312051Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:12.393561945Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:13.190879688Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:13.890898152Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:14.105087621Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:14.699774455Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:15.469031988Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:16.211496058Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:16.968013938Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:17.698575899Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:18.430344065Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:19.247072083Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:19.924956278Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:20.159189852Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:20.750327512Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:21.493141015Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:22.233549146Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:23.007684012Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:23.875293928Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:24.637043241Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:25.395381783Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:26.050478607Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:26.290273887Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:26.863873496Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:27.623804274Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:28.425449282Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:29.195431545Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:29.938517664Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:30.761377271Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:31.513818567Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:32.189069998Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:32.434134420Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:33.057062666Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:33.834751874Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:34.587851115Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:35.337415063Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:36.101666884Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:36.841379017Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:37.641993797Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:38.278437243Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:38.524686673Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:39.160312940Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:39.905984462Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:40.690574581Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:41.513947715Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:42.295301130Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:43.037502297Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:43.847151178Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:44.502630455Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:44.755311761Z"}
+{"bytes":204796953,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:45.349663893Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:46.134918251Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:46.841801983Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:47.604223256Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:48.321123355Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:49.078671319Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:49.793082515Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:50.483229348Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:50.717561216Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:51.295549063Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:52.037362176Z"}
+{"bytes":204797374,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:52.793227875Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:53.524569006Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:54.290186504Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:55.024279479Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:55.786326029Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:56.404106056Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:56.640688238Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:57.256672933Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:58.004393094Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:58.844472526Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:51:59.581850836Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:00.328532582Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:01.067521328Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:01.797055872Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:02.469472342Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:02.677874756Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:03.292641804Z"}
+{"bytes":266964560,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:04.073055367Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:05.078493765Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:06.715892603Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:07.935515426Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:09.167053131Z"}
+{"bytes":453458240,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:10.826576524Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:12.212996490Z"}
+{"bytes":353644944,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:12.464577048Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:13.574156579Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:14.809426309Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:16.574072158Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:17.768037828Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:19.049463988Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:20.756992587Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:21.948583231Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:23.453161798Z"}
+{"bytes":345356336,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:23.723779075Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:24.789272819Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:26.006000277Z"}
+{"bytes":308407600,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:27.739592126Z"}
+{"bytes":499045584,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:28.908205084Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:30.596337604Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:31.821363277Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:33.519108026Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:34.622397741Z"}
+{"bytes":477974064,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:34.901502476Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:36.399632340Z"}
+{"bytes":453458240,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:37.611410695Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:39.204238751Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:40.356502081Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:41.897485906Z"}
+{"bytes":457602544,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:43.058763667Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:44.701283688Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:45.774348914Z"}
+{"bytes":473829760,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:46.072276506Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:47.503357076Z"}
+{"bytes":457602544,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:48.731113339Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:50.330645505Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:51.563127146Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:53.264700597Z"}
+{"bytes":465891152,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:54.521575574Z"}
+{"bytes":333273424,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:56.082749419Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:57.133702413Z"}
+{"bytes":473829760,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:57.409969097Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:52:58.904632986Z"}
+{"bytes":449313936,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:00.184477369Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:01.744496739Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:02.937676000Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:04.557222579Z"}
+{"bytes":457602544,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:05.751698795Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:07.366072505Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:08.459454901Z"}
+{"bytes":486262672,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:08.751292989Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:10.320875185Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:11.506834755Z"}
+{"bytes":465891152,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:12.711499337Z"}
+{"bytes":333273424,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:14.339782609Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:15.469175611Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:17.063069931Z"}
+{"bytes":461746848,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:18.268997985Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:19.711695770Z"}
+{"bytes":337067728,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:19.993516915Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:21.025353421Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:22.607821009Z"}
+{"bytes":453458240,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:23.860226724Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:25.423193382Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:26.654482932Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:28.304033980Z"}
+{"bytes":461746848,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:29.582041703Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:31.009967088Z"}
+{"bytes":341212032,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:31.263994234Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:32.354199024Z"}
+{"bytes":333273424,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:33.982431954Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:35.135126811Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:36.691338914Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:37.894415628Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:39.582984472Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:40.815633527Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:42.275708753Z"}
+{"bytes":345356336,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:42.542194242Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:43.663924017Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:45.386138361Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:46.599795574Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:48.179098503Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:49.398043719Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:51.025271503Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:52.260191057Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:53.264684687Z"}
+{"bytes":477974064,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:53.513999965Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:55.021523627Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:56.245716245Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:57.892515045Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:53:59.179476508Z"}
+{"bytes":362283552,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:00.794085184Z"}
+{"bytes":329129120,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:02.094537388Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:03.285535687Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:04.798534865Z"}
+{"bytes":349500640,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:05.054651118Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:06.167400534Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:07.846809186Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:09.080780136Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:10.735429898Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:11.916185774Z"}
+{"bytes":461746848,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:13.142585101Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:14.725840963Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:15.806088266Z"}
+{"bytes":486262672,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:16.061472324Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:17.591729355Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:18.825028920Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:20.144859502Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:21.828149228Z"}
+{"bytes":457602544,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:23.088585702Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:24.691490180Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:25.934352158Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:27.443243041Z"}
+{"bytes":353644944,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:27.711160802Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:28.900043641Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:30.572989763Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:31.820384190Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:33.047365054Z"}
+{"bytes":333273424,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:34.643152638Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:35.799386870Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:37.524896270Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:38.613828196Z"}
+{"bytes":353644944,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:38.880669183Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:40.042694715Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:41.669654096Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:42.876942831Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:44.567345587Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:45.797034048Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:47.405554883Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:48.594155987Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:50.162271492Z"}
+{"bytes":341212032,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:50.412750046Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:51.495332438Z"}
+{"bytes":503189888,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:52.652568528Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:54.454281454Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:55.673459613Z"}
+{"bytes":320840512,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:57.311013543Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:54:58.447330197Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:00.112218721Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:01.183529021Z"}
+{"bytes":345356336,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:01.423853002Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:02.553401134Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:04.263444169Z"}
+{"bytes":499045584,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:05.474164806Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:07.142889699Z"}
+{"bytes":329129120,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:08.344763598Z"}
+{"bytes":499045584,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:09.578165194Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:11.266417158Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:12.363824912Z"}
+{"bytes":494551280,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:12.630458394Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:14.211816684Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:15.411882831Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:17.055641219Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:18.218161131Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:19.507119419Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:21.154108853Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:22.322875303Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:23.845643210Z"}
+{"bytes":345356336,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:24.109067865Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:25.169505268Z"}
+{"bytes":499045584,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:26.339639169Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:28.080840700Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:29.360563985Z"}
+{"bytes":324984816,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:31.061358567Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:32.200239187Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:33.852555982Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:34.931293578Z"}
+{"bytes":345356336,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:35.181353723Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:36.283505838Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:37.980012175Z"}
+{"bytes":499045584,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:39.181430658Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:40.891528628Z"}
+{"bytes":445169632,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:42.096382192Z"}
+{"bytes":378860768,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:43.616442208Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:44.932073028Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:46.061577340Z"}
+{"bytes":498695584,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:46.327678256Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:47.929307809Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:49.192605440Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:50.862393674Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:52.047792517Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:53.256373241Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:54.950511931Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:56.161753065Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:57.669076266Z"}
+{"bytes":349500640,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:57.921703157Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:55:59.058746311Z"}
+{"bytes":503189888,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:00.272548373Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:01.964312935Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:03.194514246Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:04.940702082Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:06.201146490Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:07.831247359Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:08.915458387Z"}
+{"bytes":337067728,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:09.166945594Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:10.238526744Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:11.905116677Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:13.062809989Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:14.674290751Z"}
+{"bytes":457602544,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:15.939753847Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:17.500689881Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:18.766897667Z"}
+{"bytes":29360128,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:19.831640284Z"}
+{"bytes":453108240,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:20.103086439Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:21.622251904Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:22.922439355Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:24.644770494Z"}
+{"bytes":457602544,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:25.879794727Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:27.486392846Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:28.793022056Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:30.080089516Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:31.565496110Z"}
+{"bytes":349500640,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:31.814126294Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:32.913460138Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:34.629768840Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:35.888663248Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:37.071709828Z"}
+{"bytes":333273424,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:38.795136315Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:40.044647429Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:41.695368288Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:42.794377379Z"}
+{"bytes":482118368,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:43.054634455Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:44.696467659Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:46.039771202Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:47.233760545Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:48.898853001Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:50.106620611Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:51.798181378Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:53.022631893Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:54.601578472Z"}
+{"bytes":357789248,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:54.860445034Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:55.843060262Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:57.020351065Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:56:58.763583348Z"}
+{"bytes":465891152,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:00.015108412Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:01.651822734Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:02.927744473Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:04.517678964Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:05.630241329Z"}
+{"bytes":357789248,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:05.863033183Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:07.050074607Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:08.804135493Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:10.081699141Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:11.775692267Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:12.998585083Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:14.338958039Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:15.991597051Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:17.087595576Z"}
+{"bytes":477974064,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:17.348625445Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:18.799479611Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:20.057008187Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:21.297100424Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:22.834996840Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:24.135863432Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:25.726887128Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:26.961549206Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:28.512167173Z"}
+{"bytes":345356336,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:28.790166897Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:29.891893098Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:31.203342415Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:32.887159367Z"}
+{"bytes":465891152,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:34.104349896Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:35.709268649Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:36.991815814Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:38.647596202Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:39.730924976Z"}
+{"bytes":349500640,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:39.993410090Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:41.077552848Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:42.804996819Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:44.037160356Z"}
+{"bytes":324984816,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:45.709525379Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:46.845533241Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:48.561734417Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:49.855326193Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:50.985320720Z"}
+{"bytes":482118368,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:51.236597333Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:52.749865064Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:53.978874909Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:55.662540230Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:56.882835883Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:58.514750673Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:57:59.770117782Z"}
+{"bytes":499045584,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:01.006777390Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:02.584962745Z"}
+{"bytes":345356336,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:02.820733512Z"}
+{"bytes":499045584,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:03.977266192Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:05.749194064Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:06.964081695Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:08.203477012Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:09.875250063Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:11.131221434Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:12.777384947Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:13.851532650Z"}
+{"bytes":486262672,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:14.126196091Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:15.665606465Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:16.881767122Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:18.531405860Z"}
+{"bytes":333273424,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:19.725220201Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:20.926283672Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:22.624446901Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:23.877504679Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:30.117004495Z"}
+{"bytes":345356336,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:30.366433926Z"}
+{"bytes":465891152,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:30.761315321Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:31.346518291Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:31.869232033Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:32.354528655Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:32.905519120Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:33.352363638Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:34.033417237Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:34.475607801Z"}
+{"bytes":494551280,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:34.800559027Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:35.249168964Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:35.636185415Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:36.264037461Z"}
+{"bytes":403726592,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:36.898478235Z"}
+{"bytes":424448112,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:37.369774860Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:37.946318607Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:38.499009556Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:38.972928923Z"}
+{"bytes":353644944,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:39.281403555Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:39.640765631Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:40.277974902Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:40.729820822Z"}
+{"bytes":465891152,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:41.343188936Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:41.912135150Z"}
+{"bytes":474179760,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:42.362037499Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:43.016360306Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:43.444223499Z"}
+{"bytes":477974064,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:43.791630455Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:44.366644825Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:44.762243040Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:45.378993056Z"}
+{"bytes":329129120,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:46.019594405Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:46.376556142Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:46.986564478Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:47.443230482Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:47.975172140Z"}
+{"bytes":353644944,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:48.264615192Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:48.610040408Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:49.019689280Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:49.736451085Z"}
+{"bytes":465891152,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:50.359383521Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:50.987539006Z"}
+{"bytes":356689248,"chunks":4067,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:51.406210330Z"}
+{"bytes":203050000,"chunks":4061,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:51.919191167Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:52.133096360Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:52.386656347Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:52.656628447Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:53.111581031Z"}
+{"bytes":461746848,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:53.584433456Z"}
+{"bytes":349850640,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:54.333788021Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:54.859015640Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:55.490267689Z"}
+{"bytes":494901280,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:55.938142797Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:56.470078411Z"}
+{"bytes":345356336,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:56.744782918Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:57.156651809Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:57.583441843Z"}
+{"bytes":358139248,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:58.173605052Z"}
+{"bytes":465891152,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:58.795731060Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:58:59.525424607Z"}
+{"bytes":324984816,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:00.012336303Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:00.510859950Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:00.701589629Z"}
+{"bytes":204450000,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:01.002301562Z"}
+{"bytes":407870896,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:01.258364260Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:01.766860360Z"}
+{"bytes":478324064,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:02.208855682Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:02.826449529Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:03.403458530Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:04.063227231Z"}
+{"bytes":486612672,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:04.482831853Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:05.001818252Z"}
+{"bytes":341212032,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:05.275988456Z"}
+{"bytes":353994944,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:05.764934243Z"}
+{"bytes":482468368,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:06.196314447Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:06.822053690Z"}
+{"bytes":470035456,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:07.291032754Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:08.013514866Z"}
+{"bytes":490756976,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:08.471756599Z"}
+{"bytes":345706336,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:09.166960975Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:09.500412262Z"}
+{"bytes":490406976,"chunks":4089,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:09.796684604Z"}
+{"bytes":341562032,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:10.384958214Z"}
+{"bytes":337417728,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:10.995099084Z"}
+{"bytes":581931664,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:11.417131254Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:12.210308830Z"}
+{"bytes":557065840,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:12.658709553Z"}
+{"bytes":519767104,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:13.411711702Z"}
+{"bytes":204800000,"chunks":4096,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:14.174709546Z"}
+{"bytes":350000,"chunks":7,"level":"debug","msg":"cache accounting: evicted cached chunks","policy":"lru","time":"2026-12-05T03:59:14.261129101Z"}

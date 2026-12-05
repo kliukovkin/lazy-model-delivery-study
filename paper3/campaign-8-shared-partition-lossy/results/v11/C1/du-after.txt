@@ -1,0 +1,9 @@
+# httpcache fscache stargzroot snapshotter total
+23453594595 23995613184 47755287011 150456373551 197994785188
+--- filler ---
+29000007680 -rw-r--r-- 1 root root 29000000000 Dec  5 02:55 /data/v11filler.img
+--- cache partition top level ---
+16384	/cache-part/lost+found
+145014784	/cache-part/snapshotter
+49357422592	/cache-part/stargz
+49502703616	/cache-part

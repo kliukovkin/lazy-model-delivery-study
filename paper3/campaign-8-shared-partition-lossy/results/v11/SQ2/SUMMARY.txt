@@ -1,0 +1,30 @@
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1039.313
+ERRNOS none
+--- read_s --- 1039.436
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796442215,1796442218.341220133,1796442218.422722681,3000000000,0,none,0,45730597312,1447,0,4.7352655872e+10,1
+E2,10000000000,13000000000,1796442395,1796442398.814300710,1796442398.870968276,13000000000,0,none,0,NA,NA,NA,4.7253655552e+10,1
+E3a,8000000000,21000000000,1796442575,1796442578.412823245,1796442578.443676186,21000000000,0,none,0,NA,NA,NA,4.6991456047e+10,1
+E3b,8000000000,29000000000,1796442585,1796442588.603761858,1796442588.639244428,29000000000,0,none,0,NA,NA,NA,4.3510462775e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=2
+rescan_complete_fm=2
+rescan_failed_fm=0
+reconciled_lines_fm=3
+emergency_eviction_fm=0
+--- evictions --- 2962122
+--- evicted_bytes --- 291560037418
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 210290
+--- rebuilds (start -> end) --- 1 -> 3
+--- pod --- Running restarts=0

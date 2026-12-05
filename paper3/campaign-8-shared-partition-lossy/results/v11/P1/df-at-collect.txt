@@ -1,0 +1,2 @@
+Filesystem       1B-blocks        Used   Available Use% Mounted on
+/dev/nvme1n1p2 97828376576 49429913600 43381710848  54% /cache-part

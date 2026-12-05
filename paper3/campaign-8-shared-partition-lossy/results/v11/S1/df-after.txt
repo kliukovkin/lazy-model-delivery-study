@@ -1,0 +1,6 @@
+--- cache partition ---
+Filesystem       1B-blocks        Used   Available Use% Mounted on
+/dev/nvme1n1p2 97828376576 78288252928 14523371520  85% /cache-part
+--- /data ---
+Filesystem         1B-blocks       Used     Available Use% Mounted on
+/dev/nvme1n1p1 1745986248704 3124531200 1654094991360   1% /data

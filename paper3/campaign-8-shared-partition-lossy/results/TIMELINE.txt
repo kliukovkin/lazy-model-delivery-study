@@ -1,0 +1,62 @@
+[2026-12-05T00:55:53Z] bring-up: 99-aws-lifecycle.sh up
+[2026-12-05T00:56:17Z] instances running
+[2026-12-05T00:56:30Z] ssh up on both hosts, harness pushed
+[2026-12-05T00:56:30Z] registry: 00-registry-host-setup.sh; node1: 00-node-host-setup.sh
+[2026-12-05T00:57:37Z] reg: reg-setup OK
+[2026-12-05T00:57:37Z] registry: SIZES_GB=140 02-build-artifacts.sh
+[2026-12-05T00:57:38Z] node1: node-setup OK
+[2026-12-05T00:57:38Z] node1: 06-node-bootstrap.sh (cluster, SUT @ 6e87e34e, idxdump, stargz)
+[2026-12-05T00:59:29Z] node1: node-boot OK
+[2026-12-05T01:38:49Z] reg: reg-build OK
+[2026-12-05T01:38:49Z] registry: waiting for the background eStargz conversion
+[2026-12-05T02:22:34Z] registry: estargz-140g pushed
+{"name":"model-ballast","tags":["B-140g","estargz-140g"]}
+
+custom-predictor:v5 HTTP 404
+[2026-12-05T02:22:36Z] bring-up complete
+[2026-12-05T02:22:38Z] campaign: re-pushing the harness as it stands now
+[2026-12-05T02:22:46Z] campaign: smoke (18-smoke.sh) at +5213s
+[2026-12-05T02:22:57Z] campaign: P1 (arm P) at +5224s
+[2026-12-05T02:22:57Z] trial P1 arm P: registry baseline
+[2026-12-05T02:22:59Z] trial P1: launching node side (detached)
+[2026-12-05T02:41:43Z] trial P1: node side finished (ok=1); cutting registry window
+[2026-12-05T02:41:52Z] trial P1: collected
+[2026-12-05T02:41:52Z] campaign: C1 (arm C) at +6359s
+[2026-12-05T02:41:52Z] trial C1 arm C: registry baseline
+[2026-12-05T02:41:54Z] trial C1: launching node side (detached)
+[2026-12-05T03:01:14Z] trial C1: node side finished (ok=1); cutting registry window
+[2026-12-05T03:01:24Z] trial C1: collected
+[2026-12-05T03:01:24Z] campaign: S1 (arm S) at +7531s
+[2026-12-05T03:01:24Z] trial S1 arm S: registry baseline
+[2026-12-05T03:01:26Z] trial S1: launching node side (detached)
+[2026-12-05T03:20:48Z] trial S1: node side finished (ok=1); cutting registry window
+[2026-12-05T03:20:59Z] trial S1: collected
+[2026-12-05T03:20:59Z] campaign: S1 events that landed lossy = 0
+[2026-12-05T03:20:59Z] campaign: no S1 event landed lossy; running SQ1 (forced lossy) next, as TASK step 5 requires
+[2026-12-05T03:20:59Z] campaign: SQ1 (arm SQ) at +8706s
+[2026-12-05T03:20:59Z] trial SQ1 arm SQ: registry baseline
+[2026-12-05T03:21:02Z] trial SQ1: launching node side (detached)
+[2026-12-05T03:21:18Z] campaign: driver 72 stopped by operator after S1 (order correction: S2 not run; SQ1, SQ2, CQ1, SQ3 instead)
+[2026-12-05T03:22:08Z] campaign (73): adopting SQ1 at +8775s
+[2026-12-05T03:22:08Z] trial SQ1: adopting the node side already running (baseline taken by its run)
+[2026-12-05T03:40:15Z] trial SQ1: node side finished (ok=1); cutting registry window
+[2026-12-05T03:40:26Z] trial SQ1: collected
+[2026-12-05T03:40:26Z] campaign: SQ1 dropped updates before E1 (forced=0, dropped at E1=1199): later trials keep queue_size 256
+[2026-12-05T03:40:26Z] campaign: SQ2 (arm SQ) at +9873s
+[2026-12-05T03:40:26Z] trial SQ2 arm SQ: registry baseline
+[2026-12-05T03:40:30Z] trial SQ2: launching node side (detached)
+[2026-12-05T03:59:32Z] trial SQ2: node side finished (ok=1); cutting registry window
+[2026-12-05T03:59:44Z] trial SQ2: collected
+[2026-12-05T03:59:44Z] campaign: CQ1 (arm CQ) at +11031s
+[2026-12-05T03:59:44Z] trial CQ1 arm CQ: registry baseline
+[2026-12-05T03:59:49Z] trial CQ1: launching node side (detached)
+[2026-12-05T04:19:07Z] trial CQ1: node side finished (ok=1); cutting registry window
+[2026-12-05T04:19:20Z] trial CQ1: collected
+[2026-12-05T04:19:20Z] campaign: mean trial 1150s; projected session end with SQ3 = +13657s (limit 16200)
+[2026-12-05T04:19:20Z] campaign: SQ3 (arm SQ) at +12207s
+[2026-12-05T04:19:20Z] trial SQ3 arm SQ: registry baseline
+[2026-12-05T04:19:26Z] trial SQ3: launching node side (detached)
+[2026-12-05T04:38:46Z] trial SQ3: node side finished (ok=1); cutting registry window
+[2026-12-05T04:38:59Z] trial SQ3: collected
+[2026-12-05T04:39:00Z] campaign: trials done at +13387s; tearing down
+[2026-12-05T04:39:55Z] campaign: teardown done at +13442s

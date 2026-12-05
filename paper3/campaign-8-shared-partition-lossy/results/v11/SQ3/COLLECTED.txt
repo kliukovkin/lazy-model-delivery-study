@@ -1,0 +1,2 @@
+collected_utc=2026-12-05T04:38:15Z
+experiment=v11/SQ3

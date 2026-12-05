@@ -21,7 +21,8 @@ The paper numbers its campaigns **I–VI** in Table `tab:campaigns`
 | **IV** | [`campaign-4-confirmation-policy/`](campaign-4-confirmation-policy/) | Do the fixes hold under the original protocols? | §`sec:c4`; Fig. `fig:restart`; policy gate |
 | **V** | [`campaign-5-contended-policy/`](campaign-5-contended-policy/) | Does a contended regime separate LRU from 2Q? | §`sec:eval`, "Eviction policy: an honest negative" |
 | **VI** | [`campaign-6-tenancy-fleet/`](campaign-6-tenancy-fleet/) | Does the bound survive a second tenant and fleet concurrency? Is registry egress linear in node count? | §`sec:tenancy`; §`sec:limits` |
-| VII | [`campaign-7-shared-partition/`](campaign-7-shared-partition/) | With the cache on a partition shared with growing non-cache data, does the filesystem-derived pressure term over-evict? (Access revision; v10) | not yet in the paper; see `RUN-REPORT-v10.md` |
+| VII | [`campaign-7-shared-partition/`](campaign-7-shared-partition/) | With the cache on a partition shared with growing non-cache data, does the filesystem-derived pressure term over-evict? (Access revision; v10) | not in the paper; the path was not exercised (index never lossy), see `RUN-REPORT-v10.md`; superseded by VIII |
+| VIII | [`campaign-8-shared-partition-lossy/`](campaign-8-shared-partition-lossy/) | Same question with a binding 50 GB budget and filler events issued while the index is lossy: how much is over-evicted, for how long, at what cost? (Access revision; v11) | not yet in the paper; see `RUN-REPORT-v11.md` |
 | — | [`cross-snapshotter-audit/`](cross-snapshotter-audit/) | Is the failure class shared by SOCI and Nydus? | §`sec:audit`; Table `tab:audit` |
 
 On the rig these were spikes v4–v9 respectively; the internal `v4`…`v9` naming

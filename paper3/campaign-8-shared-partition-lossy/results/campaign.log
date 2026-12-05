@@ -1,0 +1,358 @@
+[2026-12-05T02:22:38Z] campaign: re-pushing the harness as it stands now
+pushed harness -> reg (REDACTED-PUBLIC-IP):~/bench
+pushed harness -> node1 (REDACTED-PUBLIC-IP):~/bench
+[2026-12-05T02:22:46Z] campaign: smoke (18-smoke.sh) at +5213s
+SMOKE_READY_OK ttfp_s=2.331
+--- file count + a real read through the FUSE mount ---
+ballast_files=280
+first_file=ballast-1.bin read_bytes=67108864 size=536870912
+--- snapshotter/cache state after the smoke read ---
+75455570 71303168 146824274 150456373551 150603388531
+/dev/nvme1n1p2 97828376576 298242048 92513382400   1% /var/lib/containerd-stargz-grpc
+   2591    4951 /usr/local/bin/containerd-stargz-grpc --log-level=debug --config=/etc/containerd-stargz-grpc/config.toml
+   2613    4951 /usr/local/bin/stargz-fuse-manager -address /run/containerd-stargz-grpc/fuse-manager.sock -fusestore-path /var/lib/containerd-stargz-grpc/fusestore.db -log-level debug
+SMOKE_OK
+[2026-12-05T02:22:57Z] campaign: P1 (arm P) at +5224s
+[2026-12-05T02:22:57Z] trial P1 arm P: registry baseline
+[2026-12-05T02:22:59Z] trial P1: launching node side (detached)
+[2026-12-05T02:41:43Z] trial P1: node side finished (ok=1); cutting registry window
+FETCHED v11/P1 from node1: 33 entries -> $HOME/oss/bench-results-v11/scripts-as-run/../results/v11/P1/
+[2026-12-05T02:41:52Z] trial P1: collected
+iface=ens5
+tx_before=2047996345
+window_begin_epoch=1796437379.653437294
+window_begin_utc=2026-12-05T02:22:59.654Z
+tx_after=188968696968
+window_end_epoch=1796438504.629961308
+window_end_utc=2026-12-05T02:41:44.630Z
+tx_delta_bytes=186920700623
+total_response_bytes=178620289095
+total_response_GB=178.620
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1030.080
+ERRNOS none
+--- read_s --- 1030.195
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796437800,1796437803.111628856,1796437803.112970081,0,0,arm P: marker only, nothing written,1,47344360349,0,0,4.7411466045e+10,0
+E2,10000000000,13000000000,1796437980,1796437983.781503030,1796437983.782616162,0,0,arm P: marker only, nothing written,1,NA,NA,NA,4.720481e+10,0
+E3a,8000000000,21000000000,1796438160,1796438163.499424716,1796438163.500765137,0,0,arm P: marker only, nothing written,1,NA,NA,NA,4.7333004304e+10,0
+E3b,8000000000,29000000000,1796438170,1796438173.382242198,1796438173.383551667,0,0,arm P: marker only, nothing written,1,NA,NA,NA,4.7307515696e+10,0
+--- flags ---
+/home/ubuntu/bench/../results/v11/P1/FLAG-E1-FORCED.txt
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+rescan_failed_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=0
+--- evictions --- 2895744
+--- evicted_bytes --- 284034718857
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-05T02:41:52Z] campaign: C1 (arm C) at +6359s
+[2026-12-05T02:41:52Z] trial C1 arm C: registry baseline
+[2026-12-05T02:41:54Z] trial C1: launching node side (detached)
+[2026-12-05T03:01:14Z] trial C1: node side finished (ok=1); cutting registry window
+FETCHED v11/C1 from node1: 33 entries -> $HOME/oss/bench-results-v11/scripts-as-run/../results/v11/C1/
+[2026-12-05T03:01:24Z] trial C1: collected
+iface=ens5
+tx_before=192891714175
+window_begin_epoch=1796438514.494321443
+window_begin_utc=2026-12-05T02:41:54.495Z
+tx_after=383762530512
+window_end_epoch=1796439675.790533596
+window_end_utc=2026-12-05T03:01:15.791Z
+tx_delta_bytes=190870816337
+total_response_bytes=182658248836
+total_response_GB=182.658
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1044.977
+ERRNOS none
+--- read_s --- 1045.098
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796438948,1796438951.146268407,1796438951.186227715,3000000000,0,none,1,47656654029,0,0,4.7271224269e+10,1
+E2,10000000000,13000000000,1796439128,1796439131.730976987,1796439131.764263268,13000000000,0,none,1,NA,NA,NA,4.7062263792e+10,1
+E3a,8000000000,21000000000,1796439308,1796439311.426872707,1796439311.452618814,21000000000,0,none,1,NA,NA,NA,4.7081513792e+10,1
+E3b,8000000000,29000000000,1796439318,1796439321.311835319,1796439321.337654155,29000000000,0,none,1,NA,NA,NA,4.7491566336e+10,1
+--- flags ---
+/home/ubuntu/bench/../results/v11/C1/FLAG-E1-FORCED.txt
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+rescan_failed_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=0
+--- evictions --- 2895872
+--- evicted_bytes --- 285441793611
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-05T03:01:24Z] campaign: S1 (arm S) at +7531s
+[2026-12-05T03:01:24Z] trial S1 arm S: registry baseline
+[2026-12-05T03:01:26Z] trial S1: launching node side (detached)
+[2026-12-05T03:20:48Z] trial S1: node side finished (ok=1); cutting registry window
+FETCHED v11/S1 from node1: 33 entries -> $HOME/oss/bench-results-v11/scripts-as-run/../results/v11/S1/
+[2026-12-05T03:20:59Z] trial S1: collected
+iface=ens5
+tx_before=387912345549
+window_begin_epoch=1796439686.923144538
+window_begin_utc=2026-12-05T03:01:26.924Z
+tx_after=572564595061
+window_end_epoch=1796440849.594387631
+window_end_utc=2026-12-05T03:20:49.595Z
+tx_delta_bytes=184652249512
+total_response_bytes=176919271075
+total_response_GB=176.919
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1060.389
+ERRNOS none
+--- read_s --- 1060.508
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796440118,1796440121.856017057,1796440121.914753481,3000000000,0,none,1,47577211613,0,0,4.7150160973e+10,1
+E2,10000000000,13000000000,1796440298,1796440301.471710436,1796440301.515204355,13000000000,0,none,1,NA,NA,NA,4.719516696e+10,1
+E3a,8000000000,21000000000,1796440478,1796440481.310251122,1796440481.356531395,21000000000,0,none,1,NA,NA,NA,4.7386620128e+10,1
+E3b,8000000000,29000000000,1796440488,1796440491.438133355,1796440491.468014427,29000000000,0,none,1,NA,NA,NA,4.7210489744e+10,1
+--- flags ---
+/home/ubuntu/bench/../results/v11/S1/FLAG-E1-FORCED.txt
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+rescan_failed_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=0
+--- evictions --- 2883584
+--- evicted_bytes --- 283791317611
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-05T03:20:59Z] campaign: S1 events that landed lossy = 0
+[2026-12-05T03:20:59Z] campaign: no S1 event landed lossy; running SQ1 (forced lossy) next, as TASK step 5 requires
+[2026-12-05T03:20:59Z] campaign: SQ1 (arm SQ) at +8706s
+[2026-12-05T03:20:59Z] trial SQ1 arm SQ: registry baseline
+[2026-12-05T03:21:02Z] trial SQ1: launching node side (detached)
+[2026-12-05T03:22:08Z] campaign (73): adopting SQ1 at +8775s
+[2026-12-05T03:22:08Z] trial SQ1: adopting the node side already running (baseline taken by its run)
+[2026-12-05T03:40:15Z] trial SQ1: node side finished (ok=1); cutting registry window
+FETCHED v11/SQ1 from node1: 32 entries -> $HOME/oss/bench-results-v11/scripts-as-run/../results/v11/SQ1/
+[2026-12-05T03:40:26Z] trial SQ1: collected
+iface=ens5
+tx_before=577440573466
+window_begin_epoch=1796440862.665073561
+window_begin_utc=2026-12-05T03:21:02.666Z
+tx_after=766155708038
+window_end_epoch=1796442016.491804700
+window_end_utc=2026-12-05T03:40:16.492Z
+tx_delta_bytes=188715134572
+total_response_bytes=181083573718
+total_response_GB=181.084
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1043.338
+ERRNOS none
+--- read_s --- 1043.462
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796441044,1796441047.193430664,1796441047.252744115,3000000000,0,none,0,45510278320,1199,84,4.7261884416e+10,1
+E2,10000000000,13000000000,1796441224,1796441227.469409358,1796441227.519132727,13000000000,0,none,0,NA,NA,NA,4.7290437632e+10,1
+E3a,8000000000,21000000000,1796441404,1796441406.984176268,1796441407.022175787,21000000000,0,none,0,NA,NA,NA,4.719961159e+10,1
+E3b,8000000000,29000000000,1796441414,1796441417.178861681,1796441417.212646520,29000000000,0,none,0,NA,NA,NA,4.3509244962e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=2
+rescan_complete_fm=2
+rescan_failed_fm=0
+reconciled_lines_fm=3
+emergency_eviction_fm=0
+--- evictions --- 2954045
+--- evicted_bytes --- 291392362747
+--- writes_skipped --- 0
+--- fetch_errors --- 
+--- dropped --- 207468
+--- rebuilds (start -> end) --- 1 -> 3
+--- pod --- Running restarts=0
+[2026-12-05T03:40:26Z] campaign: SQ1 dropped updates before E1 (forced=0, dropped at E1=1199): later trials keep queue_size 256
+[2026-12-05T03:40:26Z] campaign: SQ2 (arm SQ) at +9873s
+[2026-12-05T03:40:26Z] trial SQ2 arm SQ: registry baseline
+[2026-12-05T03:40:30Z] trial SQ2: launching node side (detached)
+[2026-12-05T03:59:32Z] trial SQ2: node side finished (ok=1); cutting registry window
+FETCHED v11/SQ2 from node1: 32 entries -> $HOME/oss/bench-results-v11/scripts-as-run/../results/v11/SQ2/
+[2026-12-05T03:59:44Z] trial SQ2: collected
+iface=ens5
+tx_before=772153640538
+window_begin_epoch=1796442030.663034692
+window_begin_utc=2026-12-05T03:40:30.663Z
+tx_after=956392651951
+window_end_epoch=1796443173.815634573
+window_end_utc=2026-12-05T03:59:33.816Z
+tx_delta_bytes=184239011413
+total_response_bytes=177199118217
+total_response_GB=177.199
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1039.313
+ERRNOS none
+--- read_s --- 1039.436
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796442215,1796442218.341220133,1796442218.422722681,3000000000,0,none,0,45730597312,1447,0,4.7352655872e+10,1
+E2,10000000000,13000000000,1796442395,1796442398.814300710,1796442398.870968276,13000000000,0,none,0,NA,NA,NA,4.7253655552e+10,1
+E3a,8000000000,21000000000,1796442575,1796442578.412823245,1796442578.443676186,21000000000,0,none,0,NA,NA,NA,4.6991456047e+10,1
+E3b,8000000000,29000000000,1796442585,1796442588.603761858,1796442588.639244428,29000000000,0,none,0,NA,NA,NA,4.3510462775e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=2
+rescan_complete_fm=2
+rescan_failed_fm=0
+reconciled_lines_fm=3
+emergency_eviction_fm=0
+--- evictions --- 2962122
+--- evicted_bytes --- 291560037418
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 210290
+--- rebuilds (start -> end) --- 1 -> 3
+--- pod --- Running restarts=0
+[2026-12-05T03:59:44Z] campaign: CQ1 (arm CQ) at +11031s
+[2026-12-05T03:59:44Z] trial CQ1 arm CQ: registry baseline
+[2026-12-05T03:59:49Z] trial CQ1: launching node side (detached)
+[2026-12-05T04:19:07Z] trial CQ1: node side finished (ok=1); cutting registry window
+FETCHED v11/CQ1 from node1: 32 entries -> $HOME/oss/bench-results-v11/scripts-as-run/../results/v11/CQ1/
+[2026-12-05T04:19:20Z] trial CQ1: collected
+iface=ens5
+tx_before=963223550635
+window_begin_epoch=1796443189.730551689
+window_begin_utc=2026-12-05T03:59:49.731Z
+tx_after=1152468427165
+window_end_epoch=1796444348.872982440
+window_end_utc=2026-12-05T04:19:08.873Z
+tx_delta_bytes=189244876530
+total_response_bytes=182398324277
+total_response_GB=182.398
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1049.091
+ERRNOS none
+--- read_s --- 1049.217
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796443371,1796443374.630093097,1796443374.672387566,3000000000,0,none,0,45732020720,1035,8,4.7434010624e+10,1
+E2,10000000000,13000000000,1796443551,1796443553.960829513,1796443553.989306220,13000000000,0,none,0,NA,NA,NA,4.747411456e+10,1
+E3a,8000000000,21000000000,1796443731,1796443734.512497047,1796443734.541922397,21000000000,0,none,0,NA,NA,NA,4.7162482688e+10,1
+E3b,8000000000,29000000000,1796443741,1796443744.352439726,1796443744.378542713,29000000000,0,none,0,NA,NA,NA,4.7382482944e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+rescan_failed_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=0
+--- evictions --- 2895827
+--- evicted_bytes --- 285601271465
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 90545
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-05T04:19:20Z] campaign: mean trial 1150s; projected session end with SQ3 = +13657s (limit 16200)
+[2026-12-05T04:19:20Z] campaign: SQ3 (arm SQ) at +12207s
+[2026-12-05T04:19:20Z] trial SQ3 arm SQ: registry baseline
+[2026-12-05T04:19:26Z] trial SQ3: launching node side (detached)
+[2026-12-05T04:38:46Z] trial SQ3: node side finished (ok=1); cutting registry window
+FETCHED v11/SQ3 from node1: 32 entries -> $HOME/oss/bench-results-v11/scripts-as-run/../results/v11/SQ3/
+[2026-12-05T04:38:59Z] trial SQ3: collected
+iface=ens5
+tx_before=1158675724113
+window_begin_epoch=1796444366.068055961
+window_begin_utc=2026-12-05T04:19:26.068Z
+tx_after=1347182499548
+window_end_epoch=1796445527.602455025
+window_end_utc=2026-12-05T04:38:47.603Z
+tx_delta_bytes=188506775435
+total_response_bytes=181396270758
+total_response_GB=181.396
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1043.969
+ERRNOS none
+--- read_s --- 1044.091
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796444550,1796444553.794206895,1796444553.851253635,3000000000,0,none,0,45346971984,1004,1,4.7254274048e+10,1
+E2,10000000000,13000000000,1796444730,1796444733.269490971,1796444733.296170265,13000000000,0,none,0,NA,NA,NA,4.7429009408e+10,1
+E3a,8000000000,21000000000,1796444910,1796444914.474324668,1796444914.518321902,21000000000,0,none,0,NA,NA,NA,4.9630121276e+10,1
+E3b,8000000000,29000000000,1796444920,1796444923.615786729,1796444923.661761452,29000000000,0,none,0,NA,NA,NA,4.736033915e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=3
+rescan_complete_fm=3
+rescan_failed_fm=0
+reconciled_lines_fm=4
+emergency_eviction_fm=0
+--- evictions --- 2889880
+--- evicted_bytes --- 284653215738
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 273215
+--- rebuilds (start -> end) --- 1 -> 4
+--- pod --- Running restarts=0
+[2026-12-05T04:39:00Z] campaign: trials done at +13387s; tearing down
+[20:39:01] terminating: i-083247ffb73c767d0	i-003d1ad0672dfed2b
+i-083247ffb73c767d0	shutting-down
+i-003d1ad0672dfed2b	shutting-down
+[20:39:48] disabling Fast Snapshot Restore (it bills per hour while enabled)
+=== ALL instances in this account/region, any non-terminated state ===
+non-terminated instance count = 0
+=== ALL EBS volumes, any state (v11 requires zero) ===
+volume count = 0
+=== snapshots owned by this account (v11: the v7 artifact snapshot no longer exists; zero expected) ===
+snapshot count = 0
+=== fast snapshot restores (v11 requires none left enabled) ===
+=== AMIs owned by this account (v11 requires zero) ===
+image count = 0
+[2026-12-05T04:39:55Z] campaign: teardown done at +13442s
+CAMPAIGN_EXIT
