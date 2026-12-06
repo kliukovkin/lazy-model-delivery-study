@@ -1,0 +1,27 @@
+NAMESPACE   LAST SEEN   TYPE     REASON      OBJECT               MESSAGE
+bench       45m         Normal   Pulling     pod/v13-smoke-old    Pulling image "172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab"
+bench       45m         Normal   Scheduled   pod/v13-smoke-old    Successfully assigned bench/v13-smoke-old to ocibench-control-plane
+bench       45m         Normal   Pulled      pod/v13-smoke-old    Successfully pulled image "172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" in 80ms (80ms including waiting). Image size: 51551550113 bytes.
+bench       45m         Normal   Pulling     pod/v13-smoke-old    Pulling image "172.31.84.127:5000/v13-loader:1"
+bench       45m         Normal   Pulled      pod/v13-smoke-old    Successfully pulled image "172.31.84.127:5000/v13-loader:1" in 5.162s (5.162s including waiting). Image size: 282869393 bytes.
+bench       45m         Normal   Created     pod/v13-smoke-old    Container created
+bench       45m         Normal   Started     pod/v13-smoke-old    Container started
+bench       44m         Normal   Pulled      pod/v13-smoke-old    Container image "172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod
+bench       43m         Normal   Killing     pod/v13-smoke-old    Stopping container loader
+bench       42m         Normal   Scheduled   pod/v13-x-up-free    Successfully assigned bench/v13-x-up-free to ocibench-control-plane
+bench       42m         Normal   Started     pod/v13-x-up-free    Container started
+bench       42m         Normal   Created     pod/v13-x-up-free    Container created
+bench       42m         Normal   Pulled      pod/v13-x-up-free    Container image "172.31.84.127:5000/v13-loader:1" already present on machine and can be accessed by the pod
+bench       26m         Normal   Pulled      pod/v13-x-up-free    Container image "172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod
+bench       26m         Normal   Killing     pod/v13-x-up-free    Stopping container loader
+bench       25m         Normal   Scheduled   pod/v13-x-up-full    Successfully assigned bench/v13-x-up-full to ocibench-control-plane
+bench       25m         Normal   Pulled      pod/v13-x-up-full    Container image "172.31.84.127:5000/v13-loader:1" already present on machine and can be accessed by the pod
+bench       25m         Normal   Created     pod/v13-x-up-full    Container created
+bench       25m         Normal   Started     pod/v13-x-up-full    Container started
+bench       22m         Normal   Pulled      pod/v13-x-up-full    Container image "172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod
+bench       22m         Normal   Killing     pod/v13-x-up-full    Stopping container loader
+bench       21m         Normal   Scheduled   pod/v13-x-old-full   Successfully assigned bench/v13-x-old-full to ocibench-control-plane
+bench       21m         Normal   Started     pod/v13-x-old-full   Container started
+bench       21m         Normal   Created     pod/v13-x-old-full   Container created
+bench       21m         Normal   Pulled      pod/v13-x-old-full   Container image "172.31.84.127:5000/v13-loader:1" already present on machine and can be accessed by the pod
+bench       11s         Normal   Pulled      pod/v13-x-old-full   Container image "172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod

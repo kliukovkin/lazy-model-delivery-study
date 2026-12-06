@@ -1,0 +1,21 @@
+{
+ "revision": "local-test",
+ "shards": [
+  {
+   "name": "model-00001-of-00003.safetensors",
+   "bytes": 4438,
+   "sha256": "8cd20f2c7b27533fc274b12c19c8f261c041a3c5f81f400041baec5533eb2549"
+  },
+  {
+   "name": "model-00002-of-00003.safetensors",
+   "bytes": 2210,
+   "sha256": "ae391d917b93e46afd44c4d5396233b17771b40c2f99a91b68f2a50eee6d473e"
+  },
+  {
+   "name": "model-00003-of-00003.safetensors",
+   "bytes": 92,
+   "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  }
+ ],
+ "json": []
+}

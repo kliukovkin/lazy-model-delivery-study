@@ -1,0 +1,9 @@
+journal_no_space=0
+fuse_manager_no_space=3
+journal_input_output_error=0
+fuse_manager_input_output_error=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=230

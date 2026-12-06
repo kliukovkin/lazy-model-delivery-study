@@ -1,0 +1,20 @@
+NAMESPACE   LAST SEEN   TYPE     REASON      OBJECT                MESSAGE
+bench       47m         Normal   Pulled      pod/v13-x-up-free     Container image "172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod
+bench       47m         Normal   Killing     pod/v13-x-up-free     Stopping container loader
+bench       46m         Normal   Scheduled   pod/v13-x-up-full     Successfully assigned bench/v13-x-up-full to ocibench-control-plane
+bench       46m         Normal   Started     pod/v13-x-up-full     Container started
+bench       46m         Normal   Created     pod/v13-x-up-full     Container created
+bench       46m         Normal   Pulled      pod/v13-x-up-full     Container image "172.31.84.127:5000/v13-loader:1" already present on machine and can be accessed by the pod
+bench       43m         Normal   Pulled      pod/v13-x-up-full     Container image "172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod
+bench       43m         Normal   Killing     pod/v13-x-up-full     Stopping container loader
+bench       42m         Normal   Scheduled   pod/v13-x-old-full    Successfully assigned bench/v13-x-old-full to ocibench-control-plane
+bench       42m         Normal   Created     pod/v13-x-old-full    Container created
+bench       42m         Normal   Started     pod/v13-x-old-full    Container started
+bench       42m         Normal   Pulled      pod/v13-x-old-full    Container image "172.31.84.127:5000/v13-loader:1" already present on machine and can be accessed by the pod
+bench       21m         Normal   Pulled      pod/v13-x-old-full    Container image "172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod
+bench       21m         Normal   Killing     pod/v13-x-old-full    Stopping container loader
+bench       20m         Normal   Scheduled   pod/v13-x-old-b50-1   Successfully assigned bench/v13-x-old-b50-1 to ocibench-control-plane
+bench       20m         Normal   Started     pod/v13-x-old-b50-1   Container started
+bench       20m         Normal   Created     pod/v13-x-old-b50-1   Container created
+bench       20m         Normal   Pulled      pod/v13-x-old-b50-1   Container image "172.31.84.127:5000/v13-loader:1" already present on machine and can be accessed by the pod
+bench       37s         Normal   Pulled      pod/v13-x-old-b50-1   Container image "172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod

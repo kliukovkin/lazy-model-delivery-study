@@ -1,0 +1,24 @@
+Campaign X (v13): registry build record not preserved.
+
+The registry host's build record (/data/v13/build-record: download.log, verify.txt with the
+per-file size and sha256 check, layers.txt, Dockerfile.model, docker-build.txt, the
+ctr-remote conversion log, estargz-manifest.json, loader-build.txt, loader-versions.txt) was
+not copied to the workstation before teardown and is lost with the instance. Only
+IMAGES.txt (image references and digests, copied by the bring-up) survives as a file.
+
+Seen in the operator's session while the rig was up, NOT backed by a preserved file:
+- 23 files downloaded anonymously (17 shards, 6 json) in about one minute; the build log
+  printed "all 23 files verified" at 2026-12-06T17:29:32Z, i.e. every size and every shard
+  sha256 equal to the Hub's;
+- layers.txt: layer-0 7 files (config.json, generation_config.json, shards 1-5), layer-1 5
+  (shards 6-10), layer-2 5 (shards 11-15), layer-3 6 (shards 16-17,
+  model.safetensors.index.json, tokenizer.json, tokenizer_config.json, vocab.json);
+- ctr-remote pulled the gzip image as 48.0 GiB ("Completed pull ... total: 48.0 G");
+- the loader image reported python 3.12.16, torch 2.5.1+cpu, safetensors 0.4.5, numpy 2.1.3
+  (the same versions appear in every trial's loader.jsonl, which is preserved);
+- the loader's base image resolved to python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016.
+
+What the preserved data shows independently: in X-old-full, X-old-b50-1, X-old-b50-2 and
+X-new-b50 the loader computed, through the snapshotter, a sha256 equal to the Hub's for all
+17 shards (loader.jsonl), and every trial's registry access log shows four large layer blobs
+being served (registry-blobs.txt).

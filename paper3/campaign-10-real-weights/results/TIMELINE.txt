@@ -1,0 +1,62 @@
+[2026-12-06T17:25:47Z] bring-up: 99-aws-lifecycle.sh up
+[2026-12-06T17:26:11Z] instances running
+[2026-12-06T17:26:24Z] ssh up on both hosts, harness pushed
+[2026-12-06T17:26:24Z] registry: 00-registry-host-setup.sh; node1: 00-node-host-setup.sh
+[2026-12-06T17:27:31Z] reg: reg-setup OK
+[2026-12-06T17:27:31Z] registry: 10-v13-registry-build.sh (download, verify, model and loader images)
+[2026-12-06T17:27:32Z] node1: node-setup OK
+[2026-12-06T17:27:32Z] node1: 06-node-bootstrap.sh (cluster, SUT @ 6e87e34e, idxdump, stargz)
+[2026-12-06T17:29:47Z] node1: node-boot OK
+[2026-12-06T18:34:25Z] reg: reg-build OK
+revision=5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd
+model_image=localhost:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab
+model_image_digest=sha256:9938a4f8d925cd34896e4feb52dae54edfdc878f0329bf8d2fb56ee7ced739b5
+model_image_gzip=localhost:5000/qwen2.5-32b-instruct:gzip-5ede1c97bbab
+model_image_gzip_digest=sha256:72cd041175b53437c49d8252cd09280cb6efcf15f9a84a97301de5219b9ee363
+loader_image=localhost:5000/v13-loader:1
+loader_image_digest=sha256:8a8b597ec25dd27fb83cd2994a1a330dbc937857047edac95a8801f842eb56d8
+loader_base=
+built_utc=2026-12-06T18:34:23Z
+[2026-12-06T18:34:26Z] bring-up complete
+[2026-12-06T18:34:37Z] campaign: IMAGES.env: MODEL_IMG=172.31.84.127:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab LOADER_IMG=172.31.84.127:5000/v13-loader:1 
+[2026-12-06T18:34:37Z] campaign: re-pushing the harness as it stands now
+[2026-12-06T18:34:53Z] campaign: smoke (one shard, OLD) at +4146s
+[2026-12-06T18:34:53Z] trial smoke-old: BIN=OLD PREFILL=0 BUDGET=80000000000 SHARDS=0:1: registry baseline + NIC sampler
+[2026-12-06T18:34:54Z] trial smoke-old: launching node side (detached)
+[2026-12-06T18:37:32Z] trial smoke-old: node side finished (ok=1); cutting registry window
+[2026-12-06T18:37:41Z] trial smoke-old: collected
+[2026-12-06T18:37:41Z] campaign: X-up-free at +4314s (BIN=UP PREFILL=0)
+[2026-12-06T18:37:41Z] trial X-up-free: BIN=UP PREFILL=0: registry baseline + NIC sampler
+[2026-12-06T18:37:42Z] trial X-up-free: launching node side (detached)
+[2026-12-06T18:54:34Z] trial X-up-free: node side finished (ok=1); cutting registry window
+[2026-12-06T18:54:44Z] trial X-up-free: collected
+[2026-12-06T18:54:44Z] campaign: X-up-full at +5337s (BIN=UP PREFILL=90)
+[2026-12-06T18:54:44Z] trial X-up-full: BIN=UP PREFILL=90: registry baseline + NIC sampler
+[2026-12-06T18:54:45Z] trial X-up-full: launching node side (detached)
+[2026-12-06T18:58:31Z] trial X-up-full: node side finished (ok=1); cutting registry window
+[2026-12-06T18:58:40Z] trial X-up-full: collected
+[2026-12-06T18:58:40Z] campaign: X-old-full at +5573s (BIN=OLD PREFILL=90 BUDGET=80000000000)
+[2026-12-06T18:58:40Z] trial X-old-full: BIN=OLD PREFILL=90 BUDGET=80000000000: registry baseline + NIC sampler
+[2026-12-06T18:58:41Z] trial X-old-full: launching node side (detached)
+[2026-12-06T19:20:37Z] trial X-old-full: node side finished (ok=1); cutting registry window
+[2026-12-06T19:20:47Z] trial X-old-full: collected
+[2026-12-06T19:20:47Z] campaign: X-old-b50-1 at +6900s (BIN=OLD PREFILL=0 BUDGET=50000000000)
+[2026-12-06T19:20:47Z] trial X-old-b50-1: BIN=OLD PREFILL=0 BUDGET=50000000000: registry baseline + NIC sampler
+[2026-12-06T19:20:49Z] trial X-old-b50-1: launching node side (detached)
+[2026-12-06T19:41:58Z] trial X-old-b50-1: node side finished (ok=1); cutting registry window
+[2026-12-06T19:42:09Z] trial X-old-b50-1: collected
+[2026-12-06T19:42:09Z] campaign: X-old-b50-2 at +8182s (BIN=OLD PREFILL=0 BUDGET=50000000000)
+[2026-12-06T19:42:09Z] trial X-old-b50-2: BIN=OLD PREFILL=0 BUDGET=50000000000: registry baseline + NIC sampler
+[2026-12-06T19:42:11Z] trial X-old-b50-2: launching node side (detached)
+[2026-12-06T20:03:24Z] trial X-old-b50-2: node side finished (ok=1); cutting registry window
+[2026-12-06T20:03:34Z] trial X-old-b50-2: collected
+[2026-12-06T20:03:34Z] campaign: X-new-b50 at +9467s (BIN=NEW PREFILL=0 BUDGET=50000000000)
+[2026-12-06T20:03:34Z] trial X-new-b50: BIN=NEW PREFILL=0 BUDGET=50000000000: registry baseline + NIC sampler
+[2026-12-06T20:03:37Z] trial X-new-b50: launching node side (detached)
+[2026-12-06T20:25:06Z] trial X-new-b50: node side finished (ok=1); cutting registry window
+[2026-12-06T20:25:16Z] X-new-b50 returned non-zero
+[2026-12-06T20:25:16Z] campaign: trials done at +10769s; tearing down
+[2026-12-06T20:28:17Z] campaign: teardown done at +10950s
+[2026-12-06T20:28:41Z] recovery: X-new-b50 registry window cut and bundle fetch done by hand after a workstation network timeout (EC2 API read timeout at 20:25)
+[2026-12-06T20:28:57Z] teardown: second attempt by hand (first failed on an EC2 API read timeout)
+[2026-12-06T20:29:52Z] teardown: done

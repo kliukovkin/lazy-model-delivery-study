@@ -1,0 +1,1165 @@
+# HELP go_gc_duration_seconds A summary of the wall-time pause (stop-the-world) duration in garbage collection cycles.
+# TYPE go_gc_duration_seconds summary
+go_gc_duration_seconds{quantile="0"} 4.0975e-05
+go_gc_duration_seconds{quantile="0.25"} 4.78e-05
+go_gc_duration_seconds{quantile="0.5"} 6.1884e-05
+go_gc_duration_seconds{quantile="0.75"} 7.7644e-05
+go_gc_duration_seconds{quantile="1"} 0.000681137
+go_gc_duration_seconds_sum 0.027092109
+go_gc_duration_seconds_count 354
+# HELP go_gc_gogc_percent Heap size target percentage configured by the user, otherwise 100. This value is set by the GOGC environment variable, and the runtime/debug.SetGCPercent function. Sourced from /gc/gogc:percent.
+# TYPE go_gc_gogc_percent gauge
+go_gc_gogc_percent 100
+# HELP go_gc_gomemlimit_bytes Go runtime memory limit configured by the user, otherwise math.MaxInt64. This value is set by the GOMEMLIMIT environment variable, and the runtime/debug.SetMemoryLimit function. Sourced from /gc/gomemlimit:bytes.
+# TYPE go_gc_gomemlimit_bytes gauge
+go_gc_gomemlimit_bytes 9.223372036854776e+18
+# HELP go_goroutines Number of goroutines that currently exist.
+# TYPE go_goroutines gauge
+go_goroutines 22
+# HELP go_info Information about the Go environment.
+# TYPE go_info gauge
+go_info{version="go1.26.0"} 1
+# HELP go_memstats_alloc_bytes Number of bytes allocated in heap and currently in use. Equals to /memory/classes/heap/objects:bytes.
+# TYPE go_memstats_alloc_bytes gauge
+go_memstats_alloc_bytes 4.35212e+06
+# HELP go_memstats_alloc_bytes_total Total number of bytes allocated in heap until now, even if released already. Equals to /gc/heap/allocs:bytes.
+# TYPE go_memstats_alloc_bytes_total counter
+go_memstats_alloc_bytes_total 8.7010396e+08
+# HELP go_memstats_buck_hash_sys_bytes Number of bytes used by the profiling bucket hash table. Equals to /memory/classes/profiling/buckets:bytes.
+# TYPE go_memstats_buck_hash_sys_bytes gauge
+go_memstats_buck_hash_sys_bytes 1.490023e+06
+# HELP go_memstats_frees_total Total number of heap objects frees. Equals to /gc/heap/frees:objects + /gc/heap/tiny/allocs:objects.
+# TYPE go_memstats_frees_total counter
+go_memstats_frees_total 2.099556e+06
+# HELP go_memstats_gc_sys_bytes Number of bytes used for garbage collection system metadata. Equals to /memory/classes/metadata/other:bytes.
+# TYPE go_memstats_gc_sys_bytes gauge
+go_memstats_gc_sys_bytes 3.621104e+06
+# HELP go_memstats_heap_alloc_bytes Number of heap bytes allocated and currently in use, same as go_memstats_alloc_bytes. Equals to /memory/classes/heap/objects:bytes.
+# TYPE go_memstats_heap_alloc_bytes gauge
+go_memstats_heap_alloc_bytes 4.35212e+06
+# HELP go_memstats_heap_idle_bytes Number of heap bytes waiting to be used. Equals to /memory/classes/heap/released:bytes + /memory/classes/heap/free:bytes.
+# TYPE go_memstats_heap_idle_bytes gauge
+go_memstats_heap_idle_bytes 5.07904e+06
+# HELP go_memstats_heap_inuse_bytes Number of heap bytes that are in use. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes
+# TYPE go_memstats_heap_inuse_bytes gauge
+go_memstats_heap_inuse_bytes 6.586368e+06
+# HELP go_memstats_heap_objects Number of currently allocated objects. Equals to /gc/heap/objects:objects.
+# TYPE go_memstats_heap_objects gauge
+go_memstats_heap_objects 15152
+# HELP go_memstats_heap_released_bytes Number of heap bytes released to OS. Equals to /memory/classes/heap/released:bytes.
+# TYPE go_memstats_heap_released_bytes gauge
+go_memstats_heap_released_bytes 1.777664e+06
+# HELP go_memstats_heap_sys_bytes Number of heap bytes obtained from system. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes + /memory/classes/heap/released:bytes + /memory/classes/heap/free:bytes.
+# TYPE go_memstats_heap_sys_bytes gauge
+go_memstats_heap_sys_bytes 1.1665408e+07
+# HELP go_memstats_last_gc_time_seconds Number of seconds since 1970 of last garbage collection.
+# TYPE go_memstats_last_gc_time_seconds gauge
+go_memstats_last_gc_time_seconds 1.7965848256159475e+09
+# HELP go_memstats_mallocs_total Total number of heap objects allocated, both live and gc-ed. Semantically a counter version for go_memstats_heap_objects gauge. Equals to /gc/heap/allocs:objects + /gc/heap/tiny/allocs:objects.
+# TYPE go_memstats_mallocs_total counter
+go_memstats_mallocs_total 2.114708e+06
+# HELP go_memstats_mcache_inuse_bytes Number of bytes in use by mcache structures. Equals to /memory/classes/metadata/mcache/inuse:bytes.
+# TYPE go_memstats_mcache_inuse_bytes gauge
+go_memstats_mcache_inuse_bytes 18368
+# HELP go_memstats_mcache_sys_bytes Number of bytes used for mcache structures obtained from system. Equals to /memory/classes/metadata/mcache/inuse:bytes + /memory/classes/metadata/mcache/free:bytes.
+# TYPE go_memstats_mcache_sys_bytes gauge
+go_memstats_mcache_sys_bytes 32144
+# HELP go_memstats_mspan_inuse_bytes Number of bytes in use by mspan structures. Equals to /memory/classes/metadata/mspan/inuse:bytes.
+# TYPE go_memstats_mspan_inuse_bytes gauge
+go_memstats_mspan_inuse_bytes 180800
+# HELP go_memstats_mspan_sys_bytes Number of bytes used for mspan structures obtained from system. Equals to /memory/classes/metadata/mspan/inuse:bytes + /memory/classes/metadata/mspan/free:bytes.
+# TYPE go_memstats_mspan_sys_bytes gauge
+go_memstats_mspan_sys_bytes 212160
+# HELP go_memstats_next_gc_bytes Number of heap bytes when next garbage collection will take place. Equals to /gc/heap/goal:bytes.
+# TYPE go_memstats_next_gc_bytes gauge
+go_memstats_next_gc_bytes 8.653146e+06
+# HELP go_memstats_other_sys_bytes Number of bytes used for other system allocations. Equals to /memory/classes/other:bytes.
+# TYPE go_memstats_other_sys_bytes gauge
+go_memstats_other_sys_bytes 1.352033e+06
+# HELP go_memstats_stack_inuse_bytes Number of bytes obtained from system for stack allocator in non-CGO environments. Equals to /memory/classes/heap/stacks:bytes.
+# TYPE go_memstats_stack_inuse_bytes gauge
+go_memstats_stack_inuse_bytes 917504
+# HELP go_memstats_stack_sys_bytes Number of bytes obtained from system for stack allocator. Equals to /memory/classes/heap/stacks:bytes + /memory/classes/os-stacks:bytes.
+# TYPE go_memstats_stack_sys_bytes gauge
+go_memstats_stack_sys_bytes 917504
+# HELP go_memstats_sys_bytes Number of bytes obtained from system. Equals to /memory/classes/total:byte.
+# TYPE go_memstats_sys_bytes gauge
+go_memstats_sys_bytes 1.9290376e+07
+# HELP go_sched_gomaxprocs_threads The current runtime.GOMAXPROCS setting, or the number of operating system threads that can execute user-level Go code simultaneously. Sourced from /sched/gomaxprocs:threads.
+# TYPE go_sched_gomaxprocs_threads gauge
+go_sched_gomaxprocs_threads 8
+# HELP go_threads Number of OS threads created.
+# TYPE go_threads gauge
+go_threads 15
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 4.02
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 524287
+# HELP process_network_receive_bytes_total Number of bytes received by the process over the network.
+# TYPE process_network_receive_bytes_total counter
+process_network_receive_bytes_total 1.30976131767e+11
+# HELP process_network_transmit_bytes_total Number of bytes sent by the process over the network.
+# TYPE process_network_transmit_bytes_total counter
+process_network_transmit_bytes_total 5.00368505e+08
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 14
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 4.9160192e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79658353403e+09
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 2.332647424e+09
+# HELP process_virtual_memory_max_bytes Maximum amount of virtual memory available in bytes.
+# TYPE process_virtual_memory_max_bytes gauge
+process_virtual_memory_max_bytes 1.8446744073709552e+19
+# HELP promhttp_metric_handler_requests_in_flight Current number of scrapes being served.
+# TYPE promhttp_metric_handler_requests_in_flight gauge
+promhttp_metric_handler_requests_in_flight 1
+# HELP promhttp_metric_handler_requests_total Total number of scrapes by HTTP status code.
+# TYPE promhttp_metric_handler_requests_total counter
+promhttp_metric_handler_requests_total{code="200"} 691
+promhttp_metric_handler_requests_total{code="500"} 0
+promhttp_metric_handler_requests_total{code="503"} 0
+# HELP stargz_cache_bytes_used Total size in bytes of the chunks currently held by the on-disk blob cache, as accounted by the index.
+# TYPE stargz_cache_bytes_used gauge
+stargz_cache_bytes_used{cache_type="fscache"} 8.101389581e+09
+stargz_cache_bytes_used{cache_type="httpcache"} 6.398659358e+09
+# HELP stargz_cache_chunk_age_seconds Time since the last observed access to each cached chunk. Recency is taken from the index, not from file atime.
+# TYPE stargz_cache_chunk_age_seconds histogram
+stargz_cache_chunk_age_seconds_bucket{cache_type="fscache",le="60"} 0
+stargz_cache_chunk_age_seconds_bucket{cache_type="fscache",le="300"} 1935
+stargz_cache_chunk_age_seconds_bucket{cache_type="fscache",le="900"} 1935
+stargz_cache_chunk_age_seconds_bucket{cache_type="fscache",le="3600"} 1935
+stargz_cache_chunk_age_seconds_bucket{cache_type="fscache",le="21600"} 1935
+stargz_cache_chunk_age_seconds_bucket{cache_type="fscache",le="86400"} 1935
+stargz_cache_chunk_age_seconds_bucket{cache_type="fscache",le="259200"} 1935
+stargz_cache_chunk_age_seconds_bucket{cache_type="fscache",le="604800"} 1935
+stargz_cache_chunk_age_seconds_bucket{cache_type="fscache",le="2.592e+06"} 1935
+stargz_cache_chunk_age_seconds_bucket{cache_type="fscache",le="+Inf"} 1935
+stargz_cache_chunk_age_seconds_sum{cache_type="fscache"} 205170
+stargz_cache_chunk_age_seconds_count{cache_type="fscache"} 1935
+stargz_cache_chunk_age_seconds_bucket{cache_type="httpcache",le="60"} 0
+stargz_cache_chunk_age_seconds_bucket{cache_type="httpcache",le="300"} 127974
+stargz_cache_chunk_age_seconds_bucket{cache_type="httpcache",le="900"} 127974
+stargz_cache_chunk_age_seconds_bucket{cache_type="httpcache",le="3600"} 127974
+stargz_cache_chunk_age_seconds_bucket{cache_type="httpcache",le="21600"} 127974
+stargz_cache_chunk_age_seconds_bucket{cache_type="httpcache",le="86400"} 127974
+stargz_cache_chunk_age_seconds_bucket{cache_type="httpcache",le="259200"} 127974
+stargz_cache_chunk_age_seconds_bucket{cache_type="httpcache",le="604800"} 127974
+stargz_cache_chunk_age_seconds_bucket{cache_type="httpcache",le="2.592e+06"} 127974
+stargz_cache_chunk_age_seconds_bucket{cache_type="httpcache",le="+Inf"} 127974
+stargz_cache_chunk_age_seconds_sum{cache_type="httpcache"} 1.7569944e+07
+stargz_cache_chunk_age_seconds_count{cache_type="httpcache"} 127974
+# HELP stargz_cache_chunk_count Number of chunks currently held by the on-disk blob cache, as accounted by the index.
+# TYPE stargz_cache_chunk_count gauge
+stargz_cache_chunk_count{cache_type="fscache"} 1935
+stargz_cache_chunk_count{cache_type="httpcache"} 127974
+# HELP stargz_cache_index_dropped_events_total Number of cache updates discarded because the accounting queue was full. Non-zero means the reported occupancy understates the truth until the next rebuild.
+# TYPE stargz_cache_index_dropped_events_total counter
+stargz_cache_index_dropped_events_total 0
+# HELP stargz_cache_index_lock_lost_total Number of times the cache accounting index could not be opened because another process holds it. Non-zero means this process is running without accounting or eviction.
+# TYPE stargz_cache_index_lock_lost_total counter
+stargz_cache_index_lock_lost_total 0
+# HELP stargz_cache_index_lock_retry_total Number of retried attempts to open the cache accounting index because another process held it. Non-zero means index handover is racing, even where it eventually succeeded.
+# TYPE stargz_cache_index_lock_retry_total counter
+stargz_cache_index_lock_retry_total 0
+# HELP stargz_cache_index_rebuild_in_progress 1 while the accounting index is being loaded or rebuilt, when the reported occupancy is still incomplete.
+# TYPE stargz_cache_index_rebuild_in_progress gauge
+stargz_cache_index_rebuild_in_progress 0
+# HELP stargz_cache_index_rebuilds_total Number of times the accounting index has been rebuilt by scanning the cache tree.
+# TYPE stargz_cache_index_rebuilds_total counter
+stargz_cache_index_rebuilds_total 1
+# HELP stargz_cache_pinned_chunks Number of cache chunks currently held by an in-flight fetch.
+# TYPE stargz_cache_pinned_chunks gauge
+stargz_cache_pinned_chunks 0
+# HELP stargz_fs_blob_fetch_errors_total Number of failed blob reads, broken down by the errno the failure carried.
+# TYPE stargz_fs_blob_fetch_errors_total counter
+stargz_fs_blob_fetch_errors_total{errno="none"} 2
+# HELP stargz_fs_bytes_served The number of bytes served per stargz snapshotter operations. Broken down by operation type and layer sha.
+# TYPE stargz_fs_bytes_served gauge
+stargz_fs_bytes_served{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="on_demand_bytes_fetched"} 5.8562320688e+10
+stargz_fs_bytes_served{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="on_demand_bytes_served"} 1.950423772e+10
+stargz_fs_bytes_served{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="on_demand_bytes_fetched"} 5.8441769992e+10
+stargz_fs_bytes_served{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="on_demand_bytes_served"} 1.9519929896e+10
+stargz_fs_bytes_served{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="on_demand_bytes_fetched"} 5.8545543472e+10
+stargz_fs_bytes_served{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="on_demand_bytes_served"} 1.950423772e+10
+stargz_fs_bytes_served{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="on_demand_bytes_fetched"} 2.102333056e+10
+stargz_fs_bytes_served{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="on_demand_bytes_served"} 6.99943652e+09
+# HELP stargz_fs_cache_budget_bytes Configured byte budget across both on-disk cache trees. Zero means the cache is unbounded and nothing is ever evicted.
+# TYPE stargz_fs_cache_budget_bytes gauge
+stargz_fs_cache_budget_bytes 8e+10
+# HELP stargz_fs_cache_evicted_bytes_total Total size in bytes of the chunks removed from the on-disk blob cache to stay inside its byte budget.
+# TYPE stargz_fs_cache_evicted_bytes_total counter
+stargz_fs_cache_evicted_bytes_total{cache_type="fscache",policy="lru"} 5.8975864097e+10
+stargz_fs_cache_evicted_bytes_total{cache_type="httpcache",policy="lru"} 4.6396172806e+10
+# HELP stargz_fs_cache_evictions_total Number of chunks removed from the on-disk blob cache to stay inside its byte budget.
+# TYPE stargz_fs_cache_evictions_total counter
+stargz_fs_cache_evictions_total{cache_type="fscache",policy="lru"} 14096
+stargz_fs_cache_evictions_total{cache_type="httpcache",policy="lru"} 927929
+# HELP stargz_fs_cache_occupancy_ratio Cache occupancy as a fraction of the byte budget, measured the way eviction measures it. Not reported when the cache is unbounded.
+# TYPE stargz_fs_cache_occupancy_ratio gauge
+stargz_fs_cache_occupancy_ratio 0.1812506117375
+# HELP stargz_fs_cache_pressure_bytes Cache occupancy the byte budget is enforced against: the larger of the index total plus a conservative price for dropped updates, and the filesystem's own measurement.
+# TYPE stargz_fs_cache_pressure_bytes gauge
+stargz_fs_cache_pressure_bytes 1.4500048939e+10
+# HELP stargz_fs_cache_writes_skipped_total Number of fetched chunks served to the reader without being cached, by the reason caching was skipped.
+# TYPE stargz_fs_cache_writes_skipped_total counter
+stargz_fs_cache_writes_skipped_total{reason="enospc"} 202
+# HELP stargz_fs_layer_fetched_size_bytes Total fetched size of the layer
+# TYPE stargz_fs_layer_fetched_size_bytes counter
+stargz_fs_layer_fetched_size_bytes{digest="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs"} 2.278872e+06
+stargz_fs_layer_fetched_size_bytes{digest="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/7/fs"} 1.5311209358e+10
+stargz_fs_layer_fetched_size_bytes{digest="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs"} 1042
+stargz_fs_layer_fetched_size_bytes{digest="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs"} 1.5450208874e+10
+stargz_fs_layer_fetched_size_bytes{digest="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs"} 1.5302117977e+10
+stargz_fs_layer_fetched_size_bytes{digest="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs"} 5.485729832e+09
+# HELP stargz_fs_layer_prefetch_size_bytes Total prefetched size of the layer
+# TYPE stargz_fs_layer_prefetch_size_bytes counter
+stargz_fs_layer_prefetch_size_bytes{digest="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs"} 0
+stargz_fs_layer_prefetch_size_bytes{digest="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/7/fs"} 0
+stargz_fs_layer_prefetch_size_bytes{digest="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs"} 0
+stargz_fs_layer_prefetch_size_bytes{digest="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs"} 0
+stargz_fs_layer_prefetch_size_bytes{digest="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs"} 0
+stargz_fs_layer_prefetch_size_bytes{digest="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs"} 0
+# HELP stargz_fs_layer_size_bytes Total size of the layer
+# TYPE stargz_fs_layer_size_bytes counter
+stargz_fs_layer_size_bytes{digest="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs"} 2.278872e+06
+stargz_fs_layer_size_bytes{digest="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/7/fs"} 1.5311209358e+10
+stargz_fs_layer_size_bytes{digest="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/4/fs"} 1042
+stargz_fs_layer_size_bytes{digest="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/5/fs"} 1.5450208874e+10
+stargz_fs_layer_size_bytes{digest="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/6/fs"} 1.5302117977e+10
+stargz_fs_layer_size_bytes{digest="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",mountpoint="/var/lib/containerd-stargz-grpc/snapshotter/snapshots/8/fs"} 5.485729832e+09
+# HELP stargz_fs_operation_count The count of stargz snapshotter operations. Broken down by operation type and layer sha.
+# TYPE stargz_fs_operation_count counter
+stargz_fs_operation_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="on_demand_read_access_count"} 148815
+stargz_fs_operation_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="on_demand_remote_registry_fetch_count"} 13972
+stargz_fs_operation_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="on_demand_read_access_count"} 148934
+stargz_fs_operation_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="on_demand_remote_registry_fetch_count"} 13942
+stargz_fs_operation_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="on_demand_read_access_count"} 148815
+stargz_fs_operation_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="on_demand_remote_registry_fetch_count"} 13968
+stargz_fs_operation_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="on_demand_read_access_count"} 53405
+stargz_fs_operation_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="on_demand_remote_registry_fetch_count"} 5015
+# HELP stargz_fs_operation_duration_microseconds Latency in microseconds of stargz snapshotter operations. Broken down by operation type and layer sha.
+# TYPE stargz_fs_operation_duration_microseconds histogram
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="1"} 2532
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="2"} 3044
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="4"} 3180
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="8"} 3186
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="16"} 3197
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="32"} 3200
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="64"} 3200
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="128"} 3200
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="256"} 3201
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="512"} 3201
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="1024"} 3201
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir",le="+Inf"} 3201
+stargz_fs_operation_duration_microseconds_sum{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir"} 2685.9500000000075
+stargz_fs_operation_duration_microseconds_count{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="node_readdir"} 3201
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="1"} 185
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="2"} 342
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="4"} 470
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="8"} 474
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="16"} 477
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="32"} 480
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="64"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="128"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="256"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="512"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="1024"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir",le="+Inf"} 481
+stargz_fs_operation_duration_microseconds_sum{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir"} 854.9620000000003
+stargz_fs_operation_duration_microseconds_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="node_readdir"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="1"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="2"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="4"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="8"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="16"} 2739
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="32"} 73598
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="64"} 129712
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="128"} 134799
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="256"} 134809
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="512"} 134835
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="1024"} 134843
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand",le="+Inf"} 148815
+stargz_fs_operation_duration_microseconds_sum{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand"} 9.308414550130011e+08
+stargz_fs_operation_duration_microseconds_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="read_on_demand"} 148815
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="1"} 324
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="2"} 552
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="4"} 632
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="8"} 635
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="16"} 638
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="32"} 641
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="64"} 641
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="128"} 641
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="256"} 641
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="512"} 641
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="1024"} 641
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir",le="+Inf"} 641
+stargz_fs_operation_duration_microseconds_sum{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir"} 857.1630000000005
+stargz_fs_operation_duration_microseconds_count{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="node_readdir"} 641
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="1"} 356
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="2"} 462
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="4"} 478
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="8"} 479
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="16"} 480
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="32"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="64"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="128"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="256"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="512"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="1024"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir",le="+Inf"} 481
+stargz_fs_operation_duration_microseconds_sum{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir"} 431.79000000000013
+stargz_fs_operation_duration_microseconds_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="node_readdir"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="1"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="2"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="4"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="8"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="16"} 6830
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="32"} 85257
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="64"} 130575
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="128"} 134948
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="256"} 134959
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="512"} 134983
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="1024"} 134991
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand",le="+Inf"} 148934
+stargz_fs_operation_duration_microseconds_sum{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand"} 9.208293103480179e+08
+stargz_fs_operation_duration_microseconds_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="read_on_demand"} 148934
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="1"} 192
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="2"} 314
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="4"} 435
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="8"} 472
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="16"} 476
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="32"} 480
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="64"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="128"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="256"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="512"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="1024"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir",le="+Inf"} 481
+stargz_fs_operation_duration_microseconds_sum{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir"} 976.5120000000005
+stargz_fs_operation_duration_microseconds_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="node_readdir"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="1"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="2"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="4"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="8"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="16"} 3302
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="32"} 76330
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="64"} 129927
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="128"} 134792
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="256"} 134812
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="512"} 134842
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="1024"} 134845
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand",le="+Inf"} 148815
+stargz_fs_operation_duration_microseconds_sum{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand"} 9.269139678189926e+08
+stargz_fs_operation_duration_microseconds_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="read_on_demand"} 148815
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="1"} 197
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="2"} 253
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="4"} 426
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="8"} 474
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="16"} 477
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="32"} 479
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="64"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="128"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="256"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="512"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="1024"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir",le="+Inf"} 481
+stargz_fs_operation_duration_microseconds_sum{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir"} 1092.4070000000006
+stargz_fs_operation_duration_microseconds_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="node_readdir"} 481
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="1"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="2"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="4"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="8"} 0
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="16"} 1022
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="32"} 26415
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="64"} 46552
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="128"} 48369
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="256"} 48374
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="512"} 48388
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="1024"} 48389
+stargz_fs_operation_duration_microseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand",le="+Inf"} 53405
+stargz_fs_operation_duration_microseconds_sum{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand"} 3.324221721150001e+08
+stargz_fs_operation_duration_microseconds_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="read_on_demand"} 53405
+# HELP stargz_fs_operation_duration_milliseconds Latency in milliseconds of stargz snapshotter operations. Broken down by operation type and layer sha.
+# TYPE stargz_fs_operation_duration_milliseconds histogram
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="1"} 16
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="2"} 16
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="4"} 22
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="8"} 25
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="16"} 25
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="32"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="64"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="128"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="256"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="512"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="1024"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="2048"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="4096"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="8192"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="16384"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download",le="+Inf"} 26
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download"} 62.88590700000002
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="background_fetch_download"} 26
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="4"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="8"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount"} 8.493523
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="mount"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="4"} 7
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="8"} 8
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="16"} 8
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="32"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="64"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="128"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="256"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="512"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="1024"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="2048"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="4096"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="8192"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="16384"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get",le="+Inf"} 9
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get"} 41.994467
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="remote_registry_get"} 9
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get"} 5003.823888000001
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_footer_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get"} 0.963855
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_header_get"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="1"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="2"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="4"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="8"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="16"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="32"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get"} 0.6529969999999999
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="4"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="8"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="16"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="32"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize"} 4.293928
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c",operation_type="stargz_toc_json_deserialize"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="1"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="2"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="4"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="8"} 56
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="16"} 200
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="32"} 217
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="64"} 219
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="128"} 220
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="256"} 220
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="512"} 220
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="1024"} 220
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="2048"} 220
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="4096"} 220
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="8192"} 220
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="16384"} 220
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download",le="+Inf"} 220
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download"} 2516.3032749999975
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="background_fetch_download"} 220
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="4"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="8"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="16"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="32"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount"} 34.695977
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="mount"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="2"} 3
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="4"} 10077
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="8"} 10621
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="16"} 10653
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="32"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="64"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="128"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="256"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="512"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="1024"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="2048"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="4096"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="8192"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="16384"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get",le="+Inf"} 10655
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get"} 32623.597040999935
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="remote_registry_get"} 10655
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get"} 5061.903045
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_footer_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get"} 2.335603
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_header_get"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="4"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="8"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="16"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="32"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get"} 4.069825
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="4"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="8"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="16"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="32"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize"} 50.982069
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5",operation_type="stargz_toc_json_deserialize"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="1"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="2"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="4"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="8"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="16"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="32"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="64"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="128"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="256"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="512"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="1024"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="2048"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="4096"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="8192"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="16384"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download",le="+Inf"} 4
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download"} 0.118419
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="background_fetch_download"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="4"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount"} 7.665442
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="mount"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get"} 2.141148
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="remote_registry_get"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get"} 5020.007115
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_footer_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get"} 0.997513
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_header_get"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="1"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="2"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="4"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="8"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="16"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="32"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get"} 0.543983
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="1"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="2"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="4"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="8"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="16"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="32"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize"} 0.144642
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7",operation_type="stargz_toc_json_deserialize"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="1"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="2"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="4"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="8"} 46
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="16"} 187
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="32"} 210
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="64"} 212
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="128"} 212
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="256"} 213
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="512"} 213
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="1024"} 213
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="2048"} 213
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="4096"} 213
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="8192"} 213
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="16384"} 213
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download",le="+Inf"} 213
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download"} 2571.0531060000003
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="background_fetch_download"} 213
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="4"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="8"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="16"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="32"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount"} 32.242325
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="mount"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="2"} 4
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="4"} 9929
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="8"} 10560
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="16"} 10590
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="32"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="64"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="128"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="256"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="512"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="1024"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="2048"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="4096"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="8192"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="16384"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get",le="+Inf"} 10594
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get"} 32861.7916820001
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="remote_registry_get"} 10594
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get"} 5028.407614
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_footer_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get"} 1.216133
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_header_get"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="4"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="8"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="16"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="32"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get"} 3.309577
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="4"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="8"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="16"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize"} 66.51553100000001
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236",operation_type="stargz_toc_json_deserialize"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="1"} 3
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="2"} 3
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="4"} 3
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="8"} 59
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="16"} 191
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="32"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="64"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="128"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="256"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="512"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="1024"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="2048"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="4096"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="8192"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="16384"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download",le="+Inf"} 216
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download"} 2352.1408199999996
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="background_fetch_download"} 216
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount"} 0.430592
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="mount"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="2"} 5
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="4"} 10033
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="8"} 10628
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="16"} 10660
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="32"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="64"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="128"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="256"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="512"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="1024"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="2048"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="4096"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="8192"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="16384"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get",le="+Inf"} 10665
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get"} 33388.1672589998
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="remote_registry_get"} 10665
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get"} 5027.882183
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_footer_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get"} 0.91633
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_header_get"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="4"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="8"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="16"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="32"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get"} 3.273931
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="4"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="8"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="16"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize"} 63.735701
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda",operation_type="stargz_toc_json_deserialize"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="1"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="2"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="4"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="8"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="16"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="32"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="64"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="128"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="256"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="512"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="1024"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="2048"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="4096"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="8192"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="16384"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed",le="+Inf"} 6
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed"} 0.043704
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",operation_type="all_prefetches_completed"} 6
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="1"} 15
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="2"} 17
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="4"} 17
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="8"} 60
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="16"} 182
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="32"} 200
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="64"} 201
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="128"} 201
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="256"} 201
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="512"} 201
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="1024"} 201
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="2048"} 201
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="4096"} 201
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="8192"} 201
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="16384"} 201
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download",le="+Inf"} 201
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download"} 2082.2320510000004
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="background_fetch_download"} 201
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount"} 0.381052
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="mount"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="2"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="4"} 3693
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="8"} 3902
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="16"} 3930
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="32"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="64"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="128"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="256"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="512"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="1024"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="2048"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="4096"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="8192"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="16384"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get",le="+Inf"} 3932
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get"} 12096.806973000037
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="remote_registry_get"} 3932
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get"} 5077.549015
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_footer_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="4"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="32"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="64"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="128"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="256"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="512"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="1024"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="2048"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="4096"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="8192"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="16384"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get",le="+Inf"} 1
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get"} 0.940969
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_header_get"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="1"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="2"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="4"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="8"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="16"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="32"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get"} 3.3841699999999997
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_get"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="1"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="2"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="4"} 0
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="8"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="16"} 1
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="32"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="64"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="128"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="256"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="512"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="1024"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="2048"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="4096"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="8192"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="16384"} 2
+stargz_fs_operation_duration_milliseconds_bucket{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize",le="+Inf"} 2
+stargz_fs_operation_duration_milliseconds_sum{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize"} 24.424779
+stargz_fs_operation_duration_milliseconds_count{layer="sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba",operation_type="stargz_toc_json_deserialize"} 2

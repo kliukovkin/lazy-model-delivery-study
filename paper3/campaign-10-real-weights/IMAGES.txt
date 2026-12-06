@@ -1,0 +1,9 @@
+revision=5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd
+model_image=localhost:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab
+model_image_digest=sha256:9938a4f8d925cd34896e4feb52dae54edfdc878f0329bf8d2fb56ee7ced739b5
+model_image_gzip=localhost:5000/qwen2.5-32b-instruct:gzip-5ede1c97bbab
+model_image_gzip_digest=sha256:72cd041175b53437c49d8252cd09280cb6efcf15f9a84a97301de5219b9ee363
+loader_image=localhost:5000/v13-loader:1
+loader_image_digest=sha256:8a8b597ec25dd27fb83cd2994a1a330dbc937857047edac95a8801f842eb56d8
+loader_base=
+built_utc=2026-12-06T18:34:23Z

@@ -1,0 +1,2 @@
+NAME            READY   STATUS    RESTARTS   AGE    IP           NODE                     NOMINATED NODE   READINESS GATES
+v13-smoke-old   1/1     Running   0          110s   10.244.0.6   ocibench-control-plane   <none>           <none>

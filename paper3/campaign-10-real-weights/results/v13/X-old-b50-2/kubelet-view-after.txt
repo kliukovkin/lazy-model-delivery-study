@@ -1,0 +1,34 @@
+--- node conditions ---
+MemoryPressure=False DiskPressure=False PIDPressure=False Ready=True 
+--- stats/summary node.fs + imageFs ---
+{
+  "fs": {
+    "time": "2026-12-06T20:02:56Z",
+    "availableBytes": 1504409526272,
+    "capacityBytes": 1588497104896,
+    "usedBytes": 3320856576,
+    "inodesFree": 98556294,
+    "inodes": 98574336,
+    "inodesUsed": 18042
+  },
+  "runtime": {
+    "imageFs": {
+      "time": "2026-12-06T20:02:53Z",
+      "availableBytes": 24779046912,
+      "capacityBytes": 30083776512,
+      "usedBytes": 1068953600,
+      "inodesFree": 3649474,
+      "inodes": 3801088,
+      "inodesUsed": 27566
+    },
+    "containerFs": {
+      "time": "2026-12-06T20:02:53Z",
+      "availableBytes": 24779046912,
+      "capacityBytes": 30083776512,
+      "usedBytes": 1068953600,
+      "inodesFree": 3649474,
+      "inodes": 3801088,
+      "inodesUsed": 27566
+    }
+  }
+}

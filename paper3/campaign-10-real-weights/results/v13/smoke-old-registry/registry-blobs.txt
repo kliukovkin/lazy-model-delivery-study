@@ -1,0 +1,24 @@
+total_response_bytes=18357243488
+total_response_GB=18.357
+
+blob/uri                                                                      requests            bytes
+sha256:749beaeae24e888263ae3fd8281858e1b15606b3860570726edc8cf0def4e236           4328       7037608876
+sha256:fe5803ab7e40f22792595583f838a0e340c119f58b4f5d55c39bb64b3c8d69ba           2243       3688080226
+sha256:c271617635e5c5f6ead24aa0d552705b638e71c742e9ace948cbe37be8d86dda           2236       3675467979
+sha256:3f69fb9b0df921cade5847eb95fc7443f2635116b9212d38e98ccc41778d6de5           2234       3670609360
+sha256:7700a85a5d70f7fea45920df2ca4ab8adc18d2189055eaa0c5c90149ed570590             16        239610396
+sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861              4         29884366
+sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712             10         12189282
+sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c             10          2378874
+sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6              7          1370679
+sha256:4db0c00ef32b1dec8fc242fd5390701af050c8c9c04c35967f477d5dad06d2a3             19            27025
+sha256:ed84f38602183c2aa8ad950d91cce20f603ba36cb7809da8ebc8c070f35ce0dc              1             6535
+/v2/qwen2.5-32b-instruct/manifests/sha256:f3167fd103df5b885291e9bc810ac057a99c1c962388c58eca7f7cfd4be53f89          1             2330
+sha256:91a134dbff3e88f85c350af7e982336d88ef91fd30941ae138b4babe9c5bfe06              1             1538
+/v2/v13-loader/manifests/sha256:0652657481572cf0ce66011b0769c7211927ca3b5b53fa3a201996ee7994dc8b          1             1438
+sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233             13             1248
+sha256:4f0add37780b43a0aef88315ee88fa2d3f008d37014e276b32d20d389fe3d4e7              3             1044
+/v2/v13-loader/manifests/1                                                           1              856
+/v2/v13-loader/manifests/sha256:8a8b597ec25dd27fb83cd2994a1a330dbc937857047edac95a8801f842eb56d8          1              856
+/v2/qwen2.5-32b-instruct/manifests/estargz-5ede1c97bbab                              1              290
+/v2/qwen2.5-32b-instruct/manifests/sha256:9938a4f8d925cd34896e4feb52dae54edfdc878f0329bf8d2fb56ee7ced739b5          1              290

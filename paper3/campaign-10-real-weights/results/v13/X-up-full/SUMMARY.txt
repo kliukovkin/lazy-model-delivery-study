@@ -1,0 +1,30 @@
+{"kind": "summary", "shards": 17, "loaded": 1, "elapsed_s": 136.15208792686462}
+--- load_s --- 138.071
+--- binary ---
+bin=UP
+bindir=/data/stargz-bin
+want=release v0.18.2
+provenance=release tarball 515a3c3af0012f192ace31fb79e910597977c77227e976680aeaaef6e9ae50a9
+want_grpc_sha256=c04029ae5be9c9fad84e5312848d8df876247989d0a93e6a21e9d463945912e2
+running_grpc_sha256=c04029ae5be9c9fad84e5312848d8df876247989d0a93e6a21e9d463945912e2 (pid 5891)
+want_fm_sha256=d6ae9229363f069403d98a06cea700ca03ebc34030973bb8db4b07603e5ba7dd
+running_fm_sha256=d6ae9229363f069403d98a06cea700ca03ebc34030973bb8db4b07603e5ba7dd (pid 5913)
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=7
+journal_input_output_error=0
+fuse_manager_input_output_error=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+reconciled_lines_fm=0
+emergency_eviction_fm=0
+--- evictions --- 0
+--- evicted_bytes --- 0
+--- writes_skipped --- 0
+--- fetch_errors --- 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 0 -> 0
+--- pod --- Running restarts=0

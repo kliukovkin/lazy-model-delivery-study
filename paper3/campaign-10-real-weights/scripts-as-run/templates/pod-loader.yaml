@@ -1,0 +1,30 @@
+# Campaign X (v13): the loader pod. The model image is mounted with the same
+# Kubernetes `image` volume (subPath "models", read-only) as the synthetic image in
+# campaigns I to IX; the container is the loader image (CPU torch, safetensors,
+# numpy baked in) and idles until the trial execs the loader in it.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: ${NAME}
+  namespace: ${TEST_NS}
+  labels:
+    app: ${NAME}
+spec:
+  restartPolicy: Never
+  containers:
+  - name: loader
+    image: ${LOADER_IMG}
+    command: ["sleep", "infinity"]
+    resources:
+      requests: { cpu: "1", memory: "4Gi" }
+      limits: { cpu: "4", memory: "12Gi" }
+    volumeMounts:
+    - name: mnt-models
+      mountPath: /mnt/models
+      subPath: models
+      readOnly: true
+  volumes:
+  - name: mnt-models
+    image:
+      reference: ${MODEL_IMG}
+      pullPolicy: IfNotPresent

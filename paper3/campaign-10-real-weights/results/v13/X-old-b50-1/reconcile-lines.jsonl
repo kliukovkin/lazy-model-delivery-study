@@ -1,0 +1,2 @@
+{"duration":164448,"files":0,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-06T19:21:03.552344138Z"}
+{"index_total":0,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":6086045696,"partition_used":6086045696,"time":"2026-12-06T19:21:03.552518714Z"}

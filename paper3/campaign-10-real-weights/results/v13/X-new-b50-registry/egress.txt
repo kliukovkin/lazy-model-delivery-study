@@ -1,0 +1,9 @@
+iface=ens5
+tx_before=284690817066
+window_begin_epoch=1796587416.933135594
+window_begin_utc=2026-12-06T20:03:36.934Z
+tx_after=376866090714
+window_end_epoch=1796588922.373376090
+window_end_utc=2026-12-06T20:28:42.374Z
+tx_delta_bytes=92175273648
+window_end_note=cut by hand after the trial, see TIMELINE
