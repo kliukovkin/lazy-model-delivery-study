@@ -1,0 +1,24 @@
+Campaign X (v13): stopped before any instance was launched (2026-12-06).
+
+The pre-registered workload cannot read this model.
+
+- Every tensor of Qwen/Qwen2.5-32B-Instruct @ 5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd is
+  BF16 (shard 1 header, fetched anonymously by HTTP range request: 35 of 35 tensors BF16;
+  hub/shard-00001-header.json).
+- The pre-registration fixes the loader to safetensors.safe_open(path, framework="numpy")
+  and get_tensor(name). numpy has no bfloat16 dtype. Tested on a hand-written safetensors
+  file with one BF16 and one F32 tensor (local, before the rig):
+    safetensors 0.4.5 / 0.6.2 / 0.7.0 / 0.8.0, numpy 2.1.3, with and without ml_dtypes:
+    get_tensor on the BF16 tensor -> TypeError: data type 'bfloat16' not understood
+    get_slice(name)[:]            -> the same TypeError
+    the F32 tensor reads.
+- By the pre-registration's own definition a shard "loads" only if every tensor is read
+  without an exception, so no shard could load in any trial, P1 would fail for a reason
+  that has nothing to do with the snapshotter, and the pre-registration says nothing below
+  P1 is interpreted in that case.
+
+Nothing was launched, built or downloaded to a rig; no cost incurred beyond the Hub API
+queries. The published pre-registration (8db77a7) is unchanged. Running the campaign needs
+a decision and a new or amended pre-registration for the loader (for example framework="pt"
+with a pinned CPU torch, which reads BF16; or decoding tensors from the header offsets
+without the library's dtype conversion).
