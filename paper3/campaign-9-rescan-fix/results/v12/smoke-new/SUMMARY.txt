@@ -1,0 +1,39 @@
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:10] attempted=10 ok=10 err=0 bytes=5368709120 elapsed_s=36.685
+ERRNOS none
+=== phase 2 ===
+not run
+--- read_s --- 36.809  phase2_s --- 
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 6009)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 6032)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,NA,NA,NA,NA,NA,NA,NA,read finished before E1,0,NA,NA,NA,NA,0
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+rescan_failed_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=0
+--- evictions --- 0
+--- evicted_bytes --- 0
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0

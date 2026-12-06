@@ -1,0 +1,1 @@
+[02:30:21] hard_reset ok: cache 1% used, grpc=5265 fm=5288

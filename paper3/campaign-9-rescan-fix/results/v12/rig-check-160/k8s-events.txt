@@ -1,0 +1,58 @@
+NAMESPACE            LAST SEEN   TYPE      REASON                    OBJECT                                         MESSAGE
+default              8m30s       Normal    Starting                  node/ocibench-control-plane                    
+default              8m38s       Normal    Starting                  node/ocibench-control-plane                    Starting kubelet.
+kube-system          8m38s       Normal    LeaderElection            lease/kube-controller-manager                  ocibench-control-plane_2dd546a4-0df3-41a5-9ec3-f2e4626e5d59 became leader
+default              8m38s       Normal    NodeHasSufficientPID      node/ocibench-control-plane                    Node ocibench-control-plane status is now: NodeHasSufficientPID
+default              8m38s       Normal    NodeHasNoDiskPressure     node/ocibench-control-plane                    Node ocibench-control-plane status is now: NodeHasNoDiskPressure
+default              8m38s       Normal    NodeHasSufficientMemory   node/ocibench-control-plane                    Node ocibench-control-plane status is now: NodeHasSufficientMemory
+default              8m38s       Normal    NodeAllocatableEnforced   node/ocibench-control-plane                    Updated Node Allocatable limit across pods
+kube-system          8m37s       Normal    LeaderElection            lease/kube-scheduler                           ocibench-control-plane_f036c113-19b0-4ee1-b5bc-110167b88704 became leader
+kube-system          8m37s       Warning   Unhealthy                 pod/kube-scheduler-ocibench-control-plane      Readiness probe failed: HTTP probe failed with statuscode: 500
+default              8m33s       Normal    RegisteredNode            node/ocibench-control-plane                    Node ocibench-control-plane event: Registered Node ocibench-control-plane in Controller
+kube-system          8m32s       Normal    SuccessfulCreate          daemonset/kindnet                              Created pod: kindnet-v62vj
+bench                8m32s       Normal    ScalingReplicaSet         deployment/curl-runner                         Scaled up replica set curl-runner-65d77865d8 from 0 to 1
+local-path-storage   8m32s       Normal    ScalingReplicaSet         deployment/local-path-provisioner              Scaled up replica set local-path-provisioner-855c7b7774 from 0 to 1
+kube-system          8m32s       Normal    SuccessfulCreate          daemonset/kube-proxy                           Created pod: kube-proxy-w4vc6
+kube-system          8m32s       Normal    Scheduled                 pod/kube-proxy-w4vc6                           Successfully assigned kube-system/kube-proxy-w4vc6 to ocibench-control-plane
+kube-system          8m32s       Normal    Scheduled                 pod/kindnet-v62vj                              Successfully assigned kube-system/kindnet-v62vj to ocibench-control-plane
+kube-system          8m32s       Normal    ScalingReplicaSet         deployment/coredns                             Scaled up replica set coredns-589f44dc88 from 0 to 2
+kube-system          8m31s       Normal    Pulled                    pod/kube-proxy-w4vc6                           Container image "registry.k8s.io/kube-proxy:v1.36.1" already present on machine and can be accessed by the pod
+kube-system          8m31s       Normal    Created                   pod/kube-proxy-w4vc6                           Container created
+local-path-storage   8m31s       Normal    SuccessfulCreate          replicaset/local-path-provisioner-855c7b7774   Created pod: local-path-provisioner-855c7b7774-jj4xj
+kube-system          8m31s       Normal    Started                   pod/kube-proxy-w4vc6                           Container started
+bench                8m31s       Warning   FailedScheduling          pod/curl-runner-65d77865d8-7t45j               0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+kube-system          8m31s       Warning   FailedScheduling          pod/coredns-589f44dc88-kmst7                   0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+kube-system          8m31s       Normal    Started                   pod/kindnet-v62vj                              Container started
+kube-system          8m31s       Normal    SuccessfulCreate          replicaset/coredns-589f44dc88                  Created pod: coredns-589f44dc88-tn2b7
+kube-system          8m31s       Normal    Created                   pod/kindnet-v62vj                              Container created
+kube-system          8m31s       Normal    Pulled                    pod/kindnet-v62vj                              Container image "docker.io/kindest/kindnetd:v20260528-9350166c" already present on machine and can be accessed by the pod
+bench                8m31s       Normal    SuccessfulCreate          replicaset/curl-runner-65d77865d8              Created pod: curl-runner-65d77865d8-7t45j
+kube-system          8m31s       Warning   FailedScheduling          pod/coredns-589f44dc88-tn2b7                   0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+local-path-storage   8m31s       Warning   FailedScheduling          pod/local-path-provisioner-855c7b7774-jj4xj    0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+kube-system          8m31s       Normal    SuccessfulCreate          replicaset/coredns-589f44dc88                  Created pod: coredns-589f44dc88-kmst7
+kube-system          8m20s       Normal    Pulled                    pod/coredns-589f44dc88-kmst7                   Container image "registry.k8s.io/coredns/coredns:v1.14.2" already present on machine and can be accessed by the pod
+local-path-storage   8m20s       Normal    Pulled                    pod/local-path-provisioner-855c7b7774-jj4xj    Container image "docker.io/kindest/local-path-provisioner:v20260521-9fb22683" already present on machine and can be accessed by the pod
+local-path-storage   8m20s       Normal    Scheduled                 pod/local-path-provisioner-855c7b7774-jj4xj    Successfully assigned local-path-storage/local-path-provisioner-855c7b7774-jj4xj to ocibench-control-plane
+kube-system          8m20s       Normal    Created                   pod/coredns-589f44dc88-tn2b7                   Container created
+kube-system          8m20s       Normal    Pulled                    pod/coredns-589f44dc88-tn2b7                   Container image "registry.k8s.io/coredns/coredns:v1.14.2" already present on machine and can be accessed by the pod
+kube-system          8m20s       Normal    Scheduled                 pod/coredns-589f44dc88-tn2b7                   Successfully assigned kube-system/coredns-589f44dc88-tn2b7 to ocibench-control-plane
+bench                8m20s       Normal    Scheduled                 pod/curl-runner-65d77865d8-7t45j               Successfully assigned bench/curl-runner-65d77865d8-7t45j to ocibench-control-plane
+local-path-storage   8m20s       Normal    Created                   pod/local-path-provisioner-855c7b7774-jj4xj    Container created
+kube-system          8m20s       Normal    Created                   pod/coredns-589f44dc88-kmst7                   Container created
+kube-system          8m20s       Normal    Scheduled                 pod/coredns-589f44dc88-kmst7                   Successfully assigned kube-system/coredns-589f44dc88-kmst7 to ocibench-control-plane
+default              8m20s       Normal    NodeReady                 node/ocibench-control-plane                    Node ocibench-control-plane status is now: NodeReady
+bench                8m20s       Normal    Pulling                   pod/curl-runner-65d77865d8-7t45j               Pulling image "curlimages/curl:8.9.1"
+local-path-storage   8m20s       Normal    Started                   pod/local-path-provisioner-855c7b7774-jj4xj    Container started
+kube-system          8m19s       Warning   Unhealthy                 pod/coredns-589f44dc88-kmst7                   Readiness probe failed: Get "http://10.244.0.5:8181/ready": dial tcp 10.244.0.5:8181: connect: connection refused
+bench                8m19s       Normal    Pulled                    pod/curl-runner-65d77865d8-7t45j               Successfully pulled image "curlimages/curl:8.9.1" in 554ms (554ms including waiting). Image size: 9384907 bytes.
+kube-system          8m19s       Warning   Unhealthy                 pod/coredns-589f44dc88-tn2b7                   Readiness probe failed: Get "http://10.244.0.4:8181/ready": dial tcp 10.244.0.4:8181: connect: connection refused
+kube-system          8m19s       Normal    Started                   pod/coredns-589f44dc88-tn2b7                   Container started
+kube-system          8m19s       Normal    Started                   pod/coredns-589f44dc88-kmst7                   Container started
+bench                8m19s       Normal    Created                   pod/curl-runner-65d77865d8-7t45j               Container created
+bench                8m19s       Normal    Started                   pod/curl-runner-65d77865d8-7t45j               Container started
+bench                5m49s       Normal    Scheduled                 pod/v12-rig-check-160                          Successfully assigned bench/v12-rig-check-160 to ocibench-control-plane
+bench                2m45s       Warning   Failed                    pod/v12-rig-check-160                          Error: ErrImagePull
+bench                2m45s       Warning   Failed                    pod/v12-rig-check-160                          Failed to pull image "172.31.93.185:5000/model-ballast:estargz-140g": rpc error: code = NotFound desc = failed to pull and unpack image "172.31.93.185:5000/model-ballast:estargz-140g": failed to resolve reference "172.31.93.185:5000/model-ballast:estargz-140g": 172.31.93.185:5000/model-ballast:estargz-140g: not found
+bench                2m45s       Normal    Pulling                   pod/v12-rig-check-160                          Pulling image "172.31.93.185:5000/model-ballast:estargz-140g"
+bench                48s         Warning   Failed                    pod/v12-rig-check-160                          Error: ImagePullBackOff
+bench                34s         Normal    BackOff                   pod/v12-rig-check-160                          Back-off pulling image "172.31.93.185:5000/model-ballast:estargz-140g"

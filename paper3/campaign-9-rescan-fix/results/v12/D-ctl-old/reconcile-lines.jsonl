@@ -1,0 +1,10 @@
+{"duration":121322,"files":0,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-06T05:59:31.344123562Z"}
+{"index_total":0,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":8159531008,"partition_used":8159531008,"time":"2026-12-06T05:59:31.344272360Z"}
+{"dropped":52875,"filesystem_bytes":82831380480,"index_bytes":74011506848,"level":"warning","msg":"cache accounting: the filesystem holds materially more than the index accounts for; rescanning the cache tree to regain an accurate index","time":"2026-12-06T06:05:01.273584249Z"}
+{"duration":4114138674,"files":815846,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-06T06:05:05.387739048Z"}
+{"index_total":80755823472,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":11399646352,"partition_used":92155469824,"time":"2026-12-06T06:05:05.387959333Z"}
+{"duration":4114376883,"index_bytes":80755823472,"level":"info","msg":"cache accounting: reconciliation rescan complete","time":"2026-12-06T06:05:05.387976359Z"}
+{"dropped":142254,"filesystem_bytes":77845652336,"index_bytes":69473421296,"level":"warning","msg":"cache accounting: the filesystem holds materially more than the index accounts for; rescanning the cache tree to regain an accurate index","time":"2026-12-06T06:12:04.031254073Z"}
+{"duration":15623029946,"files":832021,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-06T06:12:19.654300999Z"}
+{"index_total":82190363376,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":11567502608,"partition_used":93757865984,"time":"2026-12-06T06:12:19.654811075Z"}
+{"duration":15623556333,"index_bytes":82190363376,"level":"info","msg":"cache accounting: reconciliation rescan complete","time":"2026-12-06T06:12:19.654826089Z"}

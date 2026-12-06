@@ -1,0 +1,5 @@
+[05:41:05] FLAG E1-FORCED: E1 forced at 400 s: condition never met (du;dropped;dropped_15s_ago = 47188487233;0;0)
+[05:41:11] event E1: +3000000000 (cum 3000000000) -> achieved 3000000000 rc 0 none
+[05:44:11] event E2: +10000000000 (cum 13000000000) -> achieved 13000000000 rc 0 none
+[05:47:11] event E3a: +8000000000 (cum 21000000000) -> achieved 21000000000 rc 0 none
+[05:47:21] event E3b: +8000000000 (cum 29000000000) -> achieved 29000000000 rc 0 none

@@ -1,0 +1,11 @@
+{"duration":175789,"files":0,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-06T04:18:23.381817152Z"}
+{"index_total":0,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":5159497728,"partition_used":5159497728,"time":"2026-12-06T04:18:23.381962264Z"}
+{"dropped":7788,"filesystem_bytes":56797020160,"index_bytes":41435352896,"level":"warning","msg":"cache accounting: the filesystem holds materially more than the index accounts for; rescanning the cache tree to regain an accurate index","time":"2026-12-06T04:24:08.238050770Z"}
+{"duration":2396488100,"files":431290,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-06T04:24:10.634555706Z"}
+{"index_total":42667295968,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":19954670368,"partition_used":62621966336,"time":"2026-12-06T04:24:10.634737491Z"}
+{"duration":2396685421,"index_bytes":42667295968,"level":"info","msg":"cache accounting: reconciliation rescan complete","time":"2026-12-06T04:24:10.634752405Z"}
+{"dropped":62997,"filesystem_bytes":54134220000,"index_bytes":41260721265,"level":"warning","msg":"cache accounting: the filesystem holds materially more than the index accounts for; rescanning the cache tree to regain an accurate index","time":"2026-12-06T04:27:08.563268558Z"}
+{"duration":2418659218,"files":475456,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-06T04:27:10.981942030Z"}
+{"index_total":46765375825,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":27980959407,"partition_used":74746335232,"time":"2026-12-06T04:27:10.982094998Z"}
+{"duration":2418824910,"index_bytes":46765375825,"level":"info","msg":"cache accounting: reconciliation rescan complete","time":"2026-12-06T04:27:10.982106368Z"}
+{"dropped":243370,"filesystem_bytes":47634067793,"index_bytes":22931582044,"level":"warning","msg":"cache accounting: the filesystem holds materially more than the index accounts for; rescanning the cache tree to regain an accurate index","time":"2026-12-06T04:42:25.859743681Z"}

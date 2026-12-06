@@ -23,6 +23,7 @@ The paper numbers its campaigns **I–VI** in Table `tab:campaigns`
 | **VI** | [`campaign-6-tenancy-fleet/`](campaign-6-tenancy-fleet/) | Does the bound survive a second tenant and fleet concurrency? Is registry egress linear in node count? | §`sec:tenancy`; §`sec:limits` |
 | VII | [`campaign-7-shared-partition/`](campaign-7-shared-partition/) | With the cache on a partition shared with growing non-cache data, does the filesystem-derived pressure term over-evict? (Access revision; v10) | not in the paper; the path was not exercised (index never lossy), see `RUN-REPORT-v10.md`; superseded by VIII |
 | VIII | [`campaign-8-shared-partition-lossy/`](campaign-8-shared-partition-lossy/) | Same question with a binding 50 GB budget and filler events issued while the index is lossy: how much is over-evicted, for how long, at what cost? (Access revision; v11) | not yet in the paper; see `RUN-REPORT-v11.md` |
+| IX | [`campaign-9-rescan-fix/`](campaign-9-rescan-fix/) | Does the rescan-condition fix (c2-eviction-r1 @ db9d2812) end the persistent under-occupancy that VIII found, does the not-lossy result replicate, does the index become lossy by itself at the 80 GB budget, and what does a re-read cost? (v12) | not yet in the paper; see `RUN-REPORT-v12.md` |
 | — | [`cross-snapshotter-audit/`](cross-snapshotter-audit/) | Is the failure class shared by SOCI and Nydus? | §`sec:audit`; Table `tab:audit` |
 
 On the rig these were spikes v4–v9 respectively; the internal `v4`…`v9` naming

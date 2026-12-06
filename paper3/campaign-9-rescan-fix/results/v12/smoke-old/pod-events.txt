@@ -1,0 +1,10 @@
+LAST SEEN   TYPE      REASON      OBJECT              MESSAGE
+87s         Normal    Scheduled   pod/v12-smoke-old   Successfully assigned bench/v12-smoke-old to ocibench-control-plane
+87s         Normal    Pulling     pod/v12-smoke-old   Pulling image "172.31.93.185:5000/model-ballast:estargz-140g"
+87s         Normal    Pulled      pod/v12-smoke-old   Successfully pulled image "172.31.93.185:5000/model-ballast:estargz-140g" in 143ms (143ms including waiting). Image size: 150374663438 bytes.
+87s         Normal    Pulling     pod/v12-smoke-old   Pulling image "172.31.93.185:5000/custom-predictor:v5"
+86s         Normal    Pulled      pod/v12-smoke-old   Successfully pulled image "172.31.93.185:5000/custom-predictor:v5" in 972ms (972ms including waiting). Image size: 45614034 bytes.
+86s         Normal    Created     pod/v12-smoke-old   Container created
+86s         Normal    Started     pod/v12-smoke-old   Container started
+86s         Warning   Unhealthy   pod/v12-smoke-old   Readiness probe failed: Get "http://10.244.0.8:8080/healthz": dial tcp 10.244.0.8:8080: connect: connection refused
+4s          Normal    Pulled      pod/v12-smoke-old   Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod

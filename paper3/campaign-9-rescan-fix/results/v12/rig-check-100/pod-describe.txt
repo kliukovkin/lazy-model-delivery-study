@@ -1,0 +1,70 @@
+Name:             v12-rig-check-100
+Namespace:        bench
+Priority:         0
+Service Account:  default
+Node:             ocibench-control-plane/172.18.0.2
+Start Time:       Sun, 06 Dec 2026 01:13:05 +0000
+Labels:           app=v12-rig-check-100
+                  predictor-mode=normal
+Annotations:      <none>
+Status:           Pending
+IP:               10.244.0.7
+IPs:
+  IP:  10.244.0.7
+Containers:
+  predictor:
+    Container ID:   
+    Image:          172.31.93.185:5000/custom-predictor:v5
+    Image ID:       
+    Port:           8080/TCP
+    Host Port:      0/TCP
+    State:          Waiting
+      Reason:       ImagePullBackOff
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:      200m
+      memory:   256Mi
+    Readiness:  http-get http://:8080/healthz delay=0s timeout=5s period=2s successThreshold=1 failureThreshold=100000
+    Environment:
+      PREDICTOR_MODE:    normal
+      MODEL_PATH:        /mnt/models
+      NUM_SAMPLE_FILES:  3
+      READ_BYTES:        67108864
+    Mounts:
+      /mnt/models from mnt-models (ro,path="models")
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-mq6h9 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  mnt-models:
+    Type:        Image (a container image or OCI artifact)
+    Reference:   172.31.93.185:5000/model-ballast:estargz-140g
+    PullPolicy:  IfNotPresent
+  kube-api-access-mq6h9:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                From               Message
+  ----     ------     ----               ----               -------
+  Normal   Scheduled  5m                 default-scheduler  Successfully assigned bench/v12-rig-check-100 to ocibench-control-plane
+  Normal   Pulling    108s (x5 over 5m)  kubelet            Pulling image "172.31.93.185:5000/model-ballast:estargz-140g"
+  Warning  Failed     108s (x5 over 5m)  kubelet            Failed to pull image "172.31.93.185:5000/model-ballast:estargz-140g": rpc error: code = NotFound desc = failed to pull and unpack image "172.31.93.185:5000/model-ballast:estargz-140g": failed to resolve reference "172.31.93.185:5000/model-ballast:estargz-140g": 172.31.93.185:5000/model-ballast:estargz-140g: not found
+  Warning  Failed     108s (x5 over 5m)  kubelet            spec.containers{predictor}: Error: ErrImagePull
+  Warning  Failed     60s (x15 over 5m)  kubelet            spec.containers{predictor}: Error: ImagePullBackOff
+  Normal   BackOff    11s (x19 over 5m)  kubelet            Back-off pulling image "172.31.93.185:5000/model-ballast:estargz-140g"

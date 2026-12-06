@@ -1,0 +1,45 @@
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1099.423
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=271.908
+ERRNOS none
+--- read_s --- 1099.555  phase2_s --- 272.020
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 20620)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 20644)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796527794,1796527796.984371376,1796527797.023515586,3000000000,0,none,0,47002755296,588,0,4.7314173952e+10,1
+E2,10000000000,13000000000,1796527974,1796527977.285320268,1796527977.315277842,13000000000,0,none,0,NA,NA,NA,4.7474724864e+10,1
+E3a,8000000000,21000000000,1796528154,1796528157.609012760,1796528157.634664495,21000000000,0,none,0,NA,NA,NA,4.7183675392e+10,1
+E3b,8000000000,29000000000,1796528164,1796528167.355661790,1796528167.392950358,29000000000,0,none,0,NA,NA,NA,4.7456161792e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=2
+rescan_complete_fm=2
+rescan_failed_fm=0
+reconciled_lines_fm=3
+emergency_eviction_fm=0
+--- evictions --- 3752117
+--- evicted_bytes --- 391997633870
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 157950
+--- rebuilds (start -> end) --- 1 -> 3
+--- pod --- Running restarts=0

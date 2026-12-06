@@ -1,0 +1,17 @@
+NAMESPACE   LAST SEEN   TYPE      REASON      OBJECT              MESSAGE
+bench       50m         Normal    Pulled      pod/v12-a-ctl-new   Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
+bench       50m         Normal    Killing     pod/v12-a-ctl-new   Stopping container predictor
+bench       50m         Warning   Unhealthy   pod/v12-a-ctl-new   Readiness probe failed: Get "http://10.244.0.12:8080/healthz": dial tcp 10.244.0.12:8080: connect: connection refused
+bench       49m         Normal    Scheduled   pod/v12-a-new-2     Successfully assigned bench/v12-a-new-2 to ocibench-control-plane
+bench       49m         Normal    Pulled      pod/v12-a-new-2     Container image "172.31.93.185:5000/custom-predictor:v5" already present on machine and can be accessed by the pod
+bench       49m         Normal    Created     pod/v12-a-new-2     Container created
+bench       49m         Normal    Started     pod/v12-a-new-2     Container started
+bench       26m         Normal    Pulled      pod/v12-a-new-2     Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
+bench       25m         Normal    Killing     pod/v12-a-new-2     Stopping container predictor
+bench       25m         Warning   Unhealthy   pod/v12-a-new-2     Readiness probe failed: Get "http://10.244.0.13:8080/healthz": dial tcp 10.244.0.13:8080: connect: connection refused
+bench       23m         Normal    Scheduled   pod/v12-a-old-2     Successfully assigned bench/v12-a-old-2 to ocibench-control-plane
+bench       23m         Normal    Pulled      pod/v12-a-old-2     Container image "172.31.93.185:5000/custom-predictor:v5" already present on machine and can be accessed by the pod
+bench       23m         Normal    Created     pod/v12-a-old-2     Container created
+bench       23m         Normal    Started     pod/v12-a-old-2     Container started
+bench       23m         Warning   Unhealthy   pod/v12-a-old-2     Readiness probe failed: Get "http://10.244.0.14:8080/healthz": dial tcp 10.244.0.14:8080: connect: connection refused
+bench       55s         Normal    Pulled      pod/v12-a-old-2     Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod

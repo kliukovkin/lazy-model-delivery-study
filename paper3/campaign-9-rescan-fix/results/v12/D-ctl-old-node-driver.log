@@ -1,0 +1,51 @@
+[05:59:10] === v12 trial D-ctl-old: BIN=OLD FILLER=data BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600 ===
+[06:17:31] phase 1 finished: READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1068.634
+[06:22:16] phase 2 finished: READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=250.706
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1068.634
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=250.706
+ERRNOS none
+--- read_s --- 1068.837  phase2_s --- 251.321
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want_commit=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance_sha=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 62879)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 62903)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,5000000000,5000000000,1796537077,1796537081.965761752,1796537082.020473071,5000000000,0,none,0,75915952464,4272,0,7.5758694864e+10,1
+E2,16000000000,21000000000,1796537257,1796537263.635585261,1796537263.683739675,21000000000,0,none,0,NA,NA,NA,7.6161479536e+10,1
+E3a,12000000000,33000000000,1796537437,1796537441.889424137,1796537441.928525280,33000000000,0,none,0,NA,NA,NA,7.5667283538e+10,1
+E3b,12000000000,45000000000,1796537447,1796537452.052899229,1796537452.082778076,45000000000,0,none,0,NA,NA,NA,7.5969086481e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=2
+rescan_complete_fm=2
+rescan_failed_fm=0
+reconciled_lines_fm=3
+emergency_eviction_fm=0
+--- evictions --- 3656007
+--- evicted_bytes --- 360125787158
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 265848
+--- rebuilds (start -> end) --- 1 -> 3
+--- pod --- Running restarts=0
+-rw-rw-r-- 1 ubuntu docker 118K Dec  6 06:23 /data/v9-v12-D-ctl-old.tar.gz
+COLLECTED v12/D-ctl-old -> /data/v9-v12-D-ctl-old.tar.gz
+[06:23:25] === v12 trial D-ctl-old: done ===

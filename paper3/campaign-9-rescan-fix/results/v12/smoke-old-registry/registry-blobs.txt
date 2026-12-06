@@ -1,0 +1,27 @@
+total_response_bytes=34807827054
+total_response_GB=34.808
+
+blob/uri                                                                      requests            bytes
+sha256:300e14aa247e22b5ddd7f5e568d0842a7fa03bb441c71c3348a0152d06167cd8           2273       4748897652
+sha256:876ce8908b6af67f2d01cee93307f18d73ff2e14cd5a6e7d9bb564ee6094491b           2272       4743946988
+sha256:112ae037b60bf191753903ab30c197c83c5236c69bb93f855b51966214e3e8c0           2017       4213897390
+sha256:1077a8fc30ba185275d16c4e63dd0e4a45bf7ccbeb6ffa28ad3aa5c33cd3db4a           2017       4213447100
+sha256:15d1650972554d63d913d6d46aa7534151523514445206bc071a7e67f7d1f7d8           2016       4213046653
+sha256:2a5ac600629c05cf6311196b346733ccacf94cc334d32da0552ceb599f62d069           2013       4210197326
+sha256:2ce59c15852f6b8ab2e88ef1661b44301b534ba4d8970e44018f22573ddef5e4           2014       4209397288
+sha256:99b0f351022dc2cb41e6f94c0a480792463693fb147a2fefd0cf6829846a8f4c           2010       4206246852
+sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861              4         29884366
+sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808             10         14534406
+sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c             10          2928874
+sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4              7          1370727
+sha256:0a207ea638ea329f6627dd8f3875f3907665fdade17dae900dbdf93fa48cd9e5             16            13726
+sha256:dee2bc61f02f89b0a886724d7b1ec47918983f81161789bcdf9e7427cb866433              1             5877
+/v2/model-ballast/manifests/sha256:7cbe6ede2f1c666df611efb9b4c6d95db4400c06a3da634562f6209f5881a825          1             3736
+sha256:e2bf1fae15b239880bf98a563d2d23083126d5db99e7924ee5af8d5e907b2413              1             2264
+sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea             13             1248
+/v2/custom-predictor/manifests/sha256:fe28d459fd97d1f79ca6289dfb8d3d18fba32ae01c1e02d42282dc0a4665c1ca          1             1244
+sha256:d5bf96a991300f7ee8e44f8139128705e765713ce5928a51dd41d0663a10238a              3             1045
+/v2/custom-predictor/manifests/v5                                                    1              856
+/v2/custom-predictor/manifests/sha256:0e6505fc7d5f9b7c758f12b74e6d2f6a7c6ce3076893a756ebfd96cdc6532538          1              856
+/v2/model-ballast/manifests/estargz-140g                                             1              290
+/v2/model-ballast/manifests/sha256:8cc091e42c9872bd2e59e42153624e3b0686ffbc33a07f88ede2f9b5278de549          1              290

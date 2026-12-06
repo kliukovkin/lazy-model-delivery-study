@@ -1,0 +1,99 @@
+[2026-12-06T01:01:31Z] bring-up: 99-aws-lifecycle.sh up
+[2026-12-06T01:01:59Z] instances running
+[2026-12-06T01:02:13Z] ssh up on both hosts, harness pushed
+[2026-12-06T01:02:13Z] registry: 00-registry-host-setup.sh; node1: 00-node-host-setup.sh
+[2026-12-06T01:03:43Z] reg: reg-setup OK
+[2026-12-06T01:03:43Z] registry: SIZES_GB=140 02-build-artifacts.sh
+[2026-12-06T01:03:44Z] node1: node-setup OK
+[2026-12-06T01:03:44Z] node1: 06-node-bootstrap.sh (cluster, SUT @ 6e87e34e, idxdump, stargz)
+[2026-12-06T01:05:59Z] node1: node-boot OK
+[2026-12-06T01:44:51Z] reg: reg-build OK
+[2026-12-06T01:44:51Z] registry: waiting for the background eStargz conversion
+[2026-12-06T02:29:50Z] registry: estargz-140g pushed
+{"name":"model-ballast","tags":["B-140g","estargz-140g"]}
+
+custom-predictor:v5 HTTP 404
+[2026-12-06T02:29:52Z] bring-up complete
+[2026-12-06T02:29:56Z] campaign: re-pushing the harness as it stands now
+[2026-12-06T02:30:04Z] campaign: smoke-old at +5313s (BIN=OLD ROOT=100 BUDGET=50000000000 QS=8192 FILLER=none EVENTS=1,1,1,1 E1_FORCE=9999 PHASE2=0 FILES=10)
+[2026-12-06T02:30:05Z] trial smoke-old: BIN=OLD ROOT=100 BUDGET=50000000000 QS=8192 FILLER=none EVENTS=1,1,1,1 E1_FORCE=9999 PHASE2=0 FILES=10: registry baseline + NIC sampler
+[2026-12-06T02:30:06Z] trial smoke-old: launching node side (detached)
+[2026-12-06T02:32:27Z] trial smoke-old: node side finished (ok=1); cutting registry window
+[2026-12-06T02:32:37Z] trial smoke-old: collected
+[2026-12-06T02:32:37Z] campaign: smoke-new at +5466s (BIN=NEW ROOT=160 BUDGET=80000000000 QS=8192 FILLER=none EVENTS=1,1,1,1 E1_FORCE=9999 PHASE2=0 FILES=10)
+[2026-12-06T02:32:37Z] trial smoke-new: BIN=NEW ROOT=160 BUDGET=80000000000 QS=8192 FILLER=none EVENTS=1,1,1,1 E1_FORCE=9999 PHASE2=0 FILES=10: registry baseline + NIC sampler
+[2026-12-06T02:32:39Z] trial smoke-new: launching node side (detached)
+[2026-12-06T02:35:00Z] trial smoke-new: node side finished (ok=1); cutting registry window
+[2026-12-06T02:35:10Z] trial smoke-new: collected
+[2026-12-06T02:35:10Z] campaign: A-old-1 at +5619s (BIN=OLD FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T02:35:10Z] trial A-old-1: BIN=OLD FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T02:35:12Z] trial A-old-1: launching node side (detached)
+[2026-12-06T03:00:58Z] trial A-old-1: node side finished (ok=1); cutting registry window
+[2026-12-06T03:01:10Z] trial A-old-1: collected
+[2026-12-06T03:01:11Z] campaign: A-new-1 at +7180s (BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T03:01:11Z] trial A-new-1: BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T03:01:14Z] trial A-new-1: launching node side (detached)
+[2026-12-06T03:26:30Z] trial A-new-1: node side finished (ok=1); cutting registry window
+[2026-12-06T03:26:43Z] trial A-new-1: collected
+[2026-12-06T03:26:44Z] campaign: A-ctl-new at +8713s (BIN=NEW FILLER=data BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T03:26:44Z] trial A-ctl-new: BIN=NEW FILLER=data BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T03:26:48Z] trial A-ctl-new: launching node side (detached)
+[2026-12-06T03:52:01Z] trial A-ctl-new: node side finished (ok=1); cutting registry window
+[2026-12-06T03:52:17Z] trial A-ctl-new: collected
+[2026-12-06T03:52:19Z] campaign: A-new-2 at +10248s (BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T03:52:19Z] trial A-new-2: BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T03:52:23Z] trial A-new-2: launching node side (detached)
+[2026-12-06T04:17:39Z] trial A-new-2: node side finished (ok=1); cutting registry window
+[2026-12-06T04:17:54Z] trial A-new-2: collected
+[2026-12-06T04:17:57Z] campaign: A-old-2 at +11786s (BIN=OLD FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T04:17:57Z] trial A-old-2: BIN=OLD FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T04:18:02Z] trial A-old-2: launching node side (detached)
+[2026-12-06T04:42:52Z] trial A-old-2: node side finished (ok=1); cutting registry window
+[2026-12-06T04:43:10Z] trial A-old-2: collected
+[2026-12-06T04:43:13Z] campaign: A-new-3 at +13302s (BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T04:43:13Z] trial A-new-3: BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T04:43:19Z] trial A-new-3: launching node side (detached)
+[2026-12-06T05:07:56Z] trial A-new-3: node side finished (ok=1); cutting registry window
+[2026-12-06T05:08:13Z] trial A-new-3: collected
+[2026-12-06T05:08:16Z] campaign: B-old-2 at +14805s (BIN=OLD FILLER=cache BUDGET=50000000000 QS=8192 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T05:08:16Z] trial B-old-2: BIN=OLD FILLER=cache BUDGET=50000000000 QS=8192 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T05:08:23Z] trial B-old-2: launching node side (detached)
+[2026-12-06T05:33:22Z] trial B-old-2: node side finished (ok=1); cutting registry window
+[2026-12-06T05:33:40Z] trial B-old-2: collected
+[2026-12-06T05:33:44Z] campaign: B-old-3 at +16333s (BIN=OLD FILLER=cache BUDGET=50000000000 QS=8192 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T05:33:44Z] trial B-old-3: BIN=OLD FILLER=cache BUDGET=50000000000 QS=8192 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T05:33:52Z] trial B-old-3: launching node side (detached)
+[2026-12-06T05:58:36Z] trial B-old-3: node side finished (ok=1); cutting registry window
+[2026-12-06T05:58:56Z] trial B-old-3: collected
+[2026-12-06T05:59:00Z] campaign: D-ctl-old at +17849s (BIN=OLD FILLER=data BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600)
+[2026-12-06T05:59:00Z] trial D-ctl-old: BIN=OLD FILLER=data BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600: registry baseline + NIC sampler
+[2026-12-06T05:59:09Z] trial D-ctl-old: launching node side (detached)
+[2026-12-06T06:23:33Z] trial D-ctl-old: node side finished (ok=1); cutting registry window
+[2026-12-06T06:23:54Z] trial D-ctl-old: collected
+[2026-12-06T06:23:59Z] campaign: D-new-1 at +19348s (BIN=NEW FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600)
+[2026-12-06T06:23:59Z] trial D-new-1: BIN=NEW FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600: registry baseline + NIC sampler
+[2026-12-06T06:24:09Z] trial D-new-1: launching node side (detached)
+[2026-12-06T06:48:37Z] trial D-new-1: node side finished (ok=1); cutting registry window
+[2026-12-06T06:49:00Z] trial D-new-1: collected
+[2026-12-06T06:49:05Z] campaign: D-old-1 at +20854s (BIN=OLD FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600)
+[2026-12-06T06:49:05Z] trial D-old-1: BIN=OLD FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600: registry baseline + NIC sampler
+[2026-12-06T06:49:16Z] trial D-old-1: launching node side (detached)
+[2026-12-06T07:14:02Z] trial D-old-1: node side finished (ok=1); cutting registry window
+[2026-12-06T07:14:24Z] trial D-old-1: collected
+[2026-12-06T07:14:30Z] campaign: D-ctl-new at +22379s (BIN=NEW FILLER=data BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600)
+[2026-12-06T07:14:30Z] trial D-ctl-new: BIN=NEW FILLER=data BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600: registry baseline + NIC sampler
+[2026-12-06T07:14:42Z] trial D-ctl-new: launching node side (detached)
+[2026-12-06T07:38:50Z] trial D-ctl-new: node side finished (ok=1); cutting registry window
+[2026-12-06T07:39:15Z] trial D-ctl-new: collected
+[2026-12-06T07:39:21Z] campaign: D-new-2 at +23870s (BIN=NEW FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600)
+[2026-12-06T07:39:21Z] trial D-new-2: BIN=NEW FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600: registry baseline + NIC sampler
+[2026-12-06T07:39:34Z] trial D-new-2: launching node side (detached)
+[2026-12-06T08:04:34Z] trial D-new-2: node side finished (ok=1); cutting registry window
+[2026-12-06T08:04:59Z] trial D-new-2: collected
+[2026-12-06T08:05:05Z] campaign: G1 at +25414s (BIN=NEW FILLER=data BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400 G1=1 OUTAGE=1)
+[2026-12-06T08:05:05Z] trial G1: BIN=NEW FILLER=data BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400 G1=1 OUTAGE=1: registry baseline + NIC sampler
+[2026-12-06T08:05:19Z] trial G1: launching node side (detached)
+[2026-12-06T09:41:12Z] trial G1: node side finished (ok=1); cutting registry window
+[2026-12-06T09:41:53Z] trial G1: collected
+[2026-12-06T09:42:01Z] campaign: trials done at +31230s; tearing down
+[2026-12-06T09:42:58Z] campaign: teardown done at +31287s

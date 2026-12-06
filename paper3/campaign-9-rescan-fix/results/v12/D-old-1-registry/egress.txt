@@ -1,0 +1,8 @@
+iface=ens5
+tx_before=2579854597650
+window_begin_epoch=1796539756.893712299
+window_begin_utc=2026-12-06T06:49:16.894Z
+tx_after=2805580356858
+window_end_epoch=1796541244.026926387
+window_end_utc=2026-12-06T07:14:04.027Z
+tx_delta_bytes=225725759208

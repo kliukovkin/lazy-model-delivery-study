@@ -1,0 +1,4 @@
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:10] attempted=10 ok=10 err=0 bytes=5368709120 elapsed_s=36.685
+ERRNOS none

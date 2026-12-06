@@ -1,0 +1,40 @@
+Dec 06 01:05:24 ocibench-control-plane systemd[1]: Starting stargz-snapshotter.service - stargz snapshotter...
+Dec 06 01:05:24 ocibench-control-plane containerd-stargz-grpc[2092]: {"level":"info","msg":"Start snapshotter with fusemanager mode","time":"2026-12-06T01:05:24.961910442Z"}
+Dec 06 01:05:24 ocibench-control-plane containerd-stargz-grpc[2092]: {"level":"debug","msg":"SdNotifyReady notified=true, err=\u003cnil\u003e","time":"2026-12-06T01:05:24.962221768Z"}
+Dec 06 01:05:24 ocibench-control-plane systemd[1]: Started stargz-snapshotter.service - stargz snapshotter.
+Dec 06 01:06:29 ocibench-control-plane containerd-stargz-grpc[2092]: {"level":"info","msg":"Got terminated","time":"2026-12-06T01:06:29.966222830Z"}
+Dec 06 01:06:29 ocibench-control-plane containerd-stargz-grpc[2092]: {"level":"debug","msg":"SdNotifyStopping notified=true, err=\u003cnil\u003e","time":"2026-12-06T01:06:29.966311341Z"}
+Dec 06 01:06:29 ocibench-control-plane containerd-stargz-grpc[2092]: {"level":"info","msg":"Exiting","time":"2026-12-06T01:06:29.966324950Z"}
+Dec 06 01:06:29 ocibench-control-plane systemd[1]: Stopping stargz-snapshotter.service - stargz snapshotter...
+Dec 06 01:06:29 ocibench-control-plane systemd[1]: stargz-snapshotter.service: Deactivated successfully.
+Dec 06 01:06:29 ocibench-control-plane systemd[1]: stargz-snapshotter.service: Unit process 2116 (stargz-fuse-man) remains running after unit stopped.
+Dec 06 01:06:29 ocibench-control-plane systemd[1]: Stopped stargz-snapshotter.service - stargz snapshotter.
+Dec 06 01:06:37 ocibench-control-plane systemd[1]: Starting stargz-snapshotter.service - stargz snapshotter...
+Dec 06 01:06:37 ocibench-control-plane containerd-stargz-grpc[2492]: {"level":"info","msg":"Start snapshotter with fusemanager mode","time":"2026-12-06T01:06:37.672161513Z"}
+Dec 06 01:06:37 ocibench-control-plane containerd-stargz-grpc[2492]: {"level":"debug","msg":"SdNotifyReady notified=true, err=\u003cnil\u003e","time":"2026-12-06T01:06:37.672542173Z"}
+Dec 06 01:06:37 ocibench-control-plane systemd[1]: Started stargz-snapshotter.service - stargz snapshotter.
+Dec 06 01:06:51 ocibench-control-plane containerd-stargz-grpc[2492]: {"key":"k8s.io/1/extract-829541608-8Byt sha256:d8bdedd33a4e22f5cb6ca641a7ada5f9e6a92ad001589480818a136184c7ce34","level":"info","msg":"preparing filesystem mount at mountpoint=/var/lib/containerd-stargz-grpc/snapshotter/snapshots/1/fs","parent":"","time":"2026-12-06T01:06:51.832046197Z"}
+Dec 06 01:06:52 ocibench-control-plane containerd-stargz-grpc[2492]: {"error":"rpc error: code = Unknown desc = failed to resolve layer: failed to resolve layer \"sha256:61d9e957431bdf7a34f31cbcb23fe7966ab9da5c1df35138b1e752af15b69669\" from \"registry.k8s.io/pause:3.10\": gzip: invalid header\nlegacy: failed to get footer gzip reader: gzip: invalid header\ninvalid magic number\ngzip: invalid header: failed to resolve target","key":"k8s.io/1/extract-829541608-8Byt sha256:d8bdedd33a4e22f5cb6ca641a7ada5f9e6a92ad001589480818a136184c7ce34","level":"error","msg":"failed to call Mount","parent":"","time":"2026-12-06T01:06:52.014773694Z"}
+Dec 06 01:06:52 ocibench-control-plane containerd-stargz-grpc[2492]: {"error":"rpc error: code = Unknown desc = failed to resolve layer: failed to resolve layer \"sha256:61d9e957431bdf7a34f31cbcb23fe7966ab9da5c1df35138b1e752af15b69669\" from \"registry.k8s.io/pause:3.10\": gzip: invalid header\nlegacy: failed to get footer gzip reader: gzip: invalid header\ninvalid magic number\ngzip: invalid header: failed to resolve target","key":"k8s.io/1/extract-829541608-8Byt sha256:d8bdedd33a4e22f5cb6ca641a7ada5f9e6a92ad001589480818a136184c7ce34","level":"warning","msg":"failed to prepare remote snapshot","parent":"","remote-snapshot-prepared":"false","time":"2026-12-06T01:06:52.014816670Z"}
+Dec 06 01:06:52 ocibench-control-plane containerd-stargz-grpc[2492]: {"key":"k8s.io/2/sha256:d8bdedd33a4e22f5cb6ca641a7ada5f9e6a92ad001589480818a136184c7ce34","level":"debug","msg":"checking layer availability","time":"2026-12-06T01:06:52.024784872Z"}
+Dec 06 01:06:52 ocibench-control-plane containerd-stargz-grpc[2492]: {"level":"debug","mount-point":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/1/fs","msg":"layer is normal snapshot(overlayfs)","time":"2026-12-06T01:06:52.024833212Z"}
+Dec 06 01:06:52 ocibench-control-plane containerd-stargz-grpc[2492]: {"key":"k8s.io/3/a072eb7022da0d073e6c50525a650dba072faee0877eb20d1a9fb577f39b800b","level":"debug","msg":"checking layer availability","time":"2026-12-06T01:06:52.026202628Z"}
+Dec 06 01:06:52 ocibench-control-plane containerd-stargz-grpc[2492]: {"level":"debug","mount-point":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/2/fs","msg":"layer is normal snapshot(overlayfs)","time":"2026-12-06T01:06:52.026220188Z"}
+Dec 06 01:06:52 ocibench-control-plane containerd-stargz-grpc[2492]: {"level":"debug","mount-point":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/1/fs","msg":"layer is normal snapshot(overlayfs)","time":"2026-12-06T01:06:52.026238961Z"}
+Dec 06 01:12:49 ocibench-control-plane containerd-stargz-grpc[2492]: {"level":"info","msg":"Got terminated","time":"2026-12-06T01:12:49.324872903Z"}
+Dec 06 01:12:49 ocibench-control-plane containerd-stargz-grpc[2492]: {"level":"debug","msg":"SdNotifyStopping notified=true, err=\u003cnil\u003e","time":"2026-12-06T01:12:49.324969413Z"}
+Dec 06 01:12:49 ocibench-control-plane containerd-stargz-grpc[2492]: {"level":"info","msg":"Exiting","time":"2026-12-06T01:12:49.324980170Z"}
+Dec 06 01:12:49 ocibench-control-plane systemd[1]: Stopping stargz-snapshotter.service - stargz snapshotter...
+Dec 06 01:12:49 ocibench-control-plane systemd[1]: stargz-snapshotter.service: Deactivated successfully.
+Dec 06 01:12:49 ocibench-control-plane systemd[1]: stargz-snapshotter.service: Unit process 2515 (stargz-fuse-man) remains running after unit stopped.
+Dec 06 01:12:49 ocibench-control-plane systemd[1]: Stopped stargz-snapshotter.service - stargz snapshotter.
+Dec 06 01:12:57 ocibench-control-plane systemd[1]: Starting stargz-snapshotter.service - stargz snapshotter...
+Dec 06 01:12:57 ocibench-control-plane containerd-stargz-grpc[3442]: {"level":"info","msg":"Start snapshotter with fusemanager mode","time":"2026-12-06T01:12:57.214406951Z"}
+Dec 06 01:12:57 ocibench-control-plane containerd-stargz-grpc[3442]: {"level":"debug","msg":"SdNotifyReady notified=true, err=\u003cnil\u003e","time":"2026-12-06T01:12:57.214747533Z"}
+Dec 06 01:12:57 ocibench-control-plane systemd[1]: Started stargz-snapshotter.service - stargz snapshotter.
+Dec 06 01:13:02 ocibench-control-plane containerd-stargz-grpc[3442]: {"level":"debug","msg":"cleanup: dirs=[/var/lib/containerd-stargz-grpc/snapshotter/snapshots/2]","time":"2026-12-06T01:13:02.788096489Z"}
+Dec 06 01:13:05 ocibench-control-plane containerd-stargz-grpc[3442]: {"key":"k8s.io/2/sha256:d8bdedd33a4e22f5cb6ca641a7ada5f9e6a92ad001589480818a136184c7ce34","level":"debug","msg":"checking layer availability","time":"2026-12-06T01:13:05.368566524Z"}
+Dec 06 01:13:05 ocibench-control-plane containerd-stargz-grpc[3442]: {"level":"debug","mount-point":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/1/fs","msg":"layer is normal snapshot(overlayfs)","time":"2026-12-06T01:13:05.368611291Z"}
+Dec 06 01:13:05 ocibench-control-plane containerd-stargz-grpc[3442]: {"key":"k8s.io/4/7724b23fe592b00bf372f1a08a7450faf3baea856b21a01a01aeefb1a7d0d688","level":"debug","msg":"checking layer availability","time":"2026-12-06T01:13:05.369970228Z"}
+Dec 06 01:13:05 ocibench-control-plane containerd-stargz-grpc[3442]: {"level":"debug","mount-point":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/3/fs","msg":"layer is normal snapshot(overlayfs)","time":"2026-12-06T01:13:05.369998426Z"}
+Dec 06 01:13:05 ocibench-control-plane containerd-stargz-grpc[3442]: {"level":"debug","mount-point":"/var/lib/containerd-stargz-grpc/snapshotter/snapshots/1/fs","msg":"layer is normal snapshot(overlayfs)","time":"2026-12-06T01:13:05.370011441Z"}

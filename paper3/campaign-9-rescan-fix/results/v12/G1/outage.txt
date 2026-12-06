@@ -1,0 +1,13 @@
+block,2026-12-06T09:24:34Z,iptables -I OUTPUT -d 172.31.93.185 -p tcp --dport 5000 -j DROP (inside the kind node)
+blocked-last5,2026-12-06T09:26:34.486Z,rc=124,command terminated with exit code 124 
+blocked-last5,2026-12-06T09:28:34.563Z,rc=124,command terminated with exit code 124 
+blocked-last5,2026-12-06T09:30:34.641Z,rc=124,command terminated with exit code 124 
+blocked-last5,2026-12-06T09:32:34.726Z,rc=124,command terminated with exit code 124 
+blocked-last5,2026-12-06T09:32:35.109Z,rc=0,OK file=ballast-280.bin bytes=536870912 elapsed_s=0.294 
+blocked-first5,2026-12-06T09:34:35.187Z,rc=124,command terminated with exit code 124 
+blocked-first5,2026-12-06T09:34:36.933Z,rc=0,OK file=ballast-2.bin bytes=536870912 elapsed_s=1.662 
+blocked-first5,2026-12-06T09:36:37.012Z,rc=124,command terminated with exit code 124 
+blocked-first5,2026-12-06T09:38:37.093Z,rc=124,command terminated with exit code 124 
+blocked-first5,2026-12-06T09:40:37.172Z,rc=124,command terminated with exit code 124 
+unblock,2026-12-06T09:40:37Z
+unblocked-first1,2026-12-06T09:40:41.044Z,rc=0,OK file=ballast-1.bin bytes=536870912 elapsed_s=3.737 

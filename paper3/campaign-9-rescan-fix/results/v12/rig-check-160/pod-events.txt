@@ -1,0 +1,15 @@
+LAST SEEN   TYPE      REASON              OBJECT                              MESSAGE
+8m31s       Normal    ScalingReplicaSet   deployment/curl-runner              Scaled up replica set curl-runner-65d77865d8 from 0 to 1
+8m30s       Normal    SuccessfulCreate    replicaset/curl-runner-65d77865d8   Created pod: curl-runner-65d77865d8-7t45j
+8m30s       Warning   FailedScheduling    pod/curl-runner-65d77865d8-7t45j    0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+8m19s       Normal    Scheduled           pod/curl-runner-65d77865d8-7t45j    Successfully assigned bench/curl-runner-65d77865d8-7t45j to ocibench-control-plane
+8m19s       Normal    Pulling             pod/curl-runner-65d77865d8-7t45j    Pulling image "curlimages/curl:8.9.1"
+8m18s       Normal    Pulled              pod/curl-runner-65d77865d8-7t45j    Successfully pulled image "curlimages/curl:8.9.1" in 554ms (554ms including waiting). Image size: 9384907 bytes.
+8m18s       Normal    Started             pod/curl-runner-65d77865d8-7t45j    Container started
+8m18s       Normal    Created             pod/curl-runner-65d77865d8-7t45j    Container created
+5m48s       Normal    Scheduled           pod/v12-rig-check-160               Successfully assigned bench/v12-rig-check-160 to ocibench-control-plane
+2m44s       Normal    Pulling             pod/v12-rig-check-160               Pulling image "172.31.93.185:5000/model-ballast:estargz-140g"
+2m44s       Warning   Failed              pod/v12-rig-check-160               Failed to pull image "172.31.93.185:5000/model-ballast:estargz-140g": rpc error: code = NotFound desc = failed to pull and unpack image "172.31.93.185:5000/model-ballast:estargz-140g": failed to resolve reference "172.31.93.185:5000/model-ballast:estargz-140g": 172.31.93.185:5000/model-ballast:estargz-140g: not found
+2m44s       Warning   Failed              pod/v12-rig-check-160               Error: ErrImagePull
+47s         Warning   Failed              pod/v12-rig-check-160               Error: ImagePullBackOff
+33s         Normal    BackOff             pod/v12-rig-check-160               Back-off pulling image "172.31.93.185:5000/model-ballast:estargz-140g"

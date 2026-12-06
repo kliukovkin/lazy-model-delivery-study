@@ -1,0 +1,17 @@
+NAMESPACE   LAST SEEN   TYPE      REASON      OBJECT              MESSAGE
+bench       50m         Normal    Pulled      pod/v12-d-new-1     Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
+bench       50m         Normal    Killing     pod/v12-d-new-1     Stopping container predictor
+bench       49m         Warning   Unhealthy   pod/v12-d-new-1     Readiness probe failed: Get "http://10.244.0.19:8080/healthz": dial tcp 10.244.0.19:8080: connect: connection refused
+bench       48m         Normal    Scheduled   pod/v12-d-old-1     Successfully assigned bench/v12-d-old-1 to ocibench-control-plane
+bench       48m         Normal    Created     pod/v12-d-old-1     Container created
+bench       48m         Normal    Pulled      pod/v12-d-old-1     Container image "172.31.93.185:5000/custom-predictor:v5" already present on machine and can be accessed by the pod
+bench       48m         Normal    Started     pod/v12-d-old-1     Container started
+bench       25m         Normal    Pulled      pod/v12-d-old-1     Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
+bench       24m         Normal    Killing     pod/v12-d-old-1     Stopping container predictor
+bench       24m         Warning   Unhealthy   pod/v12-d-old-1     Readiness probe failed: Get "http://10.244.0.20:8080/healthz": dial tcp 10.244.0.20:8080: connect: connection refused
+bench       23m         Normal    Scheduled   pod/v12-d-ctl-new   Successfully assigned bench/v12-d-ctl-new to ocibench-control-plane
+bench       23m         Warning   Unhealthy   pod/v12-d-ctl-new   Readiness probe failed: Get "http://10.244.0.21:8080/healthz": dial tcp 10.244.0.21:8080: connect: connection refused
+bench       23m         Normal    Started     pod/v12-d-ctl-new   Container started
+bench       23m         Normal    Created     pod/v12-d-ctl-new   Container created
+bench       23m         Normal    Pulled      pod/v12-d-ctl-new   Container image "172.31.93.185:5000/custom-predictor:v5" already present on machine and can be accessed by the pod
+bench       24s         Normal    Pulled      pod/v12-d-ctl-new   Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod

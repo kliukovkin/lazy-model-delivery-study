@@ -1,0 +1,2 @@
+2026-12-06T03:45:43.590143+00:00 ocibench-control-plane kubelet[829]: E1206 03:45:43.590110     829 conn.go:353] "Error on socket receive" err="read tcp 172.18.0.2:10250->172.18.0.2:45204: use of closed network connection"
+2026-12-06T03:50:47.821247+00:00 ocibench-control-plane kubelet[829]: E1206 03:50:47.821193     829 conn.go:353] "Error on socket receive" err="read tcp 172.18.0.2:10250->172.18.0.2:51994: use of closed network connection"

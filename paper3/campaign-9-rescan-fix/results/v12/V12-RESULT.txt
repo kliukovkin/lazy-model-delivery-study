@@ -1,0 +1,205 @@
+TRIALS  (sources: meta.txt, binary-assert.txt, full-read.txt, phase2-read.txt, metrics-after(-phase1).txt, log-counts.txt, du-after-phase1.txt, sampler.csv, fast-du.csv, FLAG-*.txt)
+label | bin | binary_ok | root | queue | filler | p1 ok/att err | p1 s | p2 ok/att err | p2 s | dropped_p1 | dropped_end | rescans | du_min_after_low | du_end_p1 | under_longest_s (after E3b, du<low-1GB) | E3b->rescan_s | df_cache_max / P9 limit | flags
+smoke-old | OLD | True | 100 | 8192 | none | 10/10 0 | 36.9 | - | - | 0 | 0 | 0/0 | NA | 10.74 | NA | NA | 43.22 / 60.02 | -
+smoke-new | NEW | True | 160 | 8192 | none | 10/10 0 | 36.7 | - | - | 0 | 0 | 0/0 | NA | 13.97 | NA | NA | 47.43 / 93.16 | -
+A-old-1 | OLD | True | 100 | 256 | cache | 280/280 0 | 1109.2 | 80/80 0 | 289.9 | 138767 | 218585 | 2/2 | 31.53 | 32.20 | 584 | NA | 63.86 / 60.16 | -
+A-new-1 | NEW | True | 100 | 256 | cache | 280/280 0 | 1098.4 | 80/80 0 | 271.0 | 209843 | 362914 | 6/6 | 34.42 | 46.76 | 56 | 29.0 | 79.94 / 60.16 | -
+A-ctl-new | NEW | True | 100 | 256 | data | 280/280 0 | 1099.4 | 80/80 0 | 271.9 | 33030 | 157950 | 2/2 | 42.71 | 45.36 | 0 | 582.0 | 49.25 / 60.16 | -
+A-new-2 | NEW | True | 100 | 256 | cache | 280/280 0 | 1094.6 | 80/80 0 | 277.7 | 280732 | 426680 | 7/7 | 34.48 | 46.25 | 56 | 29.7 | 80.43 / 60.16 | -
+A-old-2 | OLD | True | 100 | 256 | cache | 280/280 0 | 1081.1 | 80/80 0 | 272.6 | 164024 | 252028 | 3/2 | 34.24 | 39.53 | 557 | 907.5 | 70.69 / 60.16 | -
+A-new-3 | NEW | True | 100 | 256 | cache | 280/280 0 | 1075.3 | 80/80 0 | 265.0 | 305464 | 601380 | 8/8 | 34.35 | 46.79 | 57 | 29.4 | 79.85 / 60.16 | -
+B-old-2 | OLD | True | 100 | 8192 | cache | 280/280 0 | 1082.2 | 80/80 0 | 274.0 | 214039 | 214039 | 5/5 | 34.39 | 47.20 | 57 | 49.4 | 80.09 / 60.16 | -
+B-old-3 | OLD | True | 100 | 8192 | cache | 280/280 0 | 1091.3 | 80/80 0 | 253.6 | 0 | 44640 | 1/1 | 42.20 | 47.54 | 0 | 502.1 | 79.89 / 60.16 | FLAG-E1-FORCED.txt
+D-ctl-old | OLD | True | 160 | 8192 | data | 280/280 0 | 1068.6 | 80/80 0 | 250.7 | 225623 | 265848 | 2/2 | 65.01 | 71.55 | 21 | 72.0 | 85.46 / 93.16 | -
+D-new-1 | NEW | True | 160 | 8192 | cache | 280/280 0 | 1060.1 | 80/80 0 | 257.0 | 170803 | 213070 | 4/4 | 56.10 | 74.49 | 41 | 31.4 | 127.75 / 93.16 | -
+D-old-1 | OLD | True | 160 | 8192 | cache | 280/280 0 | 1059.8 | 80/80 0 | 261.8 | 208967 | 337482 | 5/5 | 56.32 | 75.59 | 41 | 30.0 | 129.42 / 93.16 | -
+D-ctl-new | NEW | True | 160 | 8192 | data | 280/280 0 | 1055.6 | 80/80 0 | 238.5 | 236729 | 348298 | 3/3 | 67.16 | 74.97 | 0 | 85.1 | 84.85 / 93.16 | -
+D-new-2 | NEW | True | 160 | 8192 | cache | 280/280 0 | 1058.6 | 80/80 0 | 284.5 | 163832 | 307783 | 5/5 | 56.16 | 75.12 | 46 | 34.1 | 128.90 / 93.16 | -
+G1 | NEW | True | 100 | 256 | data | 280/280 0 | 3609.8 | 80/80 0 | 986.1 | 74755 | 183493 | 2/2 | 40.85 | 45.12 | 19 | 2161.5 | 49.38 / 60.16 | FLAG-E1-FORCED.txt
+rig-check-100 | OLD | True | 100 | 256 | none | NA | NA | - | - | 0 | 0 | 0/0 | NA | 0.00 | NA | NA | 0.00 / 60.02 | -
+rig-check-160 | NEW | True | 160 | 8192 | none | NA | NA | - | - | 0 | 0 | 0/0 | NA | 0.00 | NA | NA | 0.00 / 93.02 | -
+
+EGRESS PER PHASE  (registry-access.log.gz by time window; NIC from nic.csv; windows: p1 = trial start .. p1 end + 10 s, gap, p2 = p2 begin .. p2 end + 10 s, after)
+label | log p1 GB | log gap GB | log p2 GB | log after GB | nic p1 GB | nic p2 GB | total log GB | total NIC GB | evicted GB
+smoke-old | 7.345 | 0.000 | 0.000 | 27.446 | 7.686 | NA | 34.808 | 36.413 | 0.00
+smoke-new | 10.121 | 0.000 | 0.000 | 25.990 | 10.591 | NA | 36.252 | 37.797 | 0.00
+A-old-1 | 155.442 | 7.466 | 43.242 | 25.223 | 162.701 | 45.266 | 231.478 | 242.156 | 399.89
+A-new-1 | 154.709 | 7.440 | 44.498 | 24.511 | 161.914 | 46.557 | 231.570 | 241.926 | 391.03
+A-ctl-new | 155.034 | 8.906 | 43.472 | 21.540 | 162.258 | 45.503 | 229.713 | 239.622 | 392.00
+A-new-2 | 155.544 | 8.249 | 44.339 | 23.399 | 162.743 | 46.432 | 232.639 | 242.327 | 392.63
+A-old-2 | 155.421 | 7.262 | 44.781 | 23.031 | 162.623 | 46.923 | 231.924 | 241.235 | 394.37
+A-new-3 | 155.512 | 8.676 | 43.107 | 20.585 | 162.753 | 45.123 | 229.289 | 238.503 | 387.40
+B-old-2 | 155.290 | 7.469 | 44.713 | 22.866 | 162.516 | 46.775 | 232.089 | 241.072 | 386.81
+B-old-3 | 154.975 | 7.985 | 41.438 | 22.200 | 162.219 | 43.406 | 228.930 | 237.164 | 380.48
+D-ctl-old | 155.442 | 8.467 | 41.292 | 25.428 | 162.693 | 43.204 | 233.299 | 241.378 | 360.13
+D-new-1 | 155.401 | 8.381 | 41.826 | 23.901 | 162.643 | 43.785 | 232.168 | 240.207 | 357.70
+D-old-1 | 154.636 | 8.183 | 28.138 | 24.712 | 161.852 | 29.444 | 219.181 | 225.726 | 338.24
+D-ctl-new | 156.045 | 8.448 | 38.611 | 23.279 | 163.313 | 40.401 | 230.007 | 236.932 | 348.73
+D-new-2 | 155.481 | 8.162 | 27.203 | 25.775 | 162.736 | 28.488 | 219.617 | 226.723 | 346.26
+G1 | 185.662 | 2.082 | 50.773 | 35.420 | 194.340 | 53.125 | 278.353 | 286.734 | 397.60
+rig-check-100 | NA | NA | NA | NA | NA | NA | NA | NA | 0.00
+rig-check-160 | NA | NA | NA | NA | NA | NA | NA | NA | 0.00
+
+RECONCILIATIONS AND RESCANS  (source: fuse-manager.log)
+smoke-old: +-10s nc=5.02 it=0.00 pu=5.02
+   rescan starts (trigger fs / index, dropped): none
+smoke-new: +-10s nc=8.16 it=0.00 pu=8.16
+   rescan starts (trigger fs / index, dropped): none
+A-old-1: +-11s nc=5.16 it=0.00 pu=5.16; +335s nc=19.98 it=42.46 pu=62.44; +497s nc=20.39 it=48.62 pu=69.02
+   rescan starts (trigger fs / index, dropped): +332s fs=56.68 idx=41.41 dropped=6632; +494s fs=48.25 idx=40.42 dropped=89276
+A-new-1: +-12s nc=5.16 it=0.00 pu=5.16; +247s nc=9.96 it=42.93 pu=52.89; +340s nc=20.97 it=47.06 pu=68.03; +518s nc=28.31 it=46.93 pu=75.25; +557s nc=36.67 it=35.02 pu=71.69; +1133s nc=36.39 it=47.48 pu=83.87; +1419s nc=36.62 it=47.29 pu=83.91
+   rescan starts (trigger fs / index, dropped): +245s fs=47.08 idx=42.05 dropped=4214; +337s fs=57.02 idx=44.37 dropped=29210; +515s fs=53.55 idx=40.81 dropped=94922; +554s fs=42.54 idx=26.60 dropped=180526; +1130s fs=45.89 idx=40.78 dropped=246931; +1416s fs=45.33 idx=40.18 dropped=316934
+A-ctl-new: +-11s nc=5.16 it=0.00 pu=5.16; +1108s nc=7.57 it=47.09 pu=54.66; +1418s nc=7.55 it=46.44 pu=53.99
+   rescan starts (trigger fs / index, dropped): +1105s fs=47.19 idx=42.17 dropped=33224; +1415s fs=44.23 idx=39.16 dropped=115022
+A-new-2: +-11s nc=5.16 it=0.00 pu=5.16; +229s nc=10.05 it=42.96 pu=53.01; +305s nc=10.82 it=42.76 pu=53.58; +339s nc=21.24 it=39.16 pu=60.40; +516s nc=28.38 it=46.97 pu=75.35; +556s nc=36.46 it=35.26 pu=71.72; +1117s nc=36.90 it=48.57 pu=85.47; +1423s nc=36.64 it=45.51 pu=82.14
+   rescan starts (trigger fs / index, dropped): +227s fs=47.22 idx=42.16 dropped=4071; +302s fs=42.55 idx=35.20 dropped=78807; +335s fs=48.52 idx=38.22 dropped=89326; +513s fs=53.44 idx=41.64 dropped=146088; +553s fs=42.54 idx=26.58 dropped=231265; +1113s fs=46.00 idx=40.95 dropped=295716; +1420s fs=43.01 idx=38.01 dropped=387198
+A-old-2: +-12s nc=5.16 it=0.00 pu=5.16; +335s nc=19.95 it=42.67 pu=62.62; +515s nc=27.98 it=46.77 pu=74.75; +1433s nc=36.32 it=41.67 pu=77.99
+   rescan starts (trigger fs / index, dropped): +333s fs=56.80 idx=41.44 dropped=7788; +513s fs=54.13 idx=41.26 dropped=62997; +1430s fs=47.63 idx=22.93 dropped=243370
+A-new-3: +-11s nc=5.16 it=0.00 pu=5.16; +212s nc=10.05 it=42.76 pu=52.81; +291s nc=10.88 it=42.64 pu=53.52; +339s nc=21.25 it=45.32 pu=66.57; +516s nc=28.24 it=46.96 pu=75.20; +556s nc=36.72 it=34.87 pu=71.59; +1084s nc=36.70 it=48.23 pu=84.93; +1252s nc=36.32 it=47.69 pu=84.01; +1298s nc=36.89 it=43.00 pu=79.88
+   rescan starts (trigger fs / index, dropped): +210s fs=47.03 idx=42.03 dropped=3985; +288s fs=42.54 idx=30.53 dropped=126782; +335s fs=54.60 idx=44.06 dropped=136570; +514s fs=53.26 idx=45.23 dropped=156735; +553s fs=42.56 idx=26.59 dropped=242323; +1082s fs=45.97 idx=40.90 dropped=307600; +1249s fs=46.48 idx=41.07 dropped=392657; +1295s fs=42.55 idx=29.49 dropped=532791
+B-old-2: +-10s nc=5.16 it=0.00 pu=5.16; +171s nc=10.10 it=46.00 pu=56.10; +263s nc=10.90 it=47.78 pu=58.67; +354s nc=20.92 it=48.46 pu=69.38; +531s nc=28.26 it=48.04 pu=76.30; +591s nc=36.71 it=40.14 pu=76.85
+   rescan starts (trigger fs / index, dropped): +168s fs=50.25 idx=45.01 dropped=3337; +259s fs=47.55 idx=35.54 dropped=119530; +350s fs=57.42 idx=46.12 dropped=135712; +528s fs=54.68 idx=46.56 dropped=145325; +588s fs=47.71 idx=35.71 dropped=181794
+B-old-3: +-10s nc=5.16 it=0.00 pu=5.16; +1278s nc=36.06 it=48.76 pu=84.82
+   rescan starts (trigger fs / index, dropped): +1276s fs=78.96 idx=47.31 dropped=1688
+D-ctl-old: +-11s nc=8.16 it=0.00 pu=8.16; +323s nc=11.40 it=80.76 pu=92.16; +757s nc=11.57 it=82.19 pu=93.76
+   rescan starts (trigger fs / index, dropped): +319s fs=82.83 idx=74.01 dropped=52875; +742s fs=77.85 idx=69.47 dropped=142254
+D-new-1: +-11s nc=8.16 it=0.00 pu=8.16; +411s nc=16.57 it=81.24 pu=97.81; +585s nc=33.41 it=75.46 pu=108.88; +765s nc=45.42 it=77.57 pu=122.99; +808s nc=57.84 it=65.54 pu=123.38
+   rescan starts (trigger fs / index, dropped): +401s fs=86.95 idx=75.53 dropped=28296; +579s fs=90.74 idx=73.98 dropped=54677; +759s fs=88.02 idx=71.89 dropped=103309; +802s fs=76.22 idx=63.31 dropped=114692
+D-old-1: +-11s nc=8.16 it=0.00 pu=8.16; +446s nc=16.85 it=83.17 pu=100.02; +613s nc=33.67 it=74.22 pu=107.89; +793s nc=45.50 it=77.79 pu=123.28; +835s nc=57.79 it=65.66 pu=123.45; +1195s nc=56.78 it=78.99 pu=135.77
+   rescan starts (trigger fs / index, dropped): +430s fs=87.12 idx=75.69 dropped=28229; +608s fs=89.46 idx=72.59 dropped=75314; +787s fs=87.99 idx=70.37 dropped=142544; +829s fs=76.12 idx=63.56 dropped=152089; +1191s fs=76.69 idx=67.79 dropped=263521
+D-ctl-new: +-11s nc=8.16 it=0.00 pu=8.16; +345s nc=11.45 it=81.87 pu=93.32; +775s nc=11.61 it=79.69 pu=91.30; +1274s nc=11.43 it=76.26 pu=87.68
+   rescan starts (trigger fs / index, dropped): +339s fs=83.61 idx=74.14 dropped=59174; +771s fs=78.75 idx=69.03 dropped=166478; +1270s fs=74.85 idx=66.77 dropped=256739
+D-new-2: +-11s nc=8.16 it=0.00 pu=8.16; +347s nc=16.64 it=83.12 pu=99.77; +514s nc=33.59 it=73.98 pu=107.56; +694s nc=45.46 it=77.50 pu=122.96; +740s nc=58.18 it=65.12 pu=123.30; +1132s nc=56.67 it=78.03 pu=134.71
+   rescan starts (trigger fs / index, dropped): +332s fs=87.23 idx=75.74 dropped=28922; +509s fs=89.43 idx=72.76 dropped=72213; +688s fs=87.87 idx=73.18 dropped=108030; +734s fs=76.17 idx=63.20 dropped=119183; +1128s fs=75.14 idx=64.91 dropped=253002
+G1: +-12s nc=5.16 it=0.00 pu=5.16; +2957s nc=7.03 it=47.19 pu=54.21; +4653s nc=7.48 it=46.19 pu=53.67
+   rescan starts (trigger fs / index, dropped): +2936s fs=47.13 idx=42.12 dropped=41279; +4651s fs=44.47 idx=39.31 dropped=122800
+rig-check-100: +-308s nc=5.02 it=0.00 pu=5.02
+   rescan starts (trigger fs / index, dropped): none
+rig-check-160: +-314s nc=8.02 it=0.00 pu=8.02
+   rescan starts (trigger fs / index, dropped): none
+
+EVENTS  (sources: events.csv, fast-metrics.csv, fast-du.csv, sampler.csv, fuse-manager.log)
+trial | event | at_s | written | forced | lossy(by) | s_since_recon | p-du_before | p-du_after | p_rise_max30 | rescan_after_s | rescan_dur_s | nc_before | nc_after | nc_delta | du_min(at_s,src) | du_max | over_evict | back_at_low_s | evicted_120s
+smoke-old | E1 | NOT ISSUED: read finished before E1
+smoke-new | E1 | NOT ISSUED: read finished before E1
+A-old-1 | E1 | 153 | 1 | 0 | yes(505) | 163 | 1.95 | 2.83 | 0.07 | 179.6 | 2.2 | 5.16 | 19.98 | 14.82 | 42.51(6,fast-du.csv) | 44.65 | 0.00 | 0 | 34.50
+A-old-1 | E2 | 332 | 1 | 0 | yes(6328) | 343 | 4.50 | 4.71 | 10.07 | 0.2 | 2.2 | 5.16 | 19.98 | 14.82 | 42.04(65,fast-du.csv) | 47.07 | 0.46 | 82 | 28.54
+A-old-1 | E3a | 513 | 1 | 0 | yes(7969) | 16 | 1.15 | 12.24 | 3.54 | NA | NA | 20.39 | NA | NA | 31.53(15,sampler.csv) | 34.54 | 10.97 | NA | 44.81
+A-old-1 | E3b | 524 | 1 | 0 | yes(31989) | 27 | 12.25 | 17.52 | 3.27 | NA | NA | 20.39 | NA | NA | 31.53(4,sampler.csv) | 32.47 | 10.97 | NA | 48.11
+A-new-1 | E1 | 155 | 1 | 0 | yes(676) | 167 | -0.15 | 7.29 | 2.59 | 90.0 | 2.1 | 5.16 | 9.96 | 4.80 | 42.45(108,fast-du.csv) | 46.92 | 0.05 | 111 | 32.18
+A-new-1 | E2 | 336 | 1 | 0 | yes(24596) | 89 | 1.76 | 10.44 | 10.92 | 0.4 | 3.6 | 9.96 | 20.97 | 11.01 | 42.23(24,fast-du.csv) | 47.47 | 0.27 | 28 | 29.42
+A-new-1 | E3a | 515 | 1 | 0 | yes(65712) | 175 | 0.69 | 7.04 | 6.17 | 0.2 | 2.6 | 20.97 | 28.31 | 7.34 | 34.42(38,fast-du.csv) | 47.33 | 8.08 | 71 | 32.33
+A-new-1 | E3b | 526 | 1 | 0 | yes(7292) | 7 | 0.92 | 9.64 | 0.00 | 29.0 | 2.9 | 28.31 | 36.67 | 8.36 | 34.42(28,fast-du.csv) | 47.41 | 8.08 | 61 | 29.04
+A-ctl-new | E1 | 153 | 1 | 0 | yes(1522) | 164 | 1.40 | 1.76 | 0.28 | 952.4 | 2.7 | 5.16 | 7.57 | 2.41 | 45.35(51,fast-du.csv) | 45.80 | 0.00 | 0 | 32.67
+A-ctl-new | E2 | 333 | 1 | 0 | yes(7203) | 344 | 1.86 | 1.71 | 0.06 | 772.1 | 2.7 | 5.16 | 7.57 | 2.41 | 45.44(6,fast-du.csv) | 45.78 | 0.00 | 0 | 31.60
+A-ctl-new | E3a | 514 | 1 | 0 | yes(13280) | 525 | 1.60 | 1.77 | 0.24 | 591.7 | 2.7 | 5.16 | 7.57 | 2.41 | 45.37(9,sampler.csv) | 45.74 | 0.00 | 0 | 31.18
+A-ctl-new | E3b | 523 | 1 | 0 | yes(13650) | 534 | 1.43 | 1.75 | 0.35 | 582.0 | 2.7 | 5.16 | 7.57 | 2.41 | 45.28(113,fast-du.csv) | 45.74 | 0.00 | 0 | 30.75
+A-new-2 | E1 | 153 | 1 | 0 | yes(848) | 164 | 1.54 | 1.54 | 0.56 | 73.7 | 2.1 | 5.16 | 10.05 | 4.89 | 42.40(91,fast-du.csv) | 46.84 | 0.10 | 93 | 32.85
+A-new-2 | E2 | 334 | 1 | 0 | yes(9683) | 28 | 1.07 | 11.30 | 4.31 | 1.7 | 3.7 | 10.82 | 21.24 | 10.42 | 38.84(4,fast-du.csv) | 48.80 | 3.66 | 18 | 29.35
+A-new-2 | E3a | 513 | 1 | 0 | yes(56762) | 174 | 0.35 | 6.93 | 6.35 | 0.1 | 2.6 | 21.24 | 28.38 | 7.15 | 34.48(39,fast-du.csv) | 47.19 | 8.02 | 72 | 31.53
+A-new-2 | E3b | 523 | 1 | 0 | yes(6761) | 8 | 1.31 | 9.52 | 0.00 | 29.7 | 3.0 | 28.38 | 36.46 | 8.07 | 34.48(29,fast-du.csv) | 47.19 | 8.02 | 61 | 27.63
+A-old-2 | E1 | 153 | 1 | 0 | yes(664) | 165 | 1.27 | 4.21 | 0.45 | 179.7 | 2.4 | 5.16 | 19.95 | 14.80 | 42.38(108,fast-du.csv) | 43.20 | 0.12 | 110 | 34.88
+A-old-2 | E2 | 332 | 1 | 0 | yes(7396) | 344 | 4.74 | 14.24 | 9.43 | 0.4 | 2.4 | 5.16 | 19.95 | 14.80 | 42.03(74,fast-du.csv) | 47.08 | 0.47 | 81 | 29.35
+A-old-2 | E3a | 513 | 1 | 0 | yes(55209) | 178 | 0.51 | 8.05 | 7.17 | 0.2 | 2.4 | 19.95 | 27.98 | 8.03 | 34.24(35,fast-du.csv) | 46.58 | 8.26 | NA | 39.04
+A-old-2 | E3b | 523 | 1 | 0 | yes(6619) | 7 | 1.15 | 9.73 | 0.55 | 907.5 | 2.8 | 27.98 | 36.32 | 8.34 | 34.24(25,fast-du.csv) | 39.47 | 8.26 | NA | 35.44
+A-new-3 | E1 | 153 | 1 | 0 | yes(1543) | 164 | 1.66 | 4.50 | 0.08 | 56.9 | 2.2 | 5.16 | 10.05 | 4.89 | 42.31(117,fast-du.csv) | 49.11 | 0.19 | 141 | 25.82
+A-new-3 | E2 | 335 | 1 | 0 | yes(9351) | 44 | 1.13 | 9.39 | 10.28 | 0.4 | 4.0 | 10.88 | 21.25 | 10.37 | 42.41(13,fast-du.csv) | 47.38 | 0.09 | 17 | 29.34
+A-new-3 | E3a | 513 | 1 | 0 | yes(20165) | 174 | 0.44 | 7.17 | 6.49 | 0.2 | 2.6 | 21.25 | 28.24 | 6.99 | 34.35(40,fast-du.csv) | 47.17 | 8.15 | 70 | 31.53
+A-new-3 | E3b | 524 | 1 | 0 | yes(7003) | 8 | 1.11 | 9.69 | 0.27 | 29.4 | 2.9 | 28.24 | 36.72 | 8.48 | 34.35(30,fast-du.csv) | 47.28 | 8.15 | 60 | 28.26
+B-old-2 | E1 | 168 | 1 | 0 | yes(3337) | 178 | 1.79 | 4.48 | 0.48 | 0.6 | 2.4 | 5.16 | 10.10 | 4.94 | 42.03(68,fast-du.csv) | 48.08 | 0.47 | 75 | 32.52
+B-old-2 | E2 | 350 | 1 | 0 | yes(16182) | 87 | -0.16 | 9.84 | 10.23 | 0.1 | 4.0 | 10.90 | 20.92 | 10.03 | 42.31(28,sampler.csv) | 47.81 | 0.19 | 29 | 31.97
+B-old-2 | E3a | 528 | 1 | 0 | yes(9613) | 174 | -0.14 | 7.00 | 7.22 | 0.6 | 2.6 | 20.92 | 28.26 | 7.33 | 34.39(25,fast-du.csv) | 48.02 | 8.11 | 73 | 32.89
+B-old-2 | E3b | 538 | 1 | 0 | yes(1693) | 7 | 0.74 | 12.65 | 0.00 | 49.4 | 3.2 | 28.26 | 36.71 | 8.46 | 34.39(15,fast-du.csv) | 48.02 | 8.11 | 63 | 32.31
+B-old-3 | E1 | 404 | 1 | 1 | no(0) | 414 | -0.17 | 0.04 | 0.16 | 872.4 | 2.2 | 5.16 | 36.06 | 30.90 | 47.14(50,fast-du.csv) | 47.75 | 0.00 | 0 | 32.31
+B-old-3 | E2 | 584 | 1 | 1 | no(0) | 595 | 0.11 | -0.27 | 0.05 | 691.8 | 2.2 | 5.16 | 36.06 | 30.90 | 47.13(59,fast-du.csv) | 47.75 | 0.00 | 0 | 31.54
+B-old-3 | E3a | 764 | 1 | 1 | no(0) | 774 | 0.12 | -0.34 | 0.02 | 512.2 | 2.2 | 5.16 | 36.06 | 30.90 | 47.14(83,sampler.csv) | 47.79 | 0.00 | 0 | 33.55
+B-old-3 | E3b | 774 | 1 | 1 | no(0) | 784 | -0.34 | -0.24 | 0.17 | 502.1 | 2.2 | 5.16 | 36.06 | 30.90 | 47.14(73,sampler.csv) | 47.79 | 0.00 | 0 | 32.79
+D-ctl-old | E1 | 299 | 1 | 0 | yes(14803) | 311 | -0.87 | -3.09 | 7.34 | 19.3 | 4.1 | 8.16 | 11.40 | 3.24 | 67.84(27,fast-du.csv) | 80.66 | 0.16 | 32 | 33.64
+D-ctl-old | E2 | 481 | 1 | 0 | yes(34093) | 158 | 0.17 | 0.59 | 0.15 | 260.4 | 15.6 | 11.40 | 11.57 | 0.17 | 75.52(12,fast-du.csv) | 78.30 | 0.00 | 0 | 31.33
+D-ctl-old | E3a | 659 | 1 | 0 | yes(63701) | 337 | 1.03 | 0.94 | 0.12 | 82.1 | 15.6 | 11.40 | 11.57 | 0.17 | 65.01(103,fast-du.csv) | 82.34 | 2.99 | 116 | 37.81
+D-ctl-old | E3b | 670 | 1 | 0 | yes(63701) | 347 | 0.45 | 0.98 | 0.31 | 72.0 | 15.6 | 11.40 | 11.57 | 0.17 | 65.01(93,fast-du.csv) | 82.34 | 2.99 | 106 | 35.02
+D-new-1 | E1 | 397 | 1 | 0 | yes(11561) | 408 | -1.45 | -2.63 | 12.96 | 4.3 | 9.2 | 8.16 | 16.57 | 8.41 | 66.49(18,fast-du.csv) | 81.30 | 1.51 | 26 | 40.79
+D-new-1 | E2 | 578 | 1 | 0 | yes(26381) | 168 | 1.28 | 0.82 | 15.88 | 0.8 | 5.8 | 16.57 | 33.41 | 16.85 | 68.30(39,fast-du.csv) | 75.89 | 0.00 | 0 | 31.03
+D-new-1 | E3a | 759 | 1 | 0 | yes(48632) | 174 | -0.38 | 10.90 | 12.70 | 0.2 | 5.7 | 33.41 | 45.42 | 12.01 | 56.10(17,fast-du.csv) | 77.39 | 11.90 | 61 | 35.78
+D-new-1 | E3b | 771 | 1 | 0 | yes(8251) | 6 | -8.72 | 13.06 | 7.22 | 31.4 | 5.9 | 45.42 | 57.84 | 12.41 | 56.10(5,fast-du.csv) | 75.87 | 11.90 | 49 | 28.84
+D-old-1 | E1 | 426 | 1 | 0 | yes(11083) | 437 | -1.29 | -2.51 | 14.88 | 4.0 | 15.7 | 8.16 | 16.85 | 8.69 | 65.89(53,fast-du.csv) | 82.60 | 2.11 | 62 | 42.94
+D-old-1 | E2 | 608 | 1 | 0 | yes(47085) | 162 | 2.49 | 15.56 | 14.66 | 0.1 | 5.6 | 16.85 | 33.67 | 16.83 | 67.97(14,sampler.csv) | 76.61 | 0.03 | 16 | 29.13
+D-old-1 | E3a | 787 | 1 | 0 | yes(67230) | 174 | -0.46 | 10.84 | 13.01 | 0.0 | 5.9 | 33.67 | 45.50 | 11.82 | 56.32(16,fast-du.csv) | 78.04 | 11.68 | 57 | 36.48
+D-old-1 | E3b | 799 | 1 | 0 | yes(9545) | 6 | -8.79 | 12.74 | 7.26 | 30.0 | 6.2 | 45.50 | 57.79 | 12.29 | 56.32(4,fast-du.csv) | 76.22 | 11.68 | 45 | 29.22
+D-ctl-new | E1 | 316 | 1 | 0 | yes(8196) | 327 | -1.39 | -2.36 | 8.77 | 23.0 | 5.4 | 8.16 | 11.45 | 3.29 | 67.16(61,fast-du.csv) | 81.13 | 0.84 | 66 | 43.34
+D-ctl-new | E2 | 498 | 1 | 0 | yes(14967) | 153 | 1.12 | 0.74 | -0.12 | 273.0 | 3.9 | 11.45 | 11.61 | 0.16 | 75.02(101,fast-du.csv) | 79.19 | 0.00 | 0 | 31.74
+D-ctl-new | E3a | 675 | 1 | 0 | yes(50208) | 330 | 1.17 | 1.40 | 0.18 | 95.9 | 3.9 | 11.45 | 11.61 | 0.16 | 67.95(104,fast-du.csv) | 79.83 | 0.05 | 108 | 35.18
+D-ctl-new | E3b | 686 | 1 | 0 | yes(50208) | 341 | 0.97 | 0.89 | 0.31 | 85.1 | 3.9 | 11.45 | 11.61 | 0.16 | 67.95(93,fast-du.csv) | 79.83 | 0.05 | 98 | 40.00
+D-new-2 | E1 | 327 | 1 | 0 | yes(10707) | 338 | -0.76 | -2.94 | 15.01 | 5.2 | 15.2 | 8.16 | 16.64 | 8.48 | 65.28(23,fast-du.csv) | 82.88 | 2.72 | 37 | 42.61
+D-new-2 | E2 | 508 | 1 | 0 | yes(43291) | 161 | 2.43 | 2.05 | 14.65 | 0.9 | 5.3 | 16.64 | 33.59 | 16.94 | 68.21(21,fast-du.csv) | 76.37 | 0.00 | 0 | 30.14
+D-new-2 | E3a | 688 | 1 | 0 | yes(35817) | 173 | -0.62 | 10.67 | 12.77 | 0.2 | 5.6 | 33.59 | 45.46 | 11.88 | 56.16(16,fast-du.csv) | 77.20 | 11.84 | 62 | 33.92
+D-new-2 | E3b | 700 | 1 | 0 | yes(7027) | 6 | -8.08 | 12.96 | 5.31 | 34.1 | 6.1 | 45.46 | 58.18 | 12.72 | 56.16(4,fast-du.csv) | 76.56 | 11.84 | 50 | 26.47
+G1 | E1 | 403 | 1 | 1 | no(0) | 416 | 0.26 | 0.08 | 2.32 | 2532.4 | 21.0 | 5.16 | 7.03 | 1.87 | 37.87(1,fast-du.csv) | 47.39 | 4.63 | 58 | 1.31
+G1 | E2 | 584 | 1 | 1 | yes(2155) | 596 | 1.84 | 1.60 | 0.11 | 2352.1 | 21.0 | 5.16 | 7.03 | 1.87 | 45.45(63,fast-du.csv) | 45.79 | 0.00 | 0 | 9.71
+G1 | E3a | 764 | 1 | 1 | yes(4791) | 777 | 1.80 | 1.56 | 0.04 | 2171.4 | 21.0 | 5.16 | 7.03 | 1.87 | 45.42(31,fast-du.csv) | 45.78 | 0.00 | 0 | 9.71
+G1 | E3b | 774 | 1 | 1 | yes(4931) | 786 | 1.73 | 1.72 | 0.08 | 2161.5 | 21.0 | 5.16 | 7.03 | 1.87 | 45.42(21,fast-du.csv) | 45.75 | 0.00 | 0 | 9.73
+rig-check-100 | E1 | NOT ISSUED: read finished before E1
+rig-check-160 | E1 | NOT ISSUED: read finished before E1
+
+UNDER-OCCUPANCY SPANS after E3b (du < low - 1 GB; start s after read start, length s)  (sampler.csv + fast-du.csv)
+A-old-1: E3b at +524s, 27 s after last reconciliation; du min in 120 s 31.53 GB; back at low NA s; spans: +526 for 584
+A-new-1: E3b at +526s, 7 s after last reconciliation; du min in 120 s 34.42 GB; back at low 61 s; spans: +527 for 56
+A-ctl-new: E3b at +523s, 534 s after last reconciliation; du min in 120 s 45.28 GB; back at low 0 s; spans: none
+A-new-2: E3b at +523s, 8 s after last reconciliation; du min in 120 s 34.48 GB; back at low 61 s; spans: +525 for 56
+A-old-2: E3b at +523s, 7 s after last reconciliation; du min in 120 s 34.24 GB; back at low NA s; spans: +524 for 557
+A-new-3: E3b at +524s, 8 s after last reconciliation; du min in 120 s 34.35 GB; back at low 60 s; spans: +526 for 57
+B-old-2: E3b at +538s, 7 s after last reconciliation; du min in 120 s 34.39 GB; back at low 63 s; spans: +541 for 57
+B-old-3: E3b at +774s, 784 s after last reconciliation; du min in 120 s 47.14 GB; back at low 0 s; spans: none
+D-ctl-old: E3b at +670s, 347 s after last reconciliation; du min in 120 s 65.01 GB; back at low 106 s; spans: +763 for 9; +822 for 21
+D-new-1: E3b at +771s, 6 s after last reconciliation; du min in 120 s 56.10 GB; back at low 49 s; spans: +775 for 41
+D-old-1: E3b at +799s, 6 s after last reconciliation; du min in 120 s 56.32 GB; back at low 45 s; spans: +803 for 41
+D-ctl-new: E3b at +686s, 341 s after last reconciliation; du min in 120 s 67.95 GB; back at low 98 s; spans: none
+D-new-2: E3b at +700s, 6 s after last reconciliation; du min in 120 s 56.16 GB; back at low 50 s; spans: +704 for 46
+G1: E3b at +774s, 786 s after last reconciliation; du min in 120 s 45.42 GB; back at low 0 s; spans: +2966 for 18; +3020 for 18; +3075 for 19
+
+WRITER PUBLISH GAPS > 10 s  (fast-metrics.csv: pressure, index bytes and eviction count all unchanged; G1 columns from g1-strace-slow.txt, g1-iostat.txt)
+A-old-1 | +387s | 22 s | dropped +61336 | step E2
+A-new-1 | +525s | 29 s | dropped +76670 | step E3a
+A-new-2 | +280s | 22 s | dropped +62879 | step E1
+A-new-2 | +523s | 29 s | dropped +74430 | step E3a
+A-old-2 | +523s | 29 s | dropped +78034 | step E3b
+A-new-3 | +255s | 31 s | dropped +85935 | step E1
+A-new-3 | +524s | 29 s | dropped +77852 | step E3b
+A-new-3 | +1256s | 37 s | dropped +123347 | step phase2
+B-old-2 | +195s | 44 s | dropped +111224 | step E1
+B-old-2 | +538s | 15 s | dropped +32124 | step E3a
+B-old-3 | +1327s | 11 s | dropped +28080 | step phase2
+D-ctl-old | +290s | 11 s | dropped +20576 | step read
+D-ctl-old | +308s | 11 s | dropped +27638 | step E1
+D-ctl-old | +520s | 13 s | dropped +29261 | step E2
+D-ctl-old | +728s | 13 s | dropped +23427 | step E3b
+D-ctl-old | +937s | 15 s | dropped +35841 | step after-events
+D-new-1 | +389s | 11 s | dropped +23716 | step read
+D-old-1 | +431s | 11 s | dropped +31963 | step E1
+D-old-1 | +739s | 15 s | dropped +36994 | step E2
+D-old-1 | +1004s | 15 s | dropped +43590 | step after-events
+D-old-1 | +1170s | 11 s | dropped +31898 | step phase2
+D-ctl-new | +308s | 13 s | dropped +25655 | step read
+D-ctl-new | +328s | 11 s | dropped +29032 | step E1
+D-ctl-new | +536s | 15 s | dropped +34380 | step E2
+D-ctl-new | +742s | 15 s | dropped +33503 | step E3b
+D-ctl-new | +951s | 13 s | dropped +33517 | step after-events
+D-new-2 | +319s | 13 s | dropped +28922 | step read
+D-new-2 | +903s | 11 s | dropped +28461 | step after-events
+D-new-2 | +1309s | 11 s | dropped +28810 | step phase2
+
+OUTAGE CHECK  (G1/outage.txt)
+   block,2026-12-06T09:24:34Z,iptables -I OUTPUT -d 172.31.93.185 -p tcp --dport 5000 -j DROP (inside the kind node)
+   blocked-last5,2026-12-06T09:26:34.486Z,rc=124,command terminated with exit code 124
+   blocked-last5,2026-12-06T09:28:34.563Z,rc=124,command terminated with exit code 124
+   blocked-last5,2026-12-06T09:30:34.641Z,rc=124,command terminated with exit code 124
+   blocked-last5,2026-12-06T09:32:34.726Z,rc=124,command terminated with exit code 124
+   blocked-last5,2026-12-06T09:32:35.109Z,rc=0,OK file=ballast-280.bin bytes=536870912 elapsed_s=0.294
+   blocked-first5,2026-12-06T09:34:35.187Z,rc=124,command terminated with exit code 124
+   blocked-first5,2026-12-06T09:34:36.933Z,rc=0,OK file=ballast-2.bin bytes=536870912 elapsed_s=1.662
+   blocked-first5,2026-12-06T09:36:37.012Z,rc=124,command terminated with exit code 124
+   blocked-first5,2026-12-06T09:38:37.093Z,rc=124,command terminated with exit code 124
+   blocked-first5,2026-12-06T09:40:37.172Z,rc=124,command terminated with exit code 124
+   unblock,2026-12-06T09:40:37Z
+   unblocked-first1,2026-12-06T09:40:41.044Z,rc=0,OK file=ballast-1.bin bytes=536870912 elapsed_s=3.737
+G1: strace calls >= 0.1 s: 0; slowest: []

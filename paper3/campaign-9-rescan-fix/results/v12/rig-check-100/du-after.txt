@@ -1,0 +1,8 @@
+# httpcache fscache stargzroot snapshotter total
+0 0 32768 801296 850961
+--- filler ---
+--- cache partition top level ---
+16384	/cache-root/lost+found
+28672	/cache-root/stargz
+856064	/cache-root/snapshotter
+929792	/cache-root

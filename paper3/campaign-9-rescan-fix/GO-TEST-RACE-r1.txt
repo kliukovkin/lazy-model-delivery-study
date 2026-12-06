@@ -1,0 +1,12 @@
+=== c2-eviction-r1 @ db9d28127361a72259a49d208f4f77d1fe29563f: go test -race ./cache/accounting/ (go1.27.4 darwin/arm64, workstation, 2026-12-06T00:57Z) ===
+go: downloading github.com/containerd/log v0.1.0
+go: downloading golang.org/x/sys v0.46.0
+go: downloading go.etcd.io/bbolt v1.4.3
+go: downloading github.com/sirupsen/logrus v1.9.4
+ok  	github.com/containerd/stargz-snapshotter/cache/accounting	46.252s
+
+=== 6e87e34e with the r1 commit's pressure_test.go: go test -race -run TestReconcileIsReachableAfterEvictionAbsorbsAStaleBaseline ./cache/accounting/ ===
+--- FAIL: TestReconcileIsReachableAfterEvictionAbsorbsAStaleBaseline (0.17s)
+    pressure_test.go:333: filesystem reading 966367641 sits between the watermarks (912680550, 1020054732) and exceeds the index total 4194304 by more than the band 107374182, but no rescan is considered: a charge that eviction absorbed would never be corrected
+FAIL
+FAIL	github.com/containerd/stargz-snapshotter/cache/accounting	3.351s

@@ -1,0 +1,2 @@
+NAME                READY   STATUS             RESTARTS   AGE     IP           NODE                     NOMINATED NODE   READINESS GATES
+v12-rig-check-160   0/1     ImagePullBackOff   0          5m48s   10.244.0.6   ocibench-control-plane   <none>           <none>

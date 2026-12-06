@@ -1,0 +1,3 @@
+{"level":"info","msg":"serving the fuse manager's metrics on \"/run/containerd-stargz-grpc/fuse-manager-metrics.sock\"","time":"2026-12-06T01:12:57.209365689Z"}
+{"duration":133060,"files":0,"level":"info","msg":"cache accounting: rebuilt index by scanning the cache tree","time":"2026-12-06T01:12:57.214126198Z"}
+{"index_total":0,"level":"debug","msg":"cache accounting: reconciled against the filesystem","non_cache":5017686016,"partition_used":5017686016,"time":"2026-12-06T01:12:57.214244133Z"}

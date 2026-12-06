@@ -1,0 +1,2 @@
+collected_utc=2026-12-06T01:12:40Z
+experiment=v12/rig-check-160

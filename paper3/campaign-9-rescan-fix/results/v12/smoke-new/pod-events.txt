@@ -1,0 +1,17 @@
+LAST SEEN   TYPE      REASON      OBJECT              MESSAGE
+4m10s       Normal    Scheduled   pod/v12-smoke-old   Successfully assigned bench/v12-smoke-old to ocibench-control-plane
+4m10s       Normal    Pulling     pod/v12-smoke-old   Pulling image "172.31.93.185:5000/custom-predictor:v5"
+4m10s       Normal    Pulled      pod/v12-smoke-old   Successfully pulled image "172.31.93.185:5000/model-ballast:estargz-140g" in 143ms (143ms including waiting). Image size: 150374663438 bytes.
+4m10s       Normal    Pulling     pod/v12-smoke-old   Pulling image "172.31.93.185:5000/model-ballast:estargz-140g"
+4m9s        Normal    Started     pod/v12-smoke-old   Container started
+4m9s        Normal    Pulled      pod/v12-smoke-old   Successfully pulled image "172.31.93.185:5000/custom-predictor:v5" in 972ms (972ms including waiting). Image size: 45614034 bytes.
+4m9s        Normal    Created     pod/v12-smoke-old   Container created
+2m47s       Normal    Pulled      pod/v12-smoke-old   Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
+2m38s       Normal    Killing     pod/v12-smoke-old   Stopping container predictor
+2m22s       Warning   Unhealthy   pod/v12-smoke-old   Readiness probe failed: Get "http://10.244.0.8:8080/healthz": dial tcp 10.244.0.8:8080: connect: connection refused
+85s         Normal    Scheduled   pod/v12-smoke-new   Successfully assigned bench/v12-smoke-new to ocibench-control-plane
+84s         Warning   Unhealthy   pod/v12-smoke-new   Readiness probe failed: Get "http://10.244.0.9:8080/healthz": dial tcp 10.244.0.9:8080: connect: connection refused
+84s         Normal    Started     pod/v12-smoke-new   Container started
+84s         Normal    Created     pod/v12-smoke-new   Container created
+84s         Normal    Pulled      pod/v12-smoke-new   Container image "172.31.93.185:5000/custom-predictor:v5" already present on machine and can be accessed by the pod
+8s          Normal    Pulled      pod/v12-smoke-new   Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod

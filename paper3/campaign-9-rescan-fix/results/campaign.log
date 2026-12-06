@@ -1,0 +1,823 @@
+[2026-12-06T02:29:56Z] campaign: re-pushing the harness as it stands now
+pushed harness -> reg (REDACTED-PUBLIC-IP):~/bench
+pushed harness -> node1 (REDACTED-PUBLIC-IP):~/bench
+[2026-12-06T02:30:04Z] campaign: smoke-old at +5313s (BIN=OLD ROOT=100 BUDGET=50000000000 QS=8192 FILLER=none EVENTS=1,1,1,1 E1_FORCE=9999 PHASE2=0 FILES=10)
+[2026-12-06T02:30:05Z] trial smoke-old: BIN=OLD ROOT=100 BUDGET=50000000000 QS=8192 FILLER=none EVENTS=1,1,1,1 E1_FORCE=9999 PHASE2=0 FILES=10: registry baseline + NIC sampler
+[2026-12-06T02:30:06Z] trial smoke-old: launching node side (detached)
+[2026-12-06T02:32:27Z] trial smoke-old: node side finished (ok=1); cutting registry window
+FETCHED v12/smoke-old from node1: 36 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/smoke-old/
+[2026-12-06T02:32:37Z] trial smoke-old: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:10] attempted=10 ok=10 err=0 bytes=5368709120 elapsed_s=36.882
+ERRNOS none
+=== phase 2 ===
+not run
+--- read_s --- 37.003  phase2_s --- 
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want_commit=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance_sha=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 5265)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 5288)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,NA,NA,NA,NA,NA,NA,NA,read finished before E1,0,NA,NA,NA,NA,0
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+rescan_failed_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=0
+--- evictions --- 0
+--- evicted_bytes --- 0
+--- writes_skipped --- 0
+--- fetch_errors --- 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-06T02:32:37Z] campaign: smoke-new at +5466s (BIN=NEW ROOT=160 BUDGET=80000000000 QS=8192 FILLER=none EVENTS=1,1,1,1 E1_FORCE=9999 PHASE2=0 FILES=10)
+[2026-12-06T02:32:37Z] trial smoke-new: BIN=NEW ROOT=160 BUDGET=80000000000 QS=8192 FILLER=none EVENTS=1,1,1,1 E1_FORCE=9999 PHASE2=0 FILES=10: registry baseline + NIC sampler
+[2026-12-06T02:32:39Z] trial smoke-new: launching node side (detached)
+[2026-12-06T02:35:00Z] trial smoke-new: node side finished (ok=1); cutting registry window
+FETCHED v12/smoke-new from node1: 36 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/smoke-new/
+[2026-12-06T02:35:10Z] trial smoke-new: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:10] attempted=10 ok=10 err=0 bytes=5368709120 elapsed_s=36.685
+ERRNOS none
+=== phase 2 ===
+not run
+--- read_s --- 36.809  phase2_s --- 
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 6009)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 6032)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,NA,NA,NA,NA,NA,NA,NA,read finished before E1,0,NA,NA,NA,NA,0
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+rescan_failed_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=0
+--- evictions --- 0
+--- evicted_bytes --- 0
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-06T02:35:10Z] campaign: A-old-1 at +5619s (BIN=OLD FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T02:35:10Z] trial A-old-1: BIN=OLD FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T02:35:12Z] trial A-old-1: launching node side (detached)
+[2026-12-06T03:00:58Z] trial A-old-1: node side finished (ok=1); cutting registry window
+FETCHED v12/A-old-1 from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/A-old-1/
+[2026-12-06T03:01:10Z] trial A-old-1: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1109.197
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=289.938
+ERRNOS none
+--- read_s --- 1109.323  phase2_s --- 290.065
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want_commit=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance_sha=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 6836)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 6859)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796524697,1796524700.708852058,1796524700.769565084,3000000000,0,none,0,45346095880,505,37,4.734910464e+10,1
+E2,10000000000,13000000000,1796524877,1796524880.037657850,1796524880.092931983,13000000000,0,none,0,NA,NA,NA,4.7164604416e+10,1
+E3a,8000000000,21000000000,1796525057,1796525061.026268283,1796525061.057935412,21000000000,0,none,0,NA,NA,NA,4.5842005918e+10,1
+E3b,8000000000,29000000000,1796525067,1796525071.503374907,1796525071.538531445,29000000000,0,none,0,NA,NA,NA,4.6716930327e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=2
+rescan_complete_fm=2
+rescan_failed_fm=0
+reconciled_lines_fm=3
+emergency_eviction_fm=0
+--- evictions --- 4055176
+--- evicted_bytes --- 399885571673
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 218585
+--- rebuilds (start -> end) --- 1 -> 3
+--- pod --- Running restarts=0
+[2026-12-06T03:01:11Z] campaign: A-new-1 at +7180s (BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T03:01:11Z] trial A-new-1: BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T03:01:14Z] trial A-new-1: launching node side (detached)
+[2026-12-06T03:26:30Z] trial A-new-1: node side finished (ok=1); cutting registry window
+FETCHED v12/A-new-1 from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/A-new-1/
+[2026-12-06T03:26:43Z] trial A-new-1: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1098.425
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=271.047
+ERRNOS none
+--- read_s --- 1098.557  phase2_s --- 271.173
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 14038)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 14061)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796526260,1796526263.033172669,1796526263.084270148,3000000000,0,none,0,46561276118,49,0,4.7262313158e+10,1
+E2,10000000000,13000000000,1796526440,1796526444.373899952,1796526444.401025436,13000000000,0,none,0,NA,NA,NA,4.5794604976e+10,1
+E3a,8000000000,21000000000,1796526620,1796526623.232379799,1796526623.304485868,21000000000,0,none,0,NA,NA,NA,4.8312627663e+10,1
+E3b,8000000000,29000000000,1796526630,1796526633.462421798,1796526633.489898009,29000000000,0,none,0,NA,NA,NA,4.3507627169e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=6
+rescan_complete_fm=6
+rescan_failed_fm=0
+reconciled_lines_fm=7
+emergency_eviction_fm=0
+--- evictions --- 3746944
+--- evicted_bytes --- 391034504903
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 3 
+--- dropped --- 362914
+--- rebuilds (start -> end) --- 1 -> 7
+--- pod --- Running restarts=0
+[2026-12-06T03:26:44Z] campaign: A-ctl-new at +8713s (BIN=NEW FILLER=data BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T03:26:44Z] trial A-ctl-new: BIN=NEW FILLER=data BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T03:26:48Z] trial A-ctl-new: launching node side (detached)
+[2026-12-06T03:52:01Z] trial A-ctl-new: node side finished (ok=1); cutting registry window
+FETCHED v12/A-ctl-new from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/A-ctl-new/
+[2026-12-06T03:52:17Z] trial A-ctl-new: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1099.423
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=271.908
+ERRNOS none
+--- read_s --- 1099.555  phase2_s --- 272.020
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 20620)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 20644)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796527794,1796527796.984371376,1796527797.023515586,3000000000,0,none,0,47002755296,588,0,4.7314173952e+10,1
+E2,10000000000,13000000000,1796527974,1796527977.285320268,1796527977.315277842,13000000000,0,none,0,NA,NA,NA,4.7474724864e+10,1
+E3a,8000000000,21000000000,1796528154,1796528157.609012760,1796528157.634664495,21000000000,0,none,0,NA,NA,NA,4.7183675392e+10,1
+E3b,8000000000,29000000000,1796528164,1796528167.355661790,1796528167.392950358,29000000000,0,none,0,NA,NA,NA,4.7456161792e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=2
+rescan_complete_fm=2
+rescan_failed_fm=0
+reconciled_lines_fm=3
+emergency_eviction_fm=0
+--- evictions --- 3752117
+--- evicted_bytes --- 391997633870
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 157950
+--- rebuilds (start -> end) --- 1 -> 3
+--- pod --- Running restarts=0
+[2026-12-06T03:52:19Z] campaign: A-new-2 at +10248s (BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T03:52:19Z] trial A-new-2: BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T03:52:23Z] trial A-new-2: launching node side (detached)
+[2026-12-06T04:17:39Z] trial A-new-2: node side finished (ok=1); cutting registry window
+FETCHED v12/A-new-2 from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/A-new-2/
+[2026-12-06T04:17:54Z] trial A-new-2: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1094.597
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=277.694
+ERRNOS none
+--- read_s --- 1094.727  phase2_s --- 277.829
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 27800)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 27825)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796529327,1796529330.610832798,1796529330.667598092,3000000000,0,none,0,45572427680,848,359,4.731387904e+10,1
+E2,10000000000,13000000000,1796529507,1796529511.353568364,1796529511.397397755,13000000000,0,none,0,NA,NA,NA,4.4989159692e+10,1
+E3a,8000000000,21000000000,1796529687,1796529690.516763941,1796529690.570130371,21000000000,0,none,0,NA,NA,NA,4.7375276105e+10,1
+E3b,8000000000,29000000000,1796529697,1796529700.834559082,1796529700.871661321,29000000000,0,none,0,NA,NA,NA,4.3436058275e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=7
+rescan_complete_fm=7
+rescan_failed_fm=0
+reconciled_lines_fm=8
+emergency_eviction_fm=0
+--- evictions --- 3759860
+--- evicted_bytes --- 392629350519
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 426680
+--- rebuilds (start -> end) --- 1 -> 8
+--- pod --- Running restarts=0
+[2026-12-06T04:17:57Z] campaign: A-old-2 at +11786s (BIN=OLD FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T04:17:57Z] trial A-old-2: BIN=OLD FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T04:18:02Z] trial A-old-2: launching node side (detached)
+[2026-12-06T04:42:52Z] trial A-old-2: node side finished (ok=1); cutting registry window
+FETCHED v12/A-old-2 from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/A-old-2/
+[2026-12-06T04:43:10Z] trial A-old-2: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1081.135
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=272.607
+ERRNOS none
+--- read_s --- 1081.263  phase2_s --- 272.735
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want_commit=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance_sha=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 34318)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 34341)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796530865,1796530868.497561699,1796530868.552492438,3000000000,0,none,0,45345678928,664,41,4.7351681024e+10,1
+E2,10000000000,13000000000,1796531045,1796531047.863487456,1796531047.893232968,13000000000,0,none,0,NA,NA,NA,4.7437398016e+10,1
+E3a,8000000000,21000000000,1796531225,1796531228.405650197,1796531228.463873914,21000000000,0,none,0,NA,NA,NA,4.7035750651e+10,1
+E3b,8000000000,29000000000,1796531235,1796531238.346611217,1796531238.387837355,29000000000,0,none,0,NA,NA,NA,4.337745502e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=3
+rescan_complete_fm=2
+rescan_failed_fm=0
+reconciled_lines_fm=3
+emergency_eviction_fm=0
+--- evictions --- 4006824
+--- evicted_bytes --- 394372176585
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 252028
+--- rebuilds (start -> end) --- 1 -> 3
+--- pod --- Running restarts=0
+[2026-12-06T04:43:13Z] campaign: A-new-3 at +13302s (BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T04:43:13Z] trial A-new-3: BIN=NEW FILLER=cache BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T04:43:19Z] trial A-new-3: launching node side (detached)
+[2026-12-06T05:07:56Z] trial A-new-3: node side finished (ok=1); cutting registry window
+FETCHED v12/A-new-3 from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/A-new-3/
+[2026-12-06T05:08:13Z] trial A-new-3: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1075.260
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=264.966
+ERRNOS none
+--- read_s --- 1075.405  phase2_s --- 265.203
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 41177)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 41201)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796532383,1796532385.954828186,1796532386.025143862,3000000000,0,none,0,45719583376,1543,198,4.7262470144e+10,1
+E2,10000000000,13000000000,1796532563,1796532567.964424478,1796532568.013663919,13000000000,0,none,0,NA,NA,NA,4.4312435388e+10,1
+E3a,8000000000,21000000000,1796532743,1796532746.307478876,1796532746.381020013,21000000000,0,none,0,NA,NA,NA,4.745436033e+10,1
+E3b,8000000000,29000000000,1796532753,1796532756.640843377,1796532756.672404991,29000000000,0,none,0,NA,NA,NA,4.3458506903e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=8
+rescan_complete_fm=8
+rescan_failed_fm=0
+reconciled_lines_fm=9
+emergency_eviction_fm=0
+--- evictions --- 3896730
+--- evicted_bytes --- 387396398662
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 601380
+--- rebuilds (start -> end) --- 1 -> 9
+--- pod --- Running restarts=0
+[2026-12-06T05:08:16Z] campaign: B-old-2 at +14805s (BIN=OLD FILLER=cache BUDGET=50000000000 QS=8192 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T05:08:16Z] trial B-old-2: BIN=OLD FILLER=cache BUDGET=50000000000 QS=8192 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T05:08:23Z] trial B-old-2: launching node side (detached)
+[2026-12-06T05:33:22Z] trial B-old-2: node side finished (ok=1); cutting registry window
+FETCHED v12/B-old-2 from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/B-old-2/
+[2026-12-06T05:33:40Z] trial B-old-2: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1082.178
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=273.987
+ERRNOS none
+--- read_s --- 1082.315  phase2_s --- 274.180
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want_commit=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance_sha=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 47554)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 47577)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796533902,1796533905.175258589,1796533905.252262345,3000000000,0,none,0,47839909376,1843,0,4.7436099872e+10,1
+E2,10000000000,13000000000,1796534082,1796534087.245557137,1796534087.318432175,13000000000,0,none,0,NA,NA,NA,4.7439482224e+10,1
+E3a,8000000000,21000000000,1796534262,1796534265.524952647,1796534265.597032173,21000000000,0,none,0,NA,NA,NA,4.7497470873e+10,1
+E3b,8000000000,29000000000,1796534272,1796534275.938700643,1796534275.977569296,29000000000,0,none,0,NA,NA,NA,4.6347472831e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=5
+rescan_complete_fm=5
+rescan_failed_fm=0
+reconciled_lines_fm=6
+emergency_eviction_fm=0
+--- evictions --- 3916527
+--- evicted_bytes --- 386807168840
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 3 
+--- dropped --- 214039
+--- rebuilds (start -> end) --- 1 -> 6
+--- pod --- Running restarts=0
+[2026-12-06T05:33:44Z] campaign: B-old-3 at +16333s (BIN=OLD FILLER=cache BUDGET=50000000000 QS=8192 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400)
+[2026-12-06T05:33:44Z] trial B-old-3: BIN=OLD FILLER=cache BUDGET=50000000000 QS=8192 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400: registry baseline + NIC sampler
+[2026-12-06T05:33:52Z] trial B-old-3: launching node side (detached)
+[2026-12-06T05:58:36Z] trial B-old-3: node side finished (ok=1); cutting registry window
+FETCHED v12/B-old-3 from node1: 38 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/B-old-3/
+[2026-12-06T05:58:56Z] trial B-old-3: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1091.327
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=253.615
+ERRNOS none
+--- read_s --- 1091.452  phase2_s --- 253.740
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want_commit=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance_sha=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 53802)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 53826)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796535665,1796535668.164630261,1796535668.229395764,3000000000,0,none,1,47188487233,0,0,4.7342713185e+10,1
+E2,10000000000,13000000000,1796535845,1796535848.842978767,1796535848.884879908,13000000000,0,none,1,NA,NA,NA,4.7466550512e+10,1
+E3a,8000000000,21000000000,1796536025,1796536028.379558304,1796536028.430102796,21000000000,0,none,1,NA,NA,NA,4.7074196704e+10,1
+E3b,8000000000,29000000000,1796536035,1796536038.453776957,1796536038.490478965,29000000000,0,none,1,NA,NA,NA,4.7293514432e+10,1
+--- flags ---
+/home/ubuntu/bench/../results/v12/B-old-3/FLAG-E1-FORCED.txt
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=1
+rescan_complete_fm=1
+rescan_failed_fm=0
+reconciled_lines_fm=2
+emergency_eviction_fm=0
+--- evictions --- 3845538
+--- evicted_bytes --- 380476940855
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 44640
+--- rebuilds (start -> end) --- 1 -> 2
+--- pod --- Running restarts=0
+[2026-12-06T05:59:00Z] campaign: D-ctl-old at +17849s (BIN=OLD FILLER=data BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600)
+[2026-12-06T05:59:00Z] trial D-ctl-old: BIN=OLD FILLER=data BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600: registry baseline + NIC sampler
+[2026-12-06T05:59:09Z] trial D-ctl-old: launching node side (detached)
+[2026-12-06T06:23:33Z] trial D-ctl-old: node side finished (ok=1); cutting registry window
+FETCHED v12/D-ctl-old from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/D-ctl-old/
+[2026-12-06T06:23:54Z] trial D-ctl-old: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1068.634
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=250.706
+ERRNOS none
+--- read_s --- 1068.837  phase2_s --- 251.321
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want_commit=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance_sha=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 62879)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 62903)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,5000000000,5000000000,1796537077,1796537081.965761752,1796537082.020473071,5000000000,0,none,0,75915952464,4272,0,7.5758694864e+10,1
+E2,16000000000,21000000000,1796537257,1796537263.635585261,1796537263.683739675,21000000000,0,none,0,NA,NA,NA,7.6161479536e+10,1
+E3a,12000000000,33000000000,1796537437,1796537441.889424137,1796537441.928525280,33000000000,0,none,0,NA,NA,NA,7.5667283538e+10,1
+E3b,12000000000,45000000000,1796537447,1796537452.052899229,1796537452.082778076,45000000000,0,none,0,NA,NA,NA,7.5969086481e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=2
+rescan_complete_fm=2
+rescan_failed_fm=0
+reconciled_lines_fm=3
+emergency_eviction_fm=0
+--- evictions --- 3656007
+--- evicted_bytes --- 360125787158
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 265848
+--- rebuilds (start -> end) --- 1 -> 3
+--- pod --- Running restarts=0
+[2026-12-06T06:23:59Z] campaign: D-new-1 at +19348s (BIN=NEW FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600)
+[2026-12-06T06:23:59Z] trial D-new-1: BIN=NEW FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600: registry baseline + NIC sampler
+[2026-12-06T06:24:09Z] trial D-new-1: launching node side (detached)
+[2026-12-06T06:48:37Z] trial D-new-1: node side finished (ok=1); cutting registry window
+FETCHED v12/D-new-1 from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/D-new-1/
+[2026-12-06T06:49:00Z] trial D-new-1: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1060.052
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=256.989
+ERRNOS none
+--- read_s --- 1060.251  phase2_s --- 257.715
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 69184)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 69208)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,5000000000,5000000000,1796538683,1796538688.483944269,1796538688.556472579,5000000000,0,none,0,76383096161,3641,0,7.5822163873e+10,1
+E2,16000000000,21000000000,1796538863,1796538869.525135777,1796538869.593011190,21000000000,0,none,0,NA,NA,NA,7.5907296429e+10,1
+E3a,12000000000,33000000000,1796539043,1796539050.040721360,1796539050.106561666,33000000000,0,none,0,NA,NA,NA,7.6096024391e+10,1
+E3b,12000000000,45000000000,1796539053,1796539061.835378575,1796539061.875175969,45000000000,0,none,0,NA,NA,NA,7.8172116827e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=4
+rescan_complete_fm=4
+rescan_failed_fm=0
+reconciled_lines_fm=5
+emergency_eviction_fm=0
+--- evictions --- 3627207
+--- evicted_bytes --- 357695148505
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 213070
+--- rebuilds (start -> end) --- 1 -> 5
+--- pod --- Running restarts=0
+[2026-12-06T06:49:05Z] campaign: D-old-1 at +20854s (BIN=OLD FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600)
+[2026-12-06T06:49:05Z] trial D-old-1: BIN=OLD FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600: registry baseline + NIC sampler
+[2026-12-06T06:49:16Z] trial D-old-1: launching node side (detached)
+[2026-12-06T07:14:02Z] trial D-old-1: node side finished (ok=1); cutting registry window
+FETCHED v12/D-old-1 from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/D-old-1/
+[2026-12-06T07:14:24Z] trial D-old-1: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1059.784
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=261.777
+ERRNOS none
+--- read_s --- 1059.996  phase2_s --- 262.425
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want_commit=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance_sha=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 75526)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 75549)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,5000000000,5000000000,1796540220,1796540225.419476701,1796540225.487065720,5000000000,0,none,0,76117846801,4225,0,7.5992040465e+10,1
+E2,16000000000,21000000000,1796540400,1796540407.037797269,1796540407.098398241,21000000000,0,none,0,NA,NA,NA,7.5910317495e+10,1
+E3a,12000000000,33000000000,1796540580,1796540586.553949104,1796540586.595864894,33000000000,0,none,0,NA,NA,NA,7.6098783167e+10,1
+E3b,12000000000,45000000000,1796540590,1796540598.564195564,1796540598.603285835,45000000000,0,none,0,NA,NA,NA,7.8479032361e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=5
+rescan_complete_fm=5
+rescan_failed_fm=0
+reconciled_lines_fm=6
+emergency_eviction_fm=0
+--- evictions --- 3297268
+--- evicted_bytes --- 338235071144
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 337482
+--- rebuilds (start -> end) --- 1 -> 6
+--- pod --- Running restarts=0
+[2026-12-06T07:14:30Z] campaign: D-ctl-new at +22379s (BIN=NEW FILLER=data BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600)
+[2026-12-06T07:14:30Z] trial D-ctl-new: BIN=NEW FILLER=data BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600: registry baseline + NIC sampler
+[2026-12-06T07:14:42Z] trial D-ctl-new: launching node side (detached)
+[2026-12-06T07:38:50Z] trial D-ctl-new: node side finished (ok=1); cutting registry window
+FETCHED v12/D-ctl-new from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/D-ctl-new/
+[2026-12-06T07:39:15Z] trial D-ctl-new: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1055.601
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=238.506
+ERRNOS none
+--- read_s --- 1055.807  phase2_s --- 239.194
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 82100)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 82124)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,5000000000,5000000000,1796541631,1796541636.593553361,1796541636.641371800,5000000000,0,none,0,76140606272,980,0,7.5767446768e+10,1
+E2,16000000000,21000000000,1796541811,1796541818.255170955,1796541818.303140859,21000000000,0,none,0,NA,NA,NA,7.6150364064e+10,1
+E3a,12000000000,33000000000,1796541991,1796541995.349528429,1796541995.391096925,33000000000,0,none,0,NA,NA,NA,7.596018264e+10,1
+E3b,12000000000,45000000000,1796542001,1796542006.064942414,1796542006.103162609,45000000000,0,none,0,NA,NA,NA,7.5902531488e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=3
+rescan_complete_fm=3
+rescan_failed_fm=0
+reconciled_lines_fm=4
+emergency_eviction_fm=0
+--- evictions --- 3228517
+--- evicted_bytes --- 348726476889
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 348298
+--- rebuilds (start -> end) --- 1 -> 4
+--- pod --- Running restarts=0
+[2026-12-06T07:39:21Z] campaign: D-new-2 at +23870s (BIN=NEW FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600)
+[2026-12-06T07:39:21Z] trial D-new-2: BIN=NEW FILLER=cache BUDGET=80000000000 QS=8192 ROOT=160 EVENTS=5000000000,16000000000,12000000000,12000000000 E1_FORCE=600: registry baseline + NIC sampler
+[2026-12-06T07:39:34Z] trial D-new-2: launching node side (detached)
+[2026-12-06T08:04:34Z] trial D-new-2: node side finished (ok=1); cutting registry window
+FETCHED v12/D-new-2 from node1: 37 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/D-new-2/
+[2026-12-06T08:04:59Z] trial D-new-2: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=1058.618
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=284.526
+ERRNOS none
+--- read_s --- 1058.817  phase2_s --- 285.100
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 88376)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 88399)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,5000000000,5000000000,1796543138,1796543142.885440240,1796543142.947577404,5000000000,0,none,0,76064925248,1539,0,7.570050056e+10,1
+E2,16000000000,21000000000,1796543318,1796543324.464369896,1796543324.525408369,21000000000,0,none,0,NA,NA,NA,7.5886609186e+10,1
+E3a,12000000000,33000000000,1796543498,1796543504.060910639,1796543504.160722961,33000000000,0,none,0,NA,NA,NA,7.6247537345e+10,1
+E3b,12000000000,45000000000,1796543508,1796543515.886568625,1796543515.922581117,45000000000,0,none,0,NA,NA,NA,7.8004794503e+10,1
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=5
+rescan_complete_fm=5
+rescan_failed_fm=0
+reconciled_lines_fm=6
+emergency_eviction_fm=0
+--- evictions --- 3356480
+--- evicted_bytes --- 346260007918
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 307783
+--- rebuilds (start -> end) --- 1 -> 6
+--- pod --- Running restarts=0
+[2026-12-06T08:05:05Z] campaign: G1 at +25414s (BIN=NEW FILLER=data BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400 G1=1 OUTAGE=1)
+[2026-12-06T08:05:05Z] trial G1: BIN=NEW FILLER=data BUDGET=50000000000 QS=256 ROOT=100 EVENTS=3000000000,10000000000,8000000000,8000000000 E1_FORCE=400 G1=1 OUTAGE=1: registry baseline + NIC sampler
+[2026-12-06T08:05:19Z] trial G1: launching node side (detached)
+[2026-12-06T09:41:12Z] trial G1: node side finished (ok=1); cutting registry window
+FETCHED v12/G1 from node1: 47 entries -> $HOME/oss/bench-results-v12/scripts-as-run/../results/v12/G1/
+[2026-12-06T09:41:53Z] trial G1: collected
+=== phase 1 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[0:280] attempted=280 ok=280 err=0 bytes=150323855360 elapsed_s=3609.774
+ERRNOS none
+=== phase 2 ===
+DIRSTAT ok
+LISTDIR n=280
+READ range=[200:280] attempted=80 ok=80 err=0 bytes=42949672960 elapsed_s=986.135
+ERRNOS none
+--- read_s --- 3609.909  phase2_s --- 986.284
+--- binary ---
+bin=NEW
+bindir=/data/stargz-bin-new
+want_commit=db9d28127361a72259a49d208f4f77d1fe29563f
+provenance_sha=db9d28127361a72259a49d208f4f77d1fe29563f
+want_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed
+running_grpc_sha256=92c6b17c5717637a807fb186a802af412e895378bcc5dc747c05d8fa944cc3ed (pid 94489)
+want_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8
+running_fm_sha256=e3e690f7c11894bf80e9c725cb3a67947500e5aaddbb4b2fda9e3b14896dcfc8 (pid 94513)
+--- events ---
+event,size_bytes,cum_target_bytes,due_epoch,start_epoch,end_epoch,achieved_bytes,rc,error,forced,cond_du,cond_dropped,cond_dropped_15s_ago,cond_pressure,written
+E1,3000000000,3000000000,1796544764,1796544766.713252159,1796544766.757612731,3000000000,0,none,1,37354208486,0,0,3.7529450262e+10,1
+E2,10000000000,13000000000,1796544944,1796544946.982738133,1796544947.019642768,13000000000,0,none,1,NA,NA,NA,4.72414208e+10,1
+E3a,8000000000,21000000000,1796545124,1796545127.650403497,1796545127.682339825,21000000000,0,none,1,NA,NA,NA,4.7362387968e+10,1
+E3b,8000000000,29000000000,1796545134,1796545137.588300335,1796545137.614051670,29000000000,0,none,1,NA,NA,NA,4.7329046528e+10,1
+--- flags ---
+/home/ubuntu/bench/../results/v12/G1/FLAG-E1-FORCED.txt
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+index_commit_failed_journal=0
+index_commit_failed_fm=0
+rescan_started_fm=2
+rescan_complete_fm=2
+rescan_failed_fm=0
+reconciled_lines_fm=3
+emergency_eviction_fm=0
+--- evictions --- 3938560
+--- evicted_bytes --- 397602392546
+--- writes_skipped --- 0
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 4 
+--- dropped --- 183493
+--- rebuilds (start -> end) --- 1 -> 3
+--- pod --- Running restarts=0
+[2026-12-06T09:42:01Z] campaign: trials done at +31230s; tearing down
+[01:42:02] terminating: i-09615b556714fa719	i-07ac9d2db612da504
+i-07ac9d2db612da504	shutting-down
+i-09615b556714fa719	shutting-down
+[01:42:49] disabling Fast Snapshot Restore (it bills per hour while enabled)
+=== ALL instances in this account/region, any non-terminated state ===
+non-terminated instance count = 0
+=== ALL EBS volumes, any state (v12 requires zero) ===
+volume count = 0
+=== snapshots owned by this account (v12: the v7 artifact snapshot no longer exists; zero expected) ===
+snapshot count = 0
+=== fast snapshot restores (v12 requires none left enabled) ===
+=== AMIs owned by this account (v12 requires zero) ===
+image count = 0
+[2026-12-06T09:42:58Z] campaign: teardown done at +31287s
+CAMPAIGN_EXIT

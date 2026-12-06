@@ -1,0 +1,21 @@
+LAST SEEN   TYPE      REASON              OBJECT                              MESSAGE
+14m         Normal    ScalingReplicaSet   deployment/curl-runner              Scaled up replica set curl-runner-65d77865d8 from 0 to 1
+14m         Normal    SuccessfulCreate    replicaset/curl-runner-65d77865d8   Created pod: curl-runner-65d77865d8-7t45j
+14m         Warning   FailedScheduling    pod/curl-runner-65d77865d8-7t45j    0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+14m         Normal    Scheduled           pod/curl-runner-65d77865d8-7t45j    Successfully assigned bench/curl-runner-65d77865d8-7t45j to ocibench-control-plane
+14m         Normal    Pulling             pod/curl-runner-65d77865d8-7t45j    Pulling image "curlimages/curl:8.9.1"
+14m         Normal    Pulled              pod/curl-runner-65d77865d8-7t45j    Successfully pulled image "curlimages/curl:8.9.1" in 554ms (554ms including waiting). Image size: 9384907 bytes.
+14m         Normal    Created             pod/curl-runner-65d77865d8-7t45j    Container created
+14m         Normal    Started             pod/curl-runner-65d77865d8-7t45j    Container started
+12m         Normal    Scheduled           pod/v12-rig-check-160               Successfully assigned bench/v12-rig-check-160 to ocibench-control-plane
+8m58s       Normal    Pulling             pod/v12-rig-check-160               Pulling image "172.31.93.185:5000/model-ballast:estargz-140g"
+8m58s       Warning   Failed              pod/v12-rig-check-160               Failed to pull image "172.31.93.185:5000/model-ballast:estargz-140g": rpc error: code = NotFound desc = failed to pull and unpack image "172.31.93.185:5000/model-ballast:estargz-140g": failed to resolve reference "172.31.93.185:5000/model-ballast:estargz-140g": 172.31.93.185:5000/model-ballast:estargz-140g: not found
+8m58s       Warning   Failed              pod/v12-rig-check-160               Error: ErrImagePull
+7m1s        Warning   Failed              pod/v12-rig-check-160               Error: ImagePullBackOff
+6m47s       Normal    BackOff             pod/v12-rig-check-160               Back-off pulling image "172.31.93.185:5000/model-ballast:estargz-140g"
+5m48s       Normal    Scheduled           pod/v12-rig-check-100               Successfully assigned bench/v12-rig-check-100 to ocibench-control-plane
+2m36s       Warning   Failed              pod/v12-rig-check-100               Failed to pull image "172.31.93.185:5000/model-ballast:estargz-140g": rpc error: code = NotFound desc = failed to pull and unpack image "172.31.93.185:5000/model-ballast:estargz-140g": failed to resolve reference "172.31.93.185:5000/model-ballast:estargz-140g": 172.31.93.185:5000/model-ballast:estargz-140g: not found
+2m36s       Warning   Failed              pod/v12-rig-check-100               Error: ErrImagePull
+2m36s       Normal    Pulling             pod/v12-rig-check-100               Pulling image "172.31.93.185:5000/model-ballast:estargz-140g"
+44s         Warning   Failed              pod/v12-rig-check-100               Error: ImagePullBackOff
+30s         Normal    BackOff             pod/v12-rig-check-100               Back-off pulling image "172.31.93.185:5000/model-ballast:estargz-140g"

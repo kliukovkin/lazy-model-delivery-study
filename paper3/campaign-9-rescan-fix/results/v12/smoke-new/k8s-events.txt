@@ -1,0 +1,17 @@
+NAMESPACE   LAST SEEN   TYPE      REASON      OBJECT              MESSAGE
+bench       4m14s       Normal    Scheduled   pod/v12-smoke-old   Successfully assigned bench/v12-smoke-old to ocibench-control-plane
+bench       4m14s       Normal    Pulling     pod/v12-smoke-old   Pulling image "172.31.93.185:5000/custom-predictor:v5"
+bench       4m14s       Normal    Pulled      pod/v12-smoke-old   Successfully pulled image "172.31.93.185:5000/model-ballast:estargz-140g" in 143ms (143ms including waiting). Image size: 150374663438 bytes.
+bench       4m14s       Normal    Pulling     pod/v12-smoke-old   Pulling image "172.31.93.185:5000/model-ballast:estargz-140g"
+bench       4m13s       Normal    Started     pod/v12-smoke-old   Container started
+bench       4m13s       Normal    Pulled      pod/v12-smoke-old   Successfully pulled image "172.31.93.185:5000/custom-predictor:v5" in 972ms (972ms including waiting). Image size: 45614034 bytes.
+bench       4m13s       Normal    Created     pod/v12-smoke-old   Container created
+bench       2m51s       Normal    Pulled      pod/v12-smoke-old   Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
+bench       2m42s       Normal    Killing     pod/v12-smoke-old   Stopping container predictor
+bench       2m26s       Warning   Unhealthy   pod/v12-smoke-old   Readiness probe failed: Get "http://10.244.0.8:8080/healthz": dial tcp 10.244.0.8:8080: connect: connection refused
+bench       89s         Normal    Scheduled   pod/v12-smoke-new   Successfully assigned bench/v12-smoke-new to ocibench-control-plane
+bench       88s         Warning   Unhealthy   pod/v12-smoke-new   Readiness probe failed: Get "http://10.244.0.9:8080/healthz": dial tcp 10.244.0.9:8080: connect: connection refused
+bench       88s         Normal    Started     pod/v12-smoke-new   Container started
+bench       88s         Normal    Created     pod/v12-smoke-new   Container created
+bench       88s         Normal    Pulled      pod/v12-smoke-new   Container image "172.31.93.185:5000/custom-predictor:v5" already present on machine and can be accessed by the pod
+bench       12s         Normal    Pulled      pod/v12-smoke-new   Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod

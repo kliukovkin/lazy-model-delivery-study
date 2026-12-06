@@ -1,0 +1,2 @@
+NAMESPACE   LAST SEEN   TYPE     REASON   OBJECT       MESSAGE
+bench       4m21s       Normal   Pulled   pod/v12-g1   Container image "172.31.93.185:5000/model-ballast:estargz-140g" already present on machine and can be accessed by the pod
