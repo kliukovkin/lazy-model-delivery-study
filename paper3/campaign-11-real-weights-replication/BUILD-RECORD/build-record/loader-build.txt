@@ -1,0 +1,107 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 535B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 10.00kB done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 done
+#5 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.0s done
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.1s done
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.1s done
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 27.26MB / 29.84MB 0.3s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.3s done
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.5s done
+#5 DONE 0.8s
+
+#5 [1/3] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.0s done
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.2s done
+#5 DONE 1.1s
+
+#5 [1/3] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 done
+#5 DONE 1.1s
+
+#6 [2/3] RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.5.1  && pip install --no-cache-dir safetensors==0.4.5 numpy==2.1.3  && python -c "import torch, safetensors, numpy; print(torch.__version__, safetensors.__version__, numpy.__version__)"
+#6 1.641 Looking in indexes: https://download.pytorch.org/whl/cpu
+#6 1.732 Collecting torch==2.5.1
+#6 1.771   Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.5.1%2Bcpu-cp312-cp312-linux_x86_64.whl (174.6 MB)
+#6 2.136      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 174.6/174.6 MB 486.2 MB/s eta 0:00:00
+#6 2.394 Collecting filelock (from torch==2.5.1)
+#6 2.522   Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+#6 2.536 Collecting typing-extensions>=4.8.0 (from torch==2.5.1)
+#6 2.577   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#6 2.596 Collecting networkx (from torch==2.5.1)
+#6 2.641   Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+#6 2.655 Collecting jinja2 (from torch==2.5.1)
+#6 2.659   Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#6 2.677 Collecting fsspec (from torch==2.5.1)
+#6 2.716   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#6 2.750 Collecting setuptools (from torch==2.5.1)
+#6 2.753   Downloading https://download.pytorch.org/whl/setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+#6 2.774 Collecting sympy==1.13.1 (from torch==2.5.1)
+#6 2.816   Downloading sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
+#6 2.832 Collecting mpmath<1.4,>=1.1.0 (from sympy==1.13.1->torch==2.5.1)
+#6 2.875   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#6 2.896 Collecting MarkupSafe>=2.0 (from jinja2->torch==2.5.1)
+#6 2.899   Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#6 2.943 Downloading sympy-1.13.1-py3-none-any.whl (6.2 MB)
+#6 3.213    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 34.8 MB/s eta 0:00:00
+#6 3.253 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#6 3.293 Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+#6 3.332 Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#6 3.336 Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+#6 3.377 Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+#6 3.384    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 383.4 MB/s eta 0:00:00
+#6 3.388 Downloading https://download.pytorch.org/whl/setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+#6 3.392    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 457.0 MB/s eta 0:00:00
+#6 3.395 Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#6 3.434 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#6 3.437    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 784.7 MB/s eta 0:00:00
+#6 3.553 Installing collected packages: mpmath, typing-extensions, sympy, setuptools, networkx, MarkupSafe, fsspec, filelock, jinja2, torch
+#6 18.91 Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.13.1 torch-2.5.1+cpu typing-extensions-4.16.0
+#6 18.91 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#6 19.64 Collecting safetensors==0.4.5
+#6 19.77   Downloading safetensors-0.4.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (3.8 kB)
+#6 19.99 Collecting numpy==2.1.3
+#6 20.03   Downloading numpy-2.1.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+#6 20.13 Downloading safetensors-0.4.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (434 kB)
+#6 20.25 Downloading numpy-2.1.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.0 MB)
+#6 20.46    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.0/16.0 MB 76.5 MB/s eta 0:00:00
+#6 20.52 Installing collected packages: safetensors, numpy
+#6 22.14 Successfully installed numpy-2.1.3 safetensors-0.4.5
+#6 22.14 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#6 22.32 
+#6 22.32 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#6 22.32 [notice] To update, run: pip install --upgrade pip
+#6 23.64 2.5.1+cpu 0.4.5 2.1.3
+#6 DONE 24.0s
+
+#7 [3/3] COPY loader.py files.json /app/
+#7 DONE 0.1s
+
+#8 exporting to image
+#8 exporting layers
+#8 exporting layers 27.7s done
+#8 exporting manifest sha256:e90f6277569b2d8bcca4c13ebb800d992d1fc805dca634831a85f802c6fb8565 done
+#8 exporting config sha256:084539486939befcf305c60618318d2c82e32b0e50c33902d789d9fc5e4c01d9 done
+#8 exporting attestation manifest sha256:b1c48f3a2e12580609de92f17874eb5f65e5cf49c0e4b69f3a47fb2ed7d0f893 done
+#8 exporting manifest list sha256:94595c8186de81c446d2164f8e3d0743712871cf0017a990432fab9e837c6816 done
+#8 naming to localhost:5000/v14-loader:1 done
+#8 unpacking to localhost:5000/v14-loader:1
+#8 unpacking to localhost:5000/v14-loader:1 4.0s done
+#8 DONE 31.7s

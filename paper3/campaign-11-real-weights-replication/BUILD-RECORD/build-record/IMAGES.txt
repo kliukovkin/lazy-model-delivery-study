@@ -1,0 +1,9 @@
+revision=5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd
+model_image=localhost:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab
+model_image_digest=sha256:af4b72ef1a1ca6d49e865326421ef8cb87531c71a1279958084a96cdd9eec640
+model_image_gzip=localhost:5000/qwen2.5-32b-instruct:gzip-5ede1c97bbab
+model_image_gzip_digest=sha256:ec4ac36977d3cc16b77784fca0203e9b5f2c53274bd252406c644c9d055e228c
+loader_image=localhost:5000/v14-loader:1
+loader_image_digest=sha256:94595c8186de81c446d2164f8e3d0743712871cf0017a990432fab9e837c6816
+loader_base=python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+built_utc=2026-12-06T22:53:50Z

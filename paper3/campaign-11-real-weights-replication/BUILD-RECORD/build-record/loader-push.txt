@@ -1,0 +1,10 @@
+The push refers to repository [localhost:5000/v14-loader]
+286d8c291daa: Pushed
+57dd92f439cb: Pushed
+30cf67d7101c: Pushed
+9a85300b8544: Pushed
+44136fa355b3: Pushed
+40748add9f4f: Pushed
+e3e428093f5e: Pushed
+52e9cc39da68: Pushed
+1: digest: sha256:94595c8186de81c446d2164f8e3d0743712871cf0017a990432fab9e837c6816 size: 856

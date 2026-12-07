@@ -1,0 +1,6 @@
+[2026-12-06T21:45:52Z] capwatch: cap at 2026-12-07T02:45:52Z (epoch 1796611552)
+$HOME/oss/bench-results-v14/scripts-as-run/98-v14-capwatch.sh: line 17:  4165 Terminated: 15          sleep 30
+$HOME/oss/bench-results-v14/scripts-as-run/98-v14-capwatch.sh: line 17:  4442 Terminated: 15          sleep 30
+$HOME/oss/bench-results-v14/scripts-as-run/98-v14-capwatch.sh: line 17:  4488 Terminated: 15          sleep 30
+$HOME/oss/bench-results-v14/scripts-as-run/98-v14-capwatch.sh: line 17:  4531 Terminated: 15          sleep 30
+[2026-12-07T00:20:49Z] capwatch: campaign teardown verified; exiting

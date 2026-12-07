@@ -1,0 +1,10 @@
+The push refers to repository [localhost:5000/qwen2.5-32b-instruct]
+c7431905ebdc: Pushed
+44136fa355b3: Pushed
+1240f0597994: Pushed
+034d6572bf28: Pushed
+e9d07ea6186f: Pushed
+d070ca053426: Pushed
+4218c53aa73a: Pushed
+c6e770a5a701: Pushed
+gzip-5ede1c97bbab: digest: sha256:ec4ac36977d3cc16b77784fca0203e9b5f2c53274bd252406c644c9d055e228c size: 856

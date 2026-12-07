@@ -1,0 +1,21 @@
+NAMESPACE   LAST SEEN   TYPE     REASON      OBJECT              MESSAGE
+bench       38m         Normal   Scheduled   pod/v14-smoke-old   Successfully assigned bench/v14-smoke-old to ocibench-control-plane
+bench       38m         Normal   Pulling     pod/v14-smoke-old   Pulling image "172.31.87.86:5000/v14-loader:1"
+bench       38m         Normal   Pulled      pod/v14-smoke-old   Successfully pulled image "172.31.87.86:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" in 82ms (82ms including waiting). Image size: 51551550132 bytes.
+bench       38m         Normal   Pulling     pod/v14-smoke-old   Pulling image "172.31.87.86:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab"
+bench       37m         Normal   Started     pod/v14-smoke-old   Container started
+bench       37m         Normal   Created     pod/v14-smoke-old   Container created
+bench       37m         Normal   Pulled      pod/v14-smoke-old   Successfully pulled image "172.31.87.86:5000/v14-loader:1" in 5.081s (5.081s including waiting). Image size: 282872023 bytes.
+bench       36m         Normal   Pulled      pod/v14-smoke-old   Container image "172.31.87.86:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod
+bench       36m         Normal   Killing     pod/v14-smoke-old   Stopping container loader
+bench       34m         Normal   Scheduled   pod/v14-r-up-160    Successfully assigned bench/v14-r-up-160 to ocibench-control-plane
+bench       34m         Normal   Started     pod/v14-r-up-160    Container started
+bench       34m         Normal   Created     pod/v14-r-up-160    Container created
+bench       34m         Normal   Pulled      pod/v14-r-up-160    Container image "172.31.87.86:5000/v14-loader:1" already present on machine and can be accessed by the pod
+bench       17m         Normal   Pulled      pod/v14-r-up-160    Container image "172.31.87.86:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod
+bench       16m         Normal   Killing     pod/v14-r-up-160    Stopping container loader
+bench       15m         Normal   Scheduled   pod/v14-r-up-100    Successfully assigned bench/v14-r-up-100 to ocibench-control-plane
+bench       15m         Normal   Started     pod/v14-r-up-100    Container started
+bench       15m         Normal   Created     pod/v14-r-up-100    Container created
+bench       15m         Normal   Pulled      pod/v14-r-up-100    Container image "172.31.87.86:5000/v14-loader:1" already present on machine and can be accessed by the pod
+bench       39s         Normal   Pulled      pod/v14-r-up-100    Container image "172.31.87.86:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod

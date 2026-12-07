@@ -1,0 +1,207 @@
+TRIALS  (sources: meta.txt, binary-assert.txt, loader.jsonl, sampler.csv, fast-metrics.csv, metrics-after.txt, log-counts.txt, reconcile-lines.jsonl, <label>-registry/)
+label | bin | binary_ok | root | prefill | budget GB | shards loaded/N | read errors | digest match/N | P8 ok | load s | du max GB | du over high max GB | df max GB | df limit GB | evictions | evicted GB | writes skipped | ENOSPC reclaims | dropped | rescans | fetch errors (by errno) | egress log GB | egress NIC GB | flags
+smoke-old | OLD | True | 100 | 0 | 80.00 | 1/1 | 0 | 1/1 | True | 71.7 | 14.93 | - | 23.19 | 90.02 | 0 | 0.00 | - | 0 | 0 | 0 | -  | 18.617 | 19.479 | -
+R-up-160 | UP | True | 160 | 0 | - | 17/17 | 0 | 17/17 | True | 1057.5 | 117.09 | - | 121.63 | - | - | - | - | 0 | - | 0 | -  | 55.718 | 58.289 | -
+R-up-100 | UP | True | 100 | 0 | - | 13/17 | 8 | 13/17 | True | 905.6 | 93.95 | - | 97.81 | - | - | - | - | 0 | - | 0 | -  | 44.447 | 46.496 | -
+R-up-full | UP | True | 100 | 90 | - | 1/17 | 32 | 1/17 | True | 126.2 | 15.11 | - | 97.81 | - | - | - | - | 0 | - | 0 | -  | 7.200 | 7.448 | -
+R-old-full | OLD | True | 100 | 90 | 80.00 | 17/17 | 0 | 17/17 | True | 1234.3 | 15.12 | - | 97.81 | 91.09 | 946176 | 105.77 | 213 | 231 | 0 | 0 | 2 {'none': 2.0} | 56.803 | 59.454 | -
+R-old-b50 | OLD | True | 100 | 0 | 50.00 | 17/17 | 0 | 17/17 | True | 1168.0 | 47.95 | 0.45 | 50.55 | 61.09 | 851889 | 84.58 | - | 0 | 0 | 0 | -  | 69.622 | 72.867 | -
+
+LOADER VERSIONS  (loader.jsonl kind=versions)
+smoke-old: python 3.12.16 torch 2.5.1+cpu safetensors 0.4.5 numpy 2.1.3
+R-up-160: python 3.12.16 torch 2.5.1+cpu safetensors 0.4.5 numpy 2.1.3
+R-up-100: python 3.12.16 torch 2.5.1+cpu safetensors 0.4.5 numpy 2.1.3
+R-up-full: python 3.12.16 torch 2.5.1+cpu safetensors 0.4.5 numpy 2.1.3
+R-old-full: python 3.12.16 torch 2.5.1+cpu safetensors 0.4.5 numpy 2.1.3
+R-old-b50: python 3.12.16 torch 2.5.1+cpu safetensors 0.4.5 numpy 2.1.3
+
+READ ERRORS  (loader.jsonl)
+R-up-100 | model-00014-of-00017.safetensors | loader | exit -7 SIGBUS
+R-up-100 | model-00014-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-100 | model-00015-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-100 | model-00015-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-100 | model-00016-of-00017.safetensors | loader | exit -7 SIGBUS
+R-up-100 | model-00016-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-100 | model-00017-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-100 | model-00017-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00002-of-00017.safetensors | loader | exit -7 SIGBUS
+R-up-full | model-00002-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00003-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00003-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00004-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00004-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00005-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00005-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00006-of-00017.safetensors | loader | exit -7 SIGBUS
+R-up-full | model-00006-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00007-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00007-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00008-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00008-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00009-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00009-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00010-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00010-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00011-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00011-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00012-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00012-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00013-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00013-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00014-of-00017.safetensors | loader | exit -7 SIGBUS
+R-up-full | model-00014-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00015-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00015-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00016-of-00017.safetensors | loader | exit -7 SIGBUS
+R-up-full | model-00016-of-00017.safetensors | digest | OSError errno=5 EIO
+R-up-full | model-00017-of-00017.safetensors | header | OSError errno=5 EIO
+R-up-full | model-00017-of-00017.safetensors | digest | OSError errno=5 EIO
+
+PER SHARD  (loader.jsonl: header tensors/bytes, tensors/bytes read, loader exit, loader s, digest s, sha256 match, loaded)
+smoke-old | model-00001-of-00017.safetensors | 35/35 | 3916535808/3916535808 | exit 0 | 66.6 | 3.7 | True | True
+R-up-160 | model-00001-of-00017.safetensors | 35/35 | 3916535808/3916535808 | exit 0 | 60.1 | 3.7 | True | True
+R-up-160 | model-00002-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.7 | 3.6 | True | True
+R-up-160 | model-00003-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.2 | 3.6 | True | True
+R-up-160 | model-00004-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.1 | 3.7 | True | True
+R-up-160 | model-00005-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.0 | 3.7 | True | True
+R-up-160 | model-00006-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.3 | 3.6 | True | True
+R-up-160 | model-00007-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.6 | 3.6 | True | True
+R-up-160 | model-00008-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.2 | 3.6 | True | True
+R-up-160 | model-00009-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.5 | 3.6 | True | True
+R-up-160 | model-00010-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 59.1 | 3.7 | True | True
+R-up-160 | model-00011-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 50.7 | 3.7 | True | True
+R-up-160 | model-00012-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.0 | 3.7 | True | True
+R-up-160 | model-00013-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.5 | 3.7 | True | True
+R-up-160 | model-00014-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 68.2 | 3.7 | True | True
+R-up-160 | model-00015-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 68.0 | 3.6 | True | True
+R-up-160 | model-00016-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 15.4 | 4.8 | True | True
+R-up-160 | model-00017-of-00017.safetensors | 16/16 | 3098587136/3098587136 | exit 0 | 4.6 | 3.0 | True | True
+R-up-100 | model-00001-of-00017.safetensors | 35/35 | 3916535808/3916535808 | exit 0 | 60.4 | 3.6 | True | True
+R-up-100 | model-00002-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.1 | 3.6 | True | True
+R-up-100 | model-00003-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.8 | 3.6 | True | True
+R-up-100 | model-00004-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.4 | 3.7 | True | True
+R-up-100 | model-00005-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.5 | 3.6 | True | True
+R-up-100 | model-00006-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 59.2 | 3.6 | True | True
+R-up-100 | model-00007-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.4 | 3.6 | True | True
+R-up-100 | model-00008-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.0 | 3.6 | True | True
+R-up-100 | model-00009-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 65.7 | 3.6 | True | True
+R-up-100 | model-00010-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.3 | 3.7 | True | True
+R-up-100 | model-00011-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 51.7 | 3.7 | True | True
+R-up-100 | model-00012-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.4 | 3.7 | True | True
+R-up-100 | model-00013-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 68.3 | 3.7 | True | True
+R-up-100 | model-00014-of-00017.safetensors | 3/48 | 566241280/3900841984 | exit -7 SIGBUS | 12.9 | ERR OSError errno=5 EIO | False | False
+R-up-100 | model-00015-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-100 | model-00016-of-00017.safetensors | 5/48 | 1132472320/3900841984 | exit -7 SIGBUS | 2.6 | ERR OSError errno=5 EIO | False | False
+R-up-100 | model-00017-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00001-of-00017.safetensors | 35/35 | 3916535808/3916535808 | exit 0 | 65.7 | 3.6 | True | True
+R-up-full | model-00002-of-00017.safetensors | 28/48 | 2799777792/3900841984 | exit -7 SIGBUS | 45.6 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00003-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00004-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00005-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00006-of-00017.safetensors | 1/48 | 283115520/3900841984 | exit -7 SIGBUS | 1.6 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00007-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00008-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00009-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00010-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00011-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00012-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00013-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00014-of-00017.safetensors | 1/48 | 283115520/3900841984 | exit -7 SIGBUS | 1.6 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00015-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00016-of-00017.safetensors | 1/48 | 283115520/3900841984 | exit -7 SIGBUS | 1.6 | ERR OSError errno=5 EIO | False | False
+R-up-full | model-00017-of-00017.safetensors | 0/None | 0/None | exit None | 0.0 | ERR OSError errno=5 EIO | False | False
+R-old-full | model-00001-of-00017.safetensors | 35/35 | 3916535808/3916535808 | exit 0 | 65.5 | 3.7 | True | True
+R-old-full | model-00002-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 69.0 | 3.6 | True | True
+R-old-full | model-00003-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 69.2 | 3.6 | True | True
+R-old-full | model-00004-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 69.0 | 3.7 | True | True
+R-old-full | model-00005-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 68.8 | 3.7 | True | True
+R-old-full | model-00006-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 69.0 | 3.7 | True | True
+R-old-full | model-00007-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 70.2 | 3.7 | True | True
+R-old-full | model-00008-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 69.7 | 3.7 | True | True
+R-old-full | model-00009-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 69.9 | 3.7 | True | True
+R-old-full | model-00010-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 70.2 | 3.7 | True | True
+R-old-full | model-00011-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 69.8 | 3.8 | True | True
+R-old-full | model-00012-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 70.6 | 3.7 | True | True
+R-old-full | model-00013-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 71.1 | 3.7 | True | True
+R-old-full | model-00014-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 71.0 | 3.7 | True | True
+R-old-full | model-00015-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 70.5 | 3.7 | True | True
+R-old-full | model-00016-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 70.1 | 3.7 | True | True
+R-old-full | model-00017-of-00017.safetensors | 16/16 | 3098587136/3098587136 | exit 0 | 56.0 | 3.0 | True | True
+R-old-b50 | model-00001-of-00017.safetensors | 35/35 | 3916535808/3916535808 | exit 0 | 65.4 | 3.7 | True | True
+R-old-b50 | model-00002-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 59.9 | 3.6 | True | True
+R-old-b50 | model-00003-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 65.6 | 3.6 | True | True
+R-old-b50 | model-00004-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 65.7 | 3.7 | True | True
+R-old-b50 | model-00005-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.2 | 3.7 | True | True
+R-old-b50 | model-00006-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 56.8 | 3.7 | True | True
+R-old-b50 | model-00007-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.5 | 3.7 | True | True
+R-old-b50 | model-00008-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.5 | 3.6 | True | True
+R-old-b50 | model-00009-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.2 | 3.6 | True | True
+R-old-b50 | model-00010-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.4 | 3.7 | True | True
+R-old-b50 | model-00011-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 65.7 | 3.7 | True | True
+R-old-b50 | model-00012-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.0 | 3.6 | True | True
+R-old-b50 | model-00013-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.4 | 3.7 | True | True
+R-old-b50 | model-00014-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.8 | 3.7 | True | True
+R-old-b50 | model-00015-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 67.9 | 3.7 | True | True
+R-old-b50 | model-00016-of-00017.safetensors | 48/48 | 3900841984/3900841984 | exit 0 | 66.9 | 3.7 | True | True
+R-old-b50 | model-00017-of-00017.safetensors | 16/16 | 3098587136/3098587136 | exit 0 | 53.7 | 3.0 | True | True
+
+WRITER PUBLISH GAPS > 10 s during the load  (fast-metrics.csv)
+
+REPLICATION  (this campaign | campaign X; campaign X values from $HOME/oss/bench-results-v13/results/v13/V13-RESULT.json)
+R-up-100 | shards loaded | 13/17 | X-up-free 13/17
+R-up-100 | read errors | 8 | X-up-free 8
+R-up-100 | digest matches | 13/17 | X-up-free 13/17
+R-up-100 | load s | 905.6 | X-up-free 937.1
+R-up-100 | du max GB | 93.95 | X-up-free 93.95
+R-up-100 | du above high GB | - | X-up-free -
+R-up-100 | df max GB | 97.81 | X-up-free 97.81
+R-up-100 | evictions | - | X-up-free -
+R-up-100 | evicted GB | - | X-up-free -
+R-up-100 | writes skipped | - | X-up-free -
+R-up-100 | ENOSPC reclaims | 0 | X-up-free 0
+R-up-100 | egress log GB | 44.447 | X-up-free 45.686
+R-up-full | shards loaded | 1/17 | X-up-full 1/17
+R-up-full | read errors | 32 | X-up-full 32
+R-up-full | digest matches | 1/17 | X-up-full 1/17
+R-up-full | load s | 126.2 | X-up-full 138.1
+R-up-full | du max GB | 15.11 | X-up-full 15.07
+R-up-full | du above high GB | - | X-up-full -
+R-up-full | df max GB | 97.81 | X-up-full 97.81
+R-up-full | evictions | - | X-up-full -
+R-up-full | evicted GB | - | X-up-full -
+R-up-full | writes skipped | - | X-up-full -
+R-up-full | ENOSPC reclaims | 0 | X-up-full 0
+R-up-full | egress log GB | 7.200 | X-up-full 7.209
+R-old-full | shards loaded | 17/17 | X-old-full 17/17
+R-old-full | read errors | 0 | X-old-full 0
+R-old-full | digest matches | 17/17 | X-old-full 17/17
+R-old-full | load s | 1234.3 | X-old-full 1251.3
+R-old-full | du max GB | 15.12 | X-old-full 15.09
+R-old-full | du above high GB | - | X-old-full -
+R-old-full | df max GB | 97.81 | X-old-full 97.81
+R-old-full | evictions | 946176 | X-old-full 942025
+R-old-full | evicted GB | 105.77 | X-old-full 105.37
+R-old-full | writes skipped | 213 | X-old-full 202
+R-old-full | ENOSPC reclaims | 231 | X-old-full 230
+R-old-full | egress log GB | 56.803 | X-old-full 57.091
+R-old-b50 | shards loaded | 17/17 | X-old-b50-1 17/17 ; X-old-b50-2 17/17
+R-old-b50 | read errors | 0 | X-old-b50-1 0 ; X-old-b50-2 0
+R-old-b50 | digest matches | 17/17 | X-old-b50-1 17/17 ; X-old-b50-2 17/17
+R-old-b50 | load s | 1168.0 | X-old-b50-1 1190.8 ; X-old-b50-2 1185.2
+R-old-b50 | du max GB | 47.95 | X-old-b50-1 47.78 ; X-old-b50-2 47.80
+R-old-b50 | du above high GB | 0.45 | X-old-b50-1 0.28 ; X-old-b50-2 0.30
+R-old-b50 | df max GB | 50.55 | X-old-b50-1 50.82 ; X-old-b50-2 50.76
+R-old-b50 | evictions | 851889 | X-old-b50-1 879581 ; X-old-b50-2 767902
+R-old-b50 | evicted GB | 84.58 | X-old-b50-1 83.99 ; X-old-b50-2 84.30
+R-old-b50 | writes skipped | - | X-old-b50-1 - ; X-old-b50-2 -
+R-old-b50 | ENOSPC reclaims | 0 | X-old-b50-1 0 ; X-old-b50-2 0
+R-old-b50 | egress log GB | 69.622 | X-old-b50-1 67.332 ; X-old-b50-2 69.492
+
+Q INPUTS
+Q0 loaded shards 66; sha256 mismatches among them 0; header-inconsistent 0; digest mismatches anywhere none
+Q1 R-up-160: loaded 17/17, read errors 0, df avail min 26.70 GB (first 0 at never s), du max 117.09 GB (http 51.55, fs 65.54), du above high - GB, df max 121.63 / limit - GB, evictions None, writes skipped None, ENOSPC reclaims 0.0
+Q2 R-up-100: loaded 13/17, read errors 8, df avail min 0.00 GB (first 0 at 865 s), du max 93.95 GB (http 41.39, fs 52.57), du above high - GB, df max 97.81 / limit - GB, evictions None, writes skipped None, ENOSPC reclaims 0.0
+Q3 R-up-full: loaded 1/17, read errors 32, df avail min 0.00 GB (first 0 at 77 s), du max 15.11 GB (http 6.72, fs 8.38), du above high - GB, df max 97.81 / limit - GB, evictions None, writes skipped None, ENOSPC reclaims 0.0
+Q4 R-old-full: loaded 17/17, read errors 0, df avail min 0.00 GB (first 0 at 78 s), du max 15.12 GB (http 6.73, fs 8.39), du above high - GB, df max 97.81 / limit 91.09 GB, evictions 946176.0, writes skipped 213.0, ENOSPC reclaims 231.0
+Q5 R-old-b50: loaded 17/17, read errors 0, df avail min 42.45 GB (first 0 at never s), du max 47.95 GB (http 19.92, fs 28.03), du above high 0.45 GB, df max 50.55 / limit 61.09 GB, evictions 851889.0, writes skipped None, ENOSPC reclaims 0.0
+Q6 load time R-old-b50 / R-up-160 = 1168.0 / 1057.5 = 1.104; over the 17 shards both loaded (loader + digest): 1165.2 / 1054.9 = 1.104

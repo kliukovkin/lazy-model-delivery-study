@@ -1,0 +1,6 @@
+FROM busybox:1.36
+RUN echo "kserve:x:10:10:kserve:/:/bin/sh" >> /etc/passwd
+COPY layer-0 /models/qwen2.5-32b-instruct
+COPY layer-1 /models/qwen2.5-32b-instruct
+COPY layer-2 /models/qwen2.5-32b-instruct
+COPY layer-3 /models/qwen2.5-32b-instruct

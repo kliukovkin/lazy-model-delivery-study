@@ -1,0 +1,10 @@
+total_response_bytes=7200116726
+total_response_GB=7.200
+
+blob/uri                                                                      requests            bytes
+sha256:3c0df00a8e1683d2d6bb9a0e99e1850841cc9689bc2de71ce45ecbaf82bd1de8           3655       5913617239
+sha256:3ff6dd45e410f5e741e760a32f43d855fccb47b4f4c3812d8d4590ad6652fa27            272        433302200
+sha256:43f83a79906b5feb855dda2191403e592ebfc373bd9f770261a975f92c8c066d            269        430363372
+sha256:49aee50b33d08e0d328c9b1375fd5dee7621a1eabba299d754c1619f04da53fc            270        420554001
+sha256:2815354e116ddd9390c84e5d44644945de0592e5c97a795d5600b4efa7ff937c              9          2278874
+sha256:5002e6f8d96e65febfe003052f20809d1c0dbeca04610bf89a71c6be4a8682c3              3             1040

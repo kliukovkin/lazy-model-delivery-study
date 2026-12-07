@@ -25,6 +25,7 @@ The paper numbers its campaigns **I–VI** in Table `tab:campaigns`
 | VIII | [`campaign-8-shared-partition-lossy/`](campaign-8-shared-partition-lossy/) | Same question with a binding 50 GB budget and filler events issued while the index is lossy: how much is over-evicted, for how long, at what cost? (Access revision; v11) | not yet in the paper; see `RUN-REPORT-v11.md` |
 | IX | [`campaign-9-rescan-fix/`](campaign-9-rescan-fix/) | Does the rescan-condition fix (c2-eviction-r1 @ db9d2812) end the persistent under-occupancy that VIII found, does the not-lossy result replicate, does the index become lossy by itself at the 80 GB budget, and what does a re-read cost? (v12) | not yet in the paper; see `RUN-REPORT-v12.md` |
 | X | [`campaign-10-real-weights/`](campaign-10-real-weights/) | Do the read-preservation and budget results hold for published model weights (Qwen2.5-32B-Instruct safetensors, 65.5 GB) read by the safetensors loader? (v13) | not yet in the paper; see `RUN-REPORT-v13.md` |
+| XI | [`campaign-11-real-weights-replication/`](campaign-11-real-weights-replication/) | Replication of X with the precondition corrected (upstream given a 156 GB partition): do the real-weights results hold, trial by trial? (v14) | not yet in the paper; see `RUN-REPORT-v14.md` |
 | — | [`cross-snapshotter-audit/`](cross-snapshotter-audit/) | Is the failure class shared by SOCI and Nydus? | §`sec:audit`; Table `tab:audit` |
 
 On the rig these were spikes v4–v9 respectively; the internal `v4`…`v9` naming

@@ -1,0 +1,238 @@
+[2026-12-06T22:54:04Z] campaign: IMAGES.env: MODEL_IMG=172.31.87.86:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab LOADER_IMG=172.31.87.86:5000/v14-loader:1 
+[2026-12-06T22:54:04Z] campaign: re-pushing the harness as it stands now
+pushed harness -> reg (REDACTED-PUBLIC-IP):~/bench
+pushed harness -> node1 (REDACTED-PUBLIC-IP):~/bench
+[2026-12-06T22:54:11Z] campaign: smoke (one shard, OLD) at +4099s
+[2026-12-06T22:54:12Z] trial smoke-old: BIN=OLD ROOT=100 PREFILL=0 BUDGET=80000000000 SHARDS=0:1: registry baseline + NIC sampler
+[2026-12-06T22:54:13Z] trial smoke-old: launching node side (detached)
+[2026-12-06T22:56:50Z] trial smoke-old: node side finished (ok=1); cutting registry window
+FETCHED v14/smoke-old from node1: 33 entries -> $HOME/oss/bench-results-v14/scripts-as-run/../results/v14/smoke-old/
+[2026-12-06T22:57:00Z] trial smoke-old: collected
+{"kind": "summary", "shards": 1, "loaded": 1, "elapsed_s": 70.27542400360107}
+--- load_s --- 71.743
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 3175)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 3197)
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+journal_input_output_error=0
+fuse_manager_input_output_error=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=0
+--- evictions --- 0
+--- evicted_bytes --- 0
+--- writes_skipped --- 0
+--- fetch_errors --- 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-06T22:57:00Z] campaign: R-up-160 at +4268s (BIN=UP ROOT=160 PREFILL=0)
+[2026-12-06T22:57:00Z] trial R-up-160: BIN=UP ROOT=160 PREFILL=0: registry baseline + NIC sampler
+[2026-12-06T22:57:01Z] trial R-up-160: launching node side (detached)
+[2026-12-06T23:15:59Z] trial R-up-160: node side finished (ok=1); cutting registry window
+FETCHED v14/R-up-160 from node1: 33 entries -> $HOME/oss/bench-results-v14/scripts-as-run/../results/v14/R-up-160/
+[2026-12-06T23:16:08Z] trial R-up-160: collected
+{"kind": "summary", "shards": 17, "loaded": 17, "elapsed_s": 1055.6780261993408}
+--- load_s --- 1057.533
+--- binary ---
+bin=UP
+bindir=/data/stargz-bin
+want=release v0.18.2
+provenance=release tarball 515a3c3af0012f192ace31fb79e910597977c77227e976680aeaaef6e9ae50a9
+want_grpc_sha256=c04029ae5be9c9fad84e5312848d8df876247989d0a93e6a21e9d463945912e2
+running_grpc_sha256=c04029ae5be9c9fad84e5312848d8df876247989d0a93e6a21e9d463945912e2 (pid 3929)
+want_fm_sha256=d6ae9229363f069403d98a06cea700ca03ebc34030973bb8db4b07603e5ba7dd
+running_fm_sha256=d6ae9229363f069403d98a06cea700ca03ebc34030973bb8db4b07603e5ba7dd (pid 3952)
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+journal_input_output_error=0
+fuse_manager_input_output_error=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+reconciled_lines_fm=0
+emergency_eviction_fm=0
+--- evictions --- 0
+--- evicted_bytes --- 0
+--- writes_skipped --- 0
+--- fetch_errors --- 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 0 -> 0
+--- pod --- Running restarts=0
+[2026-12-06T23:16:08Z] campaign: R-up-100 at +5416s (BIN=UP ROOT=100 PREFILL=0)
+[2026-12-06T23:16:08Z] trial R-up-100: BIN=UP ROOT=100 PREFILL=0: registry baseline + NIC sampler
+[2026-12-06T23:16:09Z] trial R-up-100: launching node side (detached)
+[2026-12-06T23:32:42Z] trial R-up-100: node side finished (ok=1); cutting registry window
+FETCHED v14/R-up-100 from node1: 33 entries -> $HOME/oss/bench-results-v14/scripts-as-run/../results/v14/R-up-100/
+[2026-12-06T23:32:51Z] trial R-up-100: collected
+{"kind": "summary", "shards": 17, "loaded": 13, "elapsed_s": 903.7745304107666}
+--- load_s --- 905.628
+--- binary ---
+bin=UP
+bindir=/data/stargz-bin
+want=release v0.18.2
+provenance=release tarball 515a3c3af0012f192ace31fb79e910597977c77227e976680aeaaef6e9ae50a9
+want_grpc_sha256=c04029ae5be9c9fad84e5312848d8df876247989d0a93e6a21e9d463945912e2
+running_grpc_sha256=c04029ae5be9c9fad84e5312848d8df876247989d0a93e6a21e9d463945912e2 (pid 6108)
+want_fm_sha256=d6ae9229363f069403d98a06cea700ca03ebc34030973bb8db4b07603e5ba7dd
+running_fm_sha256=d6ae9229363f069403d98a06cea700ca03ebc34030973bb8db4b07603e5ba7dd (pid 6131)
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=8
+journal_input_output_error=0
+fuse_manager_input_output_error=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+reconciled_lines_fm=0
+emergency_eviction_fm=0
+--- evictions --- 0
+--- evicted_bytes --- 0
+--- writes_skipped --- 0
+--- fetch_errors --- 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 0 -> 0
+--- pod --- Running restarts=0
+[2026-12-06T23:32:51Z] campaign: R-up-full at +6419s (BIN=UP ROOT=100 PREFILL=90)
+[2026-12-06T23:32:51Z] trial R-up-full: BIN=UP ROOT=100 PREFILL=90: registry baseline + NIC sampler
+[2026-12-06T23:32:52Z] trial R-up-full: launching node side (detached)
+[2026-12-06T23:36:19Z] trial R-up-full: node side finished (ok=1); cutting registry window
+FETCHED v14/R-up-full from node1: 33 entries -> $HOME/oss/bench-results-v14/scripts-as-run/../results/v14/R-up-full/
+[2026-12-06T23:36:27Z] trial R-up-full: collected
+{"kind": "summary", "shards": 17, "loaded": 1, "elapsed_s": 124.34804606437683}
+--- load_s --- 126.224
+--- binary ---
+bin=UP
+bindir=/data/stargz-bin
+want=release v0.18.2
+provenance=release tarball 515a3c3af0012f192ace31fb79e910597977c77227e976680aeaaef6e9ae50a9
+want_grpc_sha256=c04029ae5be9c9fad84e5312848d8df876247989d0a93e6a21e9d463945912e2
+running_grpc_sha256=c04029ae5be9c9fad84e5312848d8df876247989d0a93e6a21e9d463945912e2 (pid 8011)
+want_fm_sha256=d6ae9229363f069403d98a06cea700ca03ebc34030973bb8db4b07603e5ba7dd
+running_fm_sha256=d6ae9229363f069403d98a06cea700ca03ebc34030973bb8db4b07603e5ba7dd (pid 8032)
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=7
+journal_input_output_error=0
+fuse_manager_input_output_error=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+reconciled_lines_fm=0
+emergency_eviction_fm=0
+--- evictions --- 0
+--- evicted_bytes --- 0
+--- writes_skipped --- 0
+--- fetch_errors --- 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 0 -> 0
+--- pod --- Running restarts=0
+[2026-12-06T23:36:27Z] campaign: R-old-full at +6635s (BIN=OLD ROOT=100 PREFILL=90 BUDGET=80000000000)
+[2026-12-06T23:36:27Z] trial R-old-full: BIN=OLD ROOT=100 PREFILL=90 BUDGET=80000000000: registry baseline + NIC sampler
+[2026-12-06T23:36:29Z] trial R-old-full: launching node side (detached)
+[2026-12-06T23:58:07Z] trial R-old-full: node side finished (ok=1); cutting registry window
+FETCHED v14/R-old-full from node1: 33 entries -> $HOME/oss/bench-results-v14/scripts-as-run/../results/v14/R-old-full/
+[2026-12-06T23:58:16Z] trial R-old-full: collected
+{"kind": "summary", "shards": 17, "loaded": 17, "elapsed_s": 1232.4282712936401}
+--- load_s --- 1234.299
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 8897)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 8919)
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=3
+journal_input_output_error=0
+fuse_manager_input_output_error=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=231
+--- evictions --- 946176
+--- evicted_bytes --- 105768831220
+--- writes_skipped --- 213
+--- fetch_errors --- stargz_fs_blob_fetch_errors_total{errno="none"} 2 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-06T23:58:16Z] campaign: R-old-b50 at +7944s (BIN=OLD ROOT=100 PREFILL=0 BUDGET=50000000000)
+[2026-12-06T23:58:16Z] trial R-old-b50: BIN=OLD ROOT=100 PREFILL=0 BUDGET=50000000000: registry baseline + NIC sampler
+[2026-12-06T23:58:18Z] trial R-old-b50: launching node side (detached)
+[2026-12-07T00:19:15Z] trial R-old-b50: node side finished (ok=1); cutting registry window
+FETCHED v14/R-old-b50 from node1: 33 entries -> $HOME/oss/bench-results-v14/scripts-as-run/../results/v14/R-old-b50/
+[2026-12-07T00:19:25Z] trial R-old-b50: collected
+{"kind": "summary", "shards": 17, "loaded": 17, "elapsed_s": 1166.0742466449738}
+--- load_s --- 1167.971
+--- binary ---
+bin=OLD
+bindir=/data/stargz-bin-old
+want=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+provenance=6e87e34e1d8da4ca10e44b81a1891d583a4e66d5
+want_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e
+running_grpc_sha256=66133ce00308e6e7b5a6f07598d91d34294d88bdedf2a06ec293faee8613bd3e (pid 11508)
+want_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256
+running_fm_sha256=e9f8efdfc8e1e8e061fb6bf04b648b54c415c4d3c919c09f62571ac4aee05256 (pid 11530)
+--- flags ---
+none
+--- log counts ---
+journal_no_space=0
+fuse_manager_no_space=0
+journal_input_output_error=0
+fuse_manager_input_output_error=0
+index_commit_failed_fm=0
+rescan_started_fm=0
+rescan_complete_fm=0
+reconciled_lines_fm=1
+emergency_eviction_fm=0
+--- evictions --- 851889
+--- evicted_bytes --- 84579095121
+--- writes_skipped --- 0
+--- fetch_errors --- 
+--- dropped --- 0
+--- rebuilds (start -> end) --- 1 -> 1
+--- pod --- Running restarts=0
+[2026-12-07T00:19:25Z] campaign: trials done at +9213s; tearing down
+=== teardown attempt 1 at 2026-12-07T00:19:25Z ===
+[16:19:26] terminating: i-05df745cb408214b5	i-093ffefe4d6f4f885
+i-05df745cb408214b5	shutting-down
+i-093ffefe4d6f4f885	shutting-down
+[16:20:13] disabling Fast Snapshot Restore (it bills per hour while enabled)
+=== ALL instances in this account/region, any non-terminated state ===
+non-terminated instance count = 0
+=== ALL EBS volumes, any state (v14 requires zero) ===
+volume count = 0
+=== snapshots owned by this account (v14: the v7 artifact snapshot no longer exists; zero expected) ===
+snapshot count = 0
+=== fast snapshot restores (v14 requires none left enabled) ===
+=== AMIs owned by this account (v14 requires zero) ===
+image count = 0
+=== teardown verified on attempt 1 ===
+[2026-12-07T00:20:21Z] campaign: teardown done at +9269s
+CAMPAIGN_EXIT

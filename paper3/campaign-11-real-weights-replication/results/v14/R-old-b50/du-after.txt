@@ -1,0 +1,9 @@
+# httpcache fscache stargzroot snapshotter total
+15456089193 32155181799 47957905776 66539309208 114231384060
+--- filler ---
+ls: cannot access '/cache-root/v14filler.img': No such file or directory
+--- cache partition top level ---
+16384	/cache-root/lost+found
+1069387776	/cache-root/snapshotter
+49165606912	/cache-root/stargz
+50235150336	/cache-root

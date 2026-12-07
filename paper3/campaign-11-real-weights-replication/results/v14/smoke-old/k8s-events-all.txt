@@ -1,0 +1,9 @@
+NAMESPACE   LAST SEEN   TYPE     REASON      OBJECT              MESSAGE
+bench       109s        Normal   Scheduled   pod/v14-smoke-old   Successfully assigned bench/v14-smoke-old to ocibench-control-plane
+bench       108s        Normal   Pulling     pod/v14-smoke-old   Pulling image "172.31.87.86:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab"
+bench       108s        Normal   Pulled      pod/v14-smoke-old   Successfully pulled image "172.31.87.86:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" in 82ms (82ms including waiting). Image size: 51551550132 bytes.
+bench       108s        Normal   Pulling     pod/v14-smoke-old   Pulling image "172.31.87.86:5000/v14-loader:1"
+bench       103s        Normal   Pulled      pod/v14-smoke-old   Successfully pulled image "172.31.87.86:5000/v14-loader:1" in 5.081s (5.081s including waiting). Image size: 282872023 bytes.
+bench       103s        Normal   Created     pod/v14-smoke-old   Container created
+bench       103s        Normal   Started     pod/v14-smoke-old   Container started
+bench       20s         Normal   Pulled      pod/v14-smoke-old   Container image "172.31.87.86:5000/qwen2.5-32b-instruct:estargz-5ede1c97bbab" already present on machine and can be accessed by the pod

@@ -1,0 +1,1 @@
+python 3.12.16 torch 2.5.1+cpu safetensors 0.4.5 numpy 2.1.3

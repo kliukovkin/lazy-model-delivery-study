@@ -1,0 +1,15 @@
+=== teardown attempt 1 at 2026-12-07T00:19:25Z ===
+[16:19:26] terminating: i-05df745cb408214b5	i-093ffefe4d6f4f885
+i-05df745cb408214b5	shutting-down
+i-093ffefe4d6f4f885	shutting-down
+[16:20:13] disabling Fast Snapshot Restore (it bills per hour while enabled)
+=== ALL instances in this account/region, any non-terminated state ===
+non-terminated instance count = 0
+=== ALL EBS volumes, any state (v14 requires zero) ===
+volume count = 0
+=== snapshots owned by this account (v14: the v7 artifact snapshot no longer exists; zero expected) ===
+snapshot count = 0
+=== fast snapshot restores (v14 requires none left enabled) ===
+=== AMIs owned by this account (v14 requires zero) ===
+image count = 0
+=== teardown verified on attempt 1 ===
